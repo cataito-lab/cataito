@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+  <!-- 亮色模式：黑 A（V 形主体 + 蓝点横杠） -->
+  <path d="M 150 850 L 480 180 Q 500 140 520 180 L 850 850"
+        fill="none"
+        stroke="#000000"
+        stroke-width="150"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+  <circle cx="500" cy="740" r="100" fill="#2F6BE0"/>
+</svg>
