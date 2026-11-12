@@ -48,7 +48,7 @@ docs/                 OPERATIONS.md、TECH_SPEC.md、ranking/（RUNBOOK/IDEAS/AL
 
 ## SEO / 合规架构
 
-- hreflang / canonical：`src/lib/seo.ts` `generateAlternates`；与 noindex 策略联动（`TEMP_NOINDEX_LOCALES` 过滤）
+- hreflang / canonical：`src/lib/seo.ts` `generateAlternates`；与 noindex 策略联动（`TEMP_NOINDEX_LOCALES` 过滤。2026-11-12 起集合 = ja/es/fr，sitemap 仅 en/zh）
 - JSON-LD：`src/lib/seo.ts` 各 `generate*JsonLd` 单一来源。Article 的 `dateModified` 缺省取 `datePublished`（Google 规范期望两字段成对，缺失会进富文本结果质量提示区并可能被 GSC 误报为内容问题）；SoftwareApplication 用 `verdictDate` / `lastVerified`
 - sitemap：`src/app/sitemap.ts`。lastmod 走 `dataDate()` 取各页真实数据日期，**禁回退 `new Date()`**——全站每天"集体变更"会稀释 Google 对 lastmod 的信任（2026-09-11 GSC 诊断后修）；`dataDate()` 内部统一输出 ISO 8601（Z 后缀），各页真实数据日期统一走它，禁绕开直传
 - Consent Mode v2：`GoogleAnalytics.tsx` 默认全 denied，`ConsentBanner.tsx` 按用户选择 update（localStorage `catai-consent`）
