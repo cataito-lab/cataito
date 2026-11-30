@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-11-30T15:23:22.891Z",
+  "updatedAt": "2026-11-30T23:46:01.387Z",
   "summary": {
     "total": 294,
-    "ok": 291,
-    "dead": 2,
+    "ok": 293,
+    "dead": 1,
     "unreachable": 0
   },
   "tools": {
@@ -140,7 +140,7 @@
       "status": "ok",
       "deadStreak": 0,
       "unreachableStreak": 0,
-      "lastClass": "OK",
+      "lastClass": "PROTECTED",
       "lastChecked": "2026-11-30"
     },
     "notion-ai": {
@@ -457,10 +457,10 @@
     },
     "baichuan-ai": {
       "kind": "tool",
-      "status": "suspect",
+      "status": "ok",
       "deadStreak": 0,
-      "unreachableStreak": 1,
-      "lastClass": "UNREACHABLE",
+      "unreachableStreak": 0,
+      "lastClass": "OK",
       "lastChecked": "2026-11-30"
     },
     "sensechat": {
@@ -873,10 +873,10 @@
     },
     "microsoft-agent-framework": {
       "kind": "tool",
-      "status": "dead",
-      "deadStreak": 25,
+      "status": "ok",
+      "deadStreak": 0,
       "unreachableStreak": 0,
-      "lastClass": "DEAD",
+      "lastClass": "OK",
       "lastChecked": "2026-11-30"
     },
     "pydantic-ai": {
@@ -1340,7 +1340,7 @@
       "status": "ok",
       "deadStreak": 0,
       "unreachableStreak": 0,
-      "lastClass": "OK",
+      "lastClass": "PROTECTED",
       "lastChecked": "2026-11-30"
     },
     "notebooklm": {
@@ -1458,7 +1458,7 @@
     "reasonix": {
       "kind": "tool",
       "status": "dead",
-      "deadStreak": 37,
+      "deadStreak": 38,
       "unreachableStreak": 0,
       "lastClass": "DEAD",
       "lastChecked": "2026-11-30"
