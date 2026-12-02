@@ -14,8 +14,8 @@
 /tools /en/tools 301
 /skills /en/skills 301
 /mcp /en/mcp 301
-/blog /en/ 301
-/tutorials /en/ 301
+/blog /en 301
+/tutorials /en 301
 /ranking /en/ranking 301
 /submit /en/submit 301
 /about /en/about 301
@@ -29,8 +29,21 @@
 /tool/:splat /en/tool/:splat 301
 /skills/:splat /en/skills/:splat 301
 /mcp/:splat /en/mcp/:splat 301
-/tutorials/:splat /en/ 301
-/blog/:splat /en/ 301
+/tutorials/:splat /en 301
+/blog/:splat /en 301
+# 2026-11-10 下架 blog/tutorials 版块：上两条只覆盖「无语言前缀」的详情页，
+# 带语言前缀的旧详情页（/{lang}/blog/<slug>、/{lang}/tutorials/<slug>）静态导出后
+# 必然 404——此前已收录的 17 篇文章 + 14 篇教程 × 5 语种都要五语种逐个 301 到对应语言首页。
+/en/blog/:splat /en 301
+/zh/blog/:splat /zh 301
+/ja/blog/:splat /ja 301
+/es/blog/:splat /es 301
+/fr/blog/:splat /fr 301
+/en/tutorials/:splat /en 301
+/zh/tutorials/:splat /zh 301
+/ja/tutorials/:splat /ja 301
+/es/tutorials/:splat /es 301
+/fr/tutorials/:splat /fr 301
 # 旧分类名一步直达最终目标（GSC 诊断 2026-09-11：若先命中下方 /category/:splat
 # 会形成 /category/platform → /en/category/platform → /en/category/open-source 二跳链，
 # 即 GSC「重定向错误」的来源）。CF Pages 按顺序首条命中，必须放在 splat 规则之前。
