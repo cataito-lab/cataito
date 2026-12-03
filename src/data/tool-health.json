@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-03T03:47:16.609Z",
+  "updatedAt": "2026-12-03T12:57:31.918Z",
   "summary": {
     "total": 294,
-    "ok": 293,
+    "ok": 291,
     "dead": 1,
     "unreachable": 0
   },
@@ -889,10 +889,10 @@
     },
     "mastra": {
       "kind": "tool",
-      "status": "ok",
+      "status": "suspect",
       "deadStreak": 0,
-      "unreachableStreak": 0,
-      "lastClass": "OK",
+      "unreachableStreak": 1,
+      "lastClass": "UNREACHABLE",
       "lastChecked": "2026-12-03"
     },
     "flowise": {
@@ -1036,7 +1036,7 @@
       "status": "ok",
       "deadStreak": 0,
       "unreachableStreak": 0,
-      "lastClass": "OK",
+      "lastClass": "PROTECTED",
       "lastChecked": "2026-12-03"
     },
     "pixverse": {
@@ -1249,10 +1249,10 @@
     },
     "banani": {
       "kind": "tool",
-      "status": "ok",
+      "status": "suspect",
       "deadStreak": 0,
-      "unreachableStreak": 0,
-      "lastClass": "OK",
+      "unreachableStreak": 1,
+      "lastClass": "UNREACHABLE",
       "lastChecked": "2026-12-03"
     },
     "grammarly": {
@@ -1458,7 +1458,7 @@
     "reasonix": {
       "kind": "tool",
       "status": "dead",
-      "deadStreak": 41,
+      "deadStreak": 42,
       "unreachableStreak": 0,
       "lastClass": "DEAD",
       "lastChecked": "2026-12-03"
