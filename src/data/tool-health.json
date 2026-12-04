@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-04T05:12:36.466Z",
+  "updatedAt": "2026-12-04T19:29:46.263Z",
   "summary": {
     "total": 294,
-    "ok": 291,
+    "ok": 293,
     "dead": 1,
     "unreachable": 0
   },
@@ -1145,10 +1145,10 @@
     },
     "fal-ai": {
       "kind": "tool",
-      "status": "suspect",
+      "status": "ok",
       "deadStreak": 0,
-      "unreachableStreak": 1,
-      "lastClass": "UNREACHABLE",
+      "unreachableStreak": 0,
+      "lastClass": "OK",
       "lastChecked": "2026-12-04"
     },
     "cerebras": {
@@ -1458,7 +1458,7 @@
     "reasonix": {
       "kind": "tool",
       "status": "dead",
-      "deadStreak": 43,
+      "deadStreak": 44,
       "unreachableStreak": 0,
       "lastClass": "DEAD",
       "lastChecked": "2026-12-04"
@@ -1513,10 +1513,10 @@
     },
     "aitoearn": {
       "kind": "tool",
-      "status": "suspect",
+      "status": "ok",
       "deadStreak": 0,
-      "unreachableStreak": 1,
-      "lastClass": "UNREACHABLE",
+      "unreachableStreak": 0,
+      "lastClass": "OK",
       "lastChecked": "2026-12-04"
     },
     "wigolo": {
