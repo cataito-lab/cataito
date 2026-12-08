@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-08T15:28:51.529Z",
+  "updatedAt": "2026-12-08T22:07:29.342Z",
   "summary": {
     "total": 294,
-    "ok": 291,
+    "ok": 293,
     "dead": 1,
     "unreachable": 0
   },
@@ -140,7 +140,7 @@
       "status": "ok",
       "deadStreak": 0,
       "unreachableStreak": 0,
-      "lastClass": "PROTECTED",
+      "lastClass": "OK",
       "lastChecked": "2026-12-08"
     },
     "notion-ai": {
@@ -449,18 +449,18 @@
     },
     "yi-lingyi": {
       "kind": "tool",
-      "status": "suspect",
+      "status": "ok",
       "deadStreak": 0,
-      "unreachableStreak": 1,
-      "lastClass": "UNREACHABLE",
+      "unreachableStreak": 0,
+      "lastClass": "OK",
       "lastChecked": "2026-12-08"
     },
     "baichuan-ai": {
       "kind": "tool",
-      "status": "suspect",
+      "status": "ok",
       "deadStreak": 0,
-      "unreachableStreak": 1,
-      "lastClass": "UNREACHABLE",
+      "unreachableStreak": 0,
+      "lastClass": "OK",
       "lastChecked": "2026-12-08"
     },
     "sensechat": {
@@ -1340,7 +1340,7 @@
       "status": "ok",
       "deadStreak": 0,
       "unreachableStreak": 0,
-      "lastClass": "PROTECTED",
+      "lastClass": "OK",
       "lastChecked": "2026-12-08"
     },
     "notebooklm": {
@@ -1458,7 +1458,7 @@
     "reasonix": {
       "kind": "tool",
       "status": "dead",
-      "deadStreak": 51,
+      "deadStreak": 52,
       "unreachableStreak": 0,
       "lastClass": "DEAD",
       "lastChecked": "2026-12-08"
