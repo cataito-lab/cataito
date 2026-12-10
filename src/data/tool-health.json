@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-10T01:09:41.038Z",
+  "updatedAt": "2026-12-10T19:39:19.973Z",
   "summary": {
     "total": 294,
-    "ok": 293,
+    "ok": 292,
     "dead": 1,
     "unreachable": 0
   },
@@ -140,7 +140,7 @@
       "status": "ok",
       "deadStreak": 0,
       "unreachableStreak": 0,
-      "lastClass": "OK",
+      "lastClass": "PROTECTED",
       "lastChecked": "2026-12-10"
     },
     "notion-ai": {
@@ -401,10 +401,10 @@
     },
     "minimax": {
       "kind": "tool",
-      "status": "ok",
+      "status": "suspect",
       "deadStreak": 0,
-      "unreachableStreak": 0,
-      "lastClass": "OK",
+      "unreachableStreak": 1,
+      "lastClass": "UNREACHABLE",
       "lastChecked": "2026-12-10"
     },
     "ideogram": {
@@ -1340,7 +1340,7 @@
       "status": "ok",
       "deadStreak": 0,
       "unreachableStreak": 0,
-      "lastClass": "OK",
+      "lastClass": "PROTECTED",
       "lastChecked": "2026-12-10"
     },
     "notebooklm": {
@@ -1458,7 +1458,7 @@
     "reasonix": {
       "kind": "tool",
       "status": "dead",
-      "deadStreak": 54,
+      "deadStreak": 55,
       "unreachableStreak": 0,
       "lastClass": "DEAD",
       "lastChecked": "2026-12-10"
