@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-12T03:47:32.017Z",
+  "updatedAt": "2026-12-12T19:37:00.753Z",
   "summary": {
     "total": 294,
-    "ok": 293,
+    "ok": 292,
     "dead": 1,
     "unreachable": 0
   },
@@ -497,10 +497,10 @@
     },
     "phi-4": {
       "kind": "tool",
-      "status": "ok",
+      "status": "suspect",
       "deadStreak": 0,
-      "unreachableStreak": 0,
-      "lastClass": "OK",
+      "unreachableStreak": 1,
+      "lastClass": "UNREACHABLE",
       "lastChecked": "2026-12-12"
     },
     "amazon-nova": {
@@ -1458,7 +1458,7 @@
     "reasonix": {
       "kind": "tool",
       "status": "dead",
-      "deadStreak": 58,
+      "deadStreak": 59,
       "unreachableStreak": 0,
       "lastClass": "DEAD",
       "lastChecked": "2026-12-12"
