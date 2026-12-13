@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-13T02:24:14.659Z",
+  "updatedAt": "2026-12-13T19:03:04.633Z",
   "summary": {
     "total": 294,
-    "ok": 291,
+    "ok": 287,
     "dead": 1,
     "unreachable": 0
   },
@@ -140,7 +140,7 @@
       "status": "ok",
       "deadStreak": 0,
       "unreachableStreak": 0,
-      "lastClass": "PROTECTED",
+      "lastClass": "OK",
       "lastChecked": "2026-12-13"
     },
     "notion-ai": {
@@ -451,16 +451,16 @@
       "kind": "tool",
       "status": "suspect",
       "deadStreak": 0,
-      "unreachableStreak": 1,
+      "unreachableStreak": 2,
       "lastClass": "UNREACHABLE",
       "lastChecked": "2026-12-13"
     },
     "baichuan-ai": {
       "kind": "tool",
-      "status": "ok",
+      "status": "suspect",
       "deadStreak": 0,
-      "unreachableStreak": 0,
-      "lastClass": "OK",
+      "unreachableStreak": 1,
+      "lastClass": "UNREACHABLE",
       "lastChecked": "2026-12-13"
     },
     "sensechat": {
@@ -473,10 +473,10 @@
     },
     "stepfun": {
       "kind": "tool",
-      "status": "ok",
+      "status": "suspect",
       "deadStreak": 0,
-      "unreachableStreak": 0,
-      "lastClass": "OK",
+      "unreachableStreak": 1,
+      "lastClass": "UNREACHABLE",
       "lastChecked": "2026-12-13"
     },
     "360-zhinao": {
@@ -497,10 +497,10 @@
     },
     "phi-4": {
       "kind": "tool",
-      "status": "ok",
+      "status": "suspect",
       "deadStreak": 0,
-      "unreachableStreak": 0,
-      "lastClass": "OK",
+      "unreachableStreak": 1,
+      "lastClass": "UNREACHABLE",
       "lastChecked": "2026-12-13"
     },
     "amazon-nova": {
@@ -897,10 +897,10 @@
     },
     "flowise": {
       "kind": "tool",
-      "status": "ok",
-      "deadStreak": 0,
+      "status": "suspect",
+      "deadStreak": 1,
       "unreachableStreak": 0,
-      "lastClass": "OK",
+      "lastClass": "DEAD",
       "lastChecked": "2026-12-13"
     },
     "factory-ai": {
@@ -1059,7 +1059,7 @@
       "kind": "tool",
       "status": "suspect",
       "deadStreak": 0,
-      "unreachableStreak": 1,
+      "unreachableStreak": 2,
       "lastClass": "UNREACHABLE",
       "lastChecked": "2026-12-13"
     },
@@ -1340,7 +1340,7 @@
       "status": "ok",
       "deadStreak": 0,
       "unreachableStreak": 0,
-      "lastClass": "PROTECTED",
+      "lastClass": "OK",
       "lastChecked": "2026-12-13"
     },
     "notebooklm": {
@@ -1458,7 +1458,7 @@
     "reasonix": {
       "kind": "tool",
       "status": "dead",
-      "deadStreak": 60,
+      "deadStreak": 61,
       "unreachableStreak": 0,
       "lastClass": "DEAD",
       "lastChecked": "2026-12-13"
