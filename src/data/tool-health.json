@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-14T02:13:58.854Z",
+  "updatedAt": "2026-12-14T20:48:43.105Z",
   "summary": {
     "total": 294,
-    "ok": 291,
+    "ok": 288,
     "dead": 2,
     "unreachable": 0
   },
@@ -140,7 +140,7 @@
       "status": "ok",
       "deadStreak": 0,
       "unreachableStreak": 0,
-      "lastClass": "PROTECTED",
+      "lastClass": "OK",
       "lastChecked": "2026-12-14"
     },
     "notion-ai": {
@@ -449,18 +449,18 @@
     },
     "yi-lingyi": {
       "kind": "tool",
-      "status": "suspect",
-      "deadStreak": 0,
-      "unreachableStreak": 3,
-      "lastClass": "UNREACHABLE",
-      "lastChecked": "2026-12-14"
-    },
-    "baichuan-ai": {
-      "kind": "tool",
       "status": "ok",
       "deadStreak": 0,
       "unreachableStreak": 0,
       "lastClass": "OK",
+      "lastChecked": "2026-12-14"
+    },
+    "baichuan-ai": {
+      "kind": "tool",
+      "status": "suspect",
+      "deadStreak": 0,
+      "unreachableStreak": 1,
+      "lastClass": "UNREACHABLE",
       "lastChecked": "2026-12-14"
     },
     "sensechat": {
@@ -473,10 +473,10 @@
     },
     "stepfun": {
       "kind": "tool",
-      "status": "ok",
+      "status": "suspect",
       "deadStreak": 0,
-      "unreachableStreak": 0,
-      "lastClass": "OK",
+      "unreachableStreak": 1,
+      "lastClass": "UNREACHABLE",
       "lastChecked": "2026-12-14"
     },
     "360-zhinao": {
@@ -497,10 +497,10 @@
     },
     "phi-4": {
       "kind": "tool",
-      "status": "ok",
+      "status": "suspect",
       "deadStreak": 0,
-      "unreachableStreak": 0,
-      "lastClass": "OK",
+      "unreachableStreak": 1,
+      "lastClass": "UNREACHABLE",
       "lastChecked": "2026-12-14"
     },
     "amazon-nova": {
@@ -898,7 +898,7 @@
     "flowise": {
       "kind": "tool",
       "status": "dead",
-      "deadStreak": 2,
+      "deadStreak": 3,
       "unreachableStreak": 0,
       "lastClass": "DEAD",
       "lastChecked": "2026-12-14"
@@ -1057,10 +1057,10 @@
     },
     "metaso": {
       "kind": "tool",
-      "status": "ok",
+      "status": "suspect",
       "deadStreak": 0,
-      "unreachableStreak": 0,
-      "lastClass": "OK",
+      "unreachableStreak": 1,
+      "lastClass": "UNREACHABLE",
       "lastChecked": "2026-12-14"
     },
     "felo": {
@@ -1340,7 +1340,7 @@
       "status": "ok",
       "deadStreak": 0,
       "unreachableStreak": 0,
-      "lastClass": "PROTECTED",
+      "lastClass": "OK",
       "lastChecked": "2026-12-14"
     },
     "notebooklm": {
@@ -1458,7 +1458,7 @@
     "reasonix": {
       "kind": "tool",
       "status": "dead",
-      "deadStreak": 62,
+      "deadStreak": 63,
       "unreachableStreak": 0,
       "lastClass": "DEAD",
       "lastChecked": "2026-12-14"
