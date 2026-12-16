@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-16T15:23:38.118Z",
+  "updatedAt": "2026-12-16T20:04:57.253Z",
   "summary": {
     "total": 294,
-    "ok": 292,
+    "ok": 293,
     "dead": 1,
     "unreachable": 0
   },
@@ -1458,7 +1458,7 @@
     "reasonix": {
       "kind": "tool",
       "status": "dead",
-      "deadStreak": 67,
+      "deadStreak": 68,
       "unreachableStreak": 0,
       "lastClass": "DEAD",
       "lastChecked": "2026-12-16"
@@ -1513,10 +1513,10 @@
     },
     "aitoearn": {
       "kind": "tool",
-      "status": "suspect",
+      "status": "ok",
       "deadStreak": 0,
-      "unreachableStreak": 1,
-      "lastClass": "UNREACHABLE",
+      "unreachableStreak": 0,
+      "lastClass": "OK",
       "lastChecked": "2026-12-16"
     },
     "wigolo": {
