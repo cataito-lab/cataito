@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-18T10:32:05.506Z",
+  "updatedAt": "2026-12-18T16:31:29.366Z",
   "summary": {
     "total": 294,
-    "ok": 292,
+    "ok": 290,
     "dead": 2,
     "unreachable": 0
   },
@@ -449,10 +449,10 @@
     },
     "yi-lingyi": {
       "kind": "tool",
-      "status": "ok",
+      "status": "suspect",
       "deadStreak": 0,
-      "unreachableStreak": 0,
-      "lastClass": "OK",
+      "unreachableStreak": 1,
+      "lastClass": "UNREACHABLE",
       "lastChecked": "2026-12-18"
     },
     "baichuan-ai": {
@@ -761,10 +761,10 @@
     },
     "sensenova": {
       "kind": "tool",
-      "status": "ok",
+      "status": "suspect",
       "deadStreak": 0,
-      "unreachableStreak": 0,
-      "lastClass": "OK",
+      "unreachableStreak": 1,
+      "lastClass": "UNREACHABLE",
       "lastChecked": "2026-12-18"
     },
     "openwork": {
@@ -898,7 +898,7 @@
     "flowise": {
       "kind": "tool",
       "status": "dead",
-      "deadStreak": 3,
+      "deadStreak": 4,
       "unreachableStreak": 0,
       "lastClass": "DEAD",
       "lastChecked": "2026-12-18"
@@ -1458,7 +1458,7 @@
     "reasonix": {
       "kind": "tool",
       "status": "dead",
-      "deadStreak": 71,
+      "deadStreak": 72,
       "unreachableStreak": 0,
       "lastClass": "DEAD",
       "lastChecked": "2026-12-18"
