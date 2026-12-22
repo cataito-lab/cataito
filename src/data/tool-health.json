@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-22T11:31:45.995Z",
+  "updatedAt": "2026-12-22T17:44:33.852Z",
   "summary": {
     "total": 294,
-    "ok": 291,
+    "ok": 288,
     "dead": 3,
     "unreachable": 0
   },
@@ -457,10 +457,10 @@
     },
     "baichuan-ai": {
       "kind": "tool",
-      "status": "ok",
+      "status": "suspect",
       "deadStreak": 0,
-      "unreachableStreak": 0,
-      "lastClass": "OK",
+      "unreachableStreak": 1,
+      "lastClass": "UNREACHABLE",
       "lastChecked": "2026-12-22"
     },
     "sensechat": {
@@ -473,10 +473,10 @@
     },
     "stepfun": {
       "kind": "tool",
-      "status": "ok",
+      "status": "suspect",
       "deadStreak": 0,
-      "unreachableStreak": 0,
-      "lastClass": "OK",
+      "unreachableStreak": 1,
+      "lastClass": "UNREACHABLE",
       "lastChecked": "2026-12-22"
     },
     "360-zhinao": {
@@ -898,7 +898,7 @@
     "flowise": {
       "kind": "tool",
       "status": "dead",
-      "deadStreak": 11,
+      "deadStreak": 12,
       "unreachableStreak": 0,
       "lastClass": "DEAD",
       "lastChecked": "2026-12-22"
@@ -1057,10 +1057,10 @@
     },
     "metaso": {
       "kind": "tool",
-      "status": "ok",
+      "status": "suspect",
       "deadStreak": 0,
-      "unreachableStreak": 0,
-      "lastClass": "OK",
+      "unreachableStreak": 1,
+      "lastClass": "UNREACHABLE",
       "lastChecked": "2026-12-22"
     },
     "felo": {
@@ -1458,7 +1458,7 @@
     "reasonix": {
       "kind": "tool",
       "status": "dead",
-      "deadStreak": 79,
+      "deadStreak": 80,
       "unreachableStreak": 0,
       "lastClass": "DEAD",
       "lastChecked": "2026-12-22"
@@ -2274,7 +2274,7 @@
     "smithery": {
       "kind": "mcp",
       "status": "dead",
-      "deadStreak": 7,
+      "deadStreak": 8,
       "unreachableStreak": 0,
       "lastClass": "DEAD",
       "lastChecked": "2026-12-22"
