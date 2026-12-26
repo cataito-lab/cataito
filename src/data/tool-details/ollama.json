@@ -139,19 +139,33 @@
   },
   "pricing": {
     "free": {
-      "en": "Free & open-source",
-      "zh": "免费开源",
-      "ja": "無料・オープンソース",
-      "es": "Gratuito open-source",
-      "fr": "Gratuit open-source"
+      "en": "Pay as you go $0 — run models locally with no subscription, 3 concurrent requests, no service fees",
+      "zh": "按量付费 $0——本地运行模型，无订阅、3 个并发请求、无服务费",
+      "ja": "従量課金0ドル——モデルをローカルで実行、サブスクなし、同時3リクエスト、サービス手数料なし",
+      "es": "Pago por uso 0 US$ — ejecuta modelos en local sin suscripción, 3 peticiones concurrentes y sin comisiones",
+      "fr": "Paiement à l'usage 0 $ — exécutez des modèles en local sans abonnement, 3 requêtes simultanées, sans frais de service"
+    },
+    "pro": {
+      "en": "Pro $16.67/month ($200 billed annually) — $60 of usage credits a month and access to larger pro models",
+      "zh": "Pro $16.67/月（年付 $200）——每月 $60 用量额度、可用更大的 pro 模型",
+      "ja": "Pro は月額16.67ドル（年額200ドル）——月60ドルの利用クレジットと、より大きなproモデルへのアクセス",
+      "es": "Pro 16,67 US$/mes (200 US$/año) — 60 US$ de créditos de uso al mes y acceso a modelos pro más grandes",
+      "fr": "Pro 16,67 $/mois (200 $/an) — 60 $ de crédits d'usage par mois et accès aux modèles pro plus grands"
+    },
+    "max": {
+      "en": "Max $100/month — $300 of usage credits a month, 10 concurrent requests and early access to the newest models",
+      "zh": "Max $100/月——每月 $300 用量额度、10 个并发请求、可提前使用最新模型",
+      "ja": "Max は月額100ドル——月300ドルの利用クレジット、同時10リクエスト、最新モデルへの早期アクセス",
+      "es": "Max 100 US$/mes — 300 US$ de créditos de uso al mes, 10 peticiones concurrentes y acceso anticipado a los modelos más nuevos",
+      "fr": "Max 100 $/mois — 300 $ de crédits d'usage par mois, 10 requêtes simultanées et accès anticipé aux modèles les plus récents"
     }
   },
   "latestUpdate": {
-    "en": "2026: Ollama remains #1 local LLM runner",
-    "zh": "2026年：Ollama 维持本地 LLM 第一名",
-    "ja": "2026年：Ollama はローカル LLM で首位",
-    "es": "2026: Ollama sigue #1 en LLM local",
-    "fr": "2026 : Ollama reste le #1 des LLM locaux"
+    "en": "Pricing re-checked on 2026-12-26: cloud plans are Pay as you go $0, Pro $16.67/mo ($200/yr), Max $100/mo — local running stays free",
+    "zh": "2026-12-26 核价：云端档位为按量付费 $0、Pro $16.67/月（年付 $200）、Max $100/月——本地运行仍免费",
+    "ja": "2026-12-26 核价：クラウドは従量課金0ドル、Proは月16.67ドル（年200ドル）、Maxは月100ドル。ローカル実行は無料のまま",
+    "es": "Precio reverificado el 26-12-2026: planes en la nube Pago por uso 0 US$, Pro 16,67 US$/mes (200 al año), Max 100 US$/mes — ejecutar en local sigue siendo gratis",
+    "fr": "Tarifs revérifiés le 26-12-2026 : offres cloud Paiement à l'usage 0 $, Pro 16,67 $/mois (200 $/an), Max 100 $/mois — l'exécution locale reste gratuite"
   },
   "verdict": {
     "badge": "Highly Recommended",
@@ -230,9 +244,9 @@
     }
   },
   "meta": {
-    "lastVerified": "2026-07-30",
-    "verdictDate": "2026-07-27",
-    "pricingVerified": "2026-07-27",
+    "lastVerified": "2026-12-26",
+    "verdictDate": "2026-12-26",
+    "pricingVerified": "2026-12-26",
     "pricingUrl": "https://ollama.com/pricing"
   },
   "pricingInfo": {

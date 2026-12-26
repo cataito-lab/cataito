@@ -43,46 +43,46 @@
   },
   "pricing": {
     "free": {
-      "en": "GPT-6 Luna (basic access)",
-      "zh": "GPT-6 Luna（基础访问）",
-      "ja": "GPT-6 Luna（基本アクセス）",
-      "es": "GPT-6 Luna (acceso básico)",
-      "fr": "GPT-6 Luna (accès de base)"
+      "en": "Free $0 — unlimited text chats with GPT-6, limited uploads, images, voice and deep research",
+      "zh": "免费 $0——GPT-6 不限量文字对话，上传、图片、语音与深度研究受限",
+      "ja": "無料 $0——GPT-6で無制限のテキストチャット。アップロード、画像、音声、ディープリサーチは制限付き",
+      "es": "Gratis 0 US$ — chat de texto ilimitado con GPT-6; subidas, imágenes, voz e investigación profunda limitadas",
+      "fr": "Gratuit 0 $ — chat texte illimité avec GPT-6 ; envois, images, voix et recherche approfondie limités"
     },
     "go": {
-      "en": "$8/month (Go, higher limits)",
-      "zh": "$8/月（Go、更高额度）",
-      "ja": "月額8ドル（Go、上限アップ）",
-      "es": "8 $/mes (Go, límites más altos)",
-      "fr": "8 $/mois (Go, limites plus élevées)"
+      "en": "Go $8/month — more messages with tools, more uploads and image creation, longer memory",
+      "zh": "Go $8/月——更多带工具的消息、更多上传与图片生成、更长记忆",
+      "ja": "Go は月額8ドル——ツール付きメッセージ、アップロード、画像生成が増え、記憶も長くなる",
+      "es": "Go 8 US$/mes — más mensajes con herramientas, más subidas y creación de imágenes, memoria más larga",
+      "fr": "Go 8 $/mois — plus de messages avec outils, d'envois et de création d'images, mémoire plus longue"
     },
     "plus": {
-      "en": "$20/month (GPT-6 Sol, advanced features)",
-      "zh": "$20/月（GPT-6 Sol、高级功能）",
-      "ja": "月額20ドル（GPT-6 Sol、高度な機能）",
-      "es": "20 $/mes (GPT-6 Sol, funciones avanzadas)",
-      "fr": "20 $/mois (GPT-6 Sol, fonctionnalités avancées)"
+      "en": "Plus $20/month — GPT-6.3 advanced reasoning, Dots assistant, expanded deep research and memory, Codex on desktop, web and mobile",
+      "zh": "Plus $20/月——GPT-6.3 高级推理、Dots 助手、扩展的深度研究与记忆、桌面/网页/移动端 Codex",
+      "ja": "Plus は月額20ドル——GPT-6.3の高度推論、Dotsアシスタント、拡張されたディープリサーチと記憶、デスクトップ・Web・モバイルのCodex",
+      "es": "Plus 20 US$/mes — razonamiento avanzado GPT-6.3, asistente Dots, investigación profunda y memoria ampliadas, Codex en escritorio, web y móvil",
+      "fr": "Plus 20 $/mois — raisonnement avancé GPT-6.3, assistant Dots, recherche approfondie et mémoire étendues, Codex sur bureau, web et mobile"
     },
     "pro": {
-      "en": "$200/month (unlimited advanced models)",
-      "zh": "$200/月（无限高级模型）",
-      "ja": "月額200ドル（高度なモデル無制限）",
-      "es": "200 $/mes (modelos avanzados ilimitados)",
-      "fr": "200 $/mois (modèles avancés illimités)"
+      "en": "Pro from $100/month — choice of 3 usage tiers, most capable frontier Pro model, up to $500/month in API credits",
+      "zh": "Pro $100/月起——可选 3 档用量、最强前沿 Pro 模型、每月最多 $500 API 额度",
+      "ja": "Pro は月額100ドルから——3段階の利用枠から選択、最強のフロンティアProモデル、月最大500ドルのAPIクレジット",
+      "es": "Pro desde 100 US$/mes — elección entre 3 niveles de uso, el modelo Pro frontera más capaz y hasta 500 US$/mes en créditos de API",
+      "fr": "Pro à partir de 100 $/mois — choix entre 3 niveaux d'usage, le modèle Pro frontière le plus puissant et jusqu'à 500 $/mois de crédits API"
     },
-    "team": {
-      "en": "$25/user/month (team collaboration)",
-      "zh": "$25/人/月（团队协作）",
-      "ja": "1ユーザー月額25ドル（チーム連携）",
-      "es": "25 $/usuario/mes (colaboración en equipo)",
-      "fr": "25 $/utilisateur/mois (collaboration d'équipe)"
+    "business": {
+      "en": "Business — priced per user per month, monthly or annual billing",
+      "zh": "Business——按用户/月计费，可选月付或年付",
+      "ja": "Business——ユーザー単位の月額課金で、月払い・年払いを選択可能",
+      "es": "Business — facturado por usuario y mes, mensual o anual",
+      "fr": "Business — facturé par utilisateur et par mois, mensuel ou annuel"
     },
     "enterprise": {
-      "en": "Custom pricing (enterprise security)",
-      "zh": "定制价格（企业级安全）",
-      "ja": "カスタム料金（エンタープライズセキュリティ）",
-      "es": "Precio personalizado (seguridad empresarial)",
-      "fr": "Tarif personnalisé (sécurité entreprise)"
+      "en": "Enterprise — custom pricing with advanced security and admin controls",
+      "zh": "Enterprise——定制价格，含高级安全与管理控制",
+      "ja": "Enterprise——カスタム料金。高度なセキュリティと管理機能付き",
+      "es": "Enterprise — precio personalizado con seguridad avanzada y controles de administración",
+      "fr": "Enterprise — tarif personnalisé avec sécurité avancée et contrôles d'administration"
     }
   },
   "useCases": {
@@ -187,11 +187,11 @@
     ]
   },
   "latestUpdate": {
-    "en": "OpenAI moved to the GPT-6 generation across September and October 2026: GPT-6 Astra arrived in early September, GPT-6.1 Sol was announced on 2026-09-29, and an official post dated 2026-10-07 brought GPT-6 Sol and Luna to all users, replacing GPT-5.6 Sol and Luna. Per that announcement and press coverage, Sol serves paid tiers while Luna serves Free and Go. The platform model list currently carries gpt-6-astra, gpt-6.1-sol and gpt-6-luna, with GPT-5.6 still listed.",
-    "zh": "2026 年 9-10 月进入 GPT-6 世代：9 月初 GPT-6 Astra 上线，9-29 官方发布 GPT-6.1 Sol，10-07 公告 GPT-6 Sol 与 Luna 面向所有用户开放、取代 GPT-5.6 Sol/Luna；据官方公告与媒体报道，Sol 服务付费档、Luna 服务免费与 Go 档。platform.openai.com 的模型清单目前列有 gpt-6-astra、gpt-6.1-sol、gpt-6-luna，GPT-5.6 仍在列。",
-    "ja": "2026年9〜10月にGPT-6世代へ移行。9月初めにGPT-6 Astra、9-29に公式発表でGPT-6.1 Sol、10-07の告知でGPT-6 SolとLunaが全ユーザーに開放され、GPT-5.6 Sol/Lunaを置き換えた。公式発表と報道によれば、Solは有料プラン、LunaはFree／Goプラン向け。platform.openai.com のモデル一覧には現在 gpt-6-astra、gpt-6.1-sol、gpt-6-luna が並び、GPT-5.6 も残っている。",
-    "es": "Entre septiembre y octubre de 2026 llegó la generación GPT-6: GPT-6 Astra a principios de septiembre, GPT-6.1 Sol anunciado el 2026-09-29 y, según un aviso oficial del 2026-10-07, GPT-6 Sol y Luna para todos los usuarios, sustituyendo a GPT-5.6 Sol y Luna. Según ese aviso y la prensa, Sol atiende los planes de pago y Luna los niveles Free y Go. La lista de modelos de la plataforma incluye ahora gpt-6-astra, gpt-6.1-sol y gpt-6-luna, con GPT-5.6 todavía disponible.",
-    "fr": "La génération GPT-6 s'est installée entre septembre et octobre 2026 : GPT-6 Astra début septembre, GPT-6.1 Sol annoncé le 2026-09-29, puis un message officiel daté du 2026-10-07 ouvrant GPT-6 Sol et Luna à tous les utilisateurs en remplacement de GPT-5.6 Sol et Luna. D'après ce message et la presse, Sol équipe les offres payantes et Luna les offres Free et Go. La liste des modèles de la plateforme affiche gpt-6-astra, gpt-6.1-sol et gpt-6-luna, GPT-5.6 restant référencé."
+    "en": "Pricing re-checked on 2026-12-26: Free $0, Go $8, Plus $20, Pro from $100/month (previously $200)",
+    "zh": "2026-12-26 核价：免费 $0、Go $8、Plus $20、Pro $100/月起（原为 $200）",
+    "ja": "2026-12-26 核价：無料0ドル、Goは8ドル、Plusは20ドル、Proは月100ドルから（従来は200ドル）",
+    "es": "Precio reverificado el 26-12-2026: Gratis 0 US$, Go 8 US$, Plus 20 US$, Pro desde 100 US$/mes (antes 200 US$)",
+    "fr": "Tarifs revérifiés le 26-12-2026 : Gratuit 0 $, Go 8 $, Plus 20 $, Pro à partir de 100 $/mois (au lieu de 200 $)"
   },
   "verdict": {
     "badge": "Highly Recommended",
@@ -270,9 +270,9 @@
     }
   },
   "meta": {
-    "lastVerified": "2026-10-15",
-    "verdictDate": "2026-07-27",
-    "pricingVerified": "2026-07-27",
+    "lastVerified": "2026-12-26",
+    "verdictDate": "2026-12-26",
+    "pricingVerified": "2026-12-26",
     "pricingUrl": "https://openai.com/chatgpt/pricing/"
   },
   "pricingInfo": {

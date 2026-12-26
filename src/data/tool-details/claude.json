@@ -43,39 +43,39 @@
   },
   "pricing": {
     "free": {
-      "en": "Basic conversation",
-      "zh": "基础对话功能",
-      "ja": "基本的な会話機能",
-      "es": "Conversación básica",
-      "fr": "Conversation de base"
+      "en": "Free $0 — basic conversation, artifacts, Claude Design, Docs, Sheets and Slides",
+      "zh": "免费 $0——基础对话，可用 Artifacts、Claude Design、Docs、Sheets 与 Slides",
+      "ja": "無料 $0——基本的な対話。Artifacts、Claude Design、Docs、Sheets、Slidesが利用可能",
+      "es": "Gratis 0 US$ — conversación básica, artefactos, Claude Design, Docs, Sheets y Slides",
+      "fr": "Gratuit 0 $ — conversation basique, artefacts, Claude Design, Docs, Sheets et Slides"
     },
     "pro": {
-      "en": "$20/month (Claude Opus 5.5, advanced)",
-      "zh": "$20/月（Claude Opus 5.5、高级功能）",
-      "ja": "月額20ドル（Claude Opus 5.5、高度な機能）",
-      "es": "20 $/mes (Claude Opus 5.5, avanzado)",
-      "fr": "20 $/mois (Claude Opus 5.5, avancé)"
+      "en": "Pro $20/month — hand off and schedule tasks, Claude Code, Claude in Chrome, connectors, monthly and annual billing",
+      "zh": "Pro $20/月——可移交与安排任务、Claude Code、Chrome 版 Claude、连接器，支持月付与年付",
+      "ja": "Pro は月額20ドル——タスクの引き継ぎと予約、Claude Code、Chrome版Claude、コネクタ。月払い・年払い可",
+      "es": "Pro 20 US$/mes — delega y programa tareas, Claude Code, Claude en Chrome, conectores; mensual o anual",
+      "fr": "Pro 20 $/mois — délégation et planification de tâches, Claude Code, Claude dans Chrome, connecteurs ; mensuel ou annuel"
     },
     "max": {
-      "en": "$100–200/month (Max, higher usage)",
-      "zh": "$100–200/月（Max、更高用量）",
-      "ja": "月額100〜200ドル（Max、高い利用量）",
-      "es": "100–200 $/mes (Max, mayor uso)",
-      "fr": "100–200 $/mois (Max, usage supérieur)"
+      "en": "Max $100/month — 5x Pro usage every 5 hours and every week, Fable included, $100/month in API credits",
+      "zh": "Max $100/月——每 5 小时与每周用量为 Pro 的 5 倍、含 Fable、每月 $100 API 额度",
+      "ja": "Max は月額100ドル——5時間ごとと週ごとの利用枠がProの5倍、Fable込み、月100ドルのAPIクレジット",
+      "es": "Max 100 US$/mes — 5 veces el uso de Pro cada 5 horas y cada semana, Fable incluido, 100 US$/mes en créditos de API",
+      "fr": "Max 100 $/mois — 5 fois l'usage de Pro toutes les 5 heures et chaque semaine, Fable inclus, 100 $/mois de crédits API"
     },
-    "team": {
-      "en": "$25/user/month (team)",
-      "zh": "$25/人/月（团队协作）",
-      "ja": "1ユーザー月額25ドル（チーム）",
-      "es": "25 $/usuario/mes (equipo)",
-      "fr": "25 $/utilisateur/mois (équipe)"
+    "ultra": {
+      "en": "Ultra $200/month — no 5-hour limit for verified accounts, 10x Pro weekly usage, $200/month in API credits",
+      "zh": "Ultra $200/月——验证账户无 5 小时限制、每周用量为 Pro 的 10 倍、每月 $200 API 额度",
+      "ja": "Ultra は月額200ドル——認証アカウントは5時間制限なし、週ごとの利用枠がProの10倍、月200ドルのAPIクレジット",
+      "es": "Ultra 200 US$/mes — sin límite de 5 horas para cuentas verificadas, 10 veces el uso semanal de Pro, 200 US$/mes en créditos de API",
+      "fr": "Ultra 200 $/mois — pas de limite de 5 heures pour les comptes vérifiés, 10 fois l'usage hebdomadaire de Pro, 200 $/mois de crédits API"
     },
     "enterprise": {
-      "en": "Custom pricing (enterprise)",
-      "zh": "定制价格（企业级）",
-      "ja": "カスタム料金（エンタープライズ）",
-      "es": "Precio personalizado (empresa)",
-      "fr": "Tarif personnalisé (entreprise)"
+      "en": "Team and Enterprise — custom pricing with SSO, audit logs and SCIM",
+      "zh": "Team 与 Enterprise——定制价格，含 SSO、审计日志与 SCIM",
+      "ja": "TeamとEnterprise——カスタム料金。SSO、監査ログ、SCIM付き",
+      "es": "Team y Enterprise — precio personalizado con SSO, registros de auditoría y SCIM",
+      "fr": "Team et Enterprise — tarif personnalisé avec SSO, journaux d'audit et SCIM"
     }
   },
   "useCases": {
@@ -180,11 +180,11 @@
     ]
   },
   "latestUpdate": {
-    "en": "Anthropic released Claude Opus 5.5 on 2026-09-22, saying it matches Claude Fable 5.1 on most work while costing 40% less to run than Opus 5. The API model list now reads Fable 5.1, Opus 5.5, Sonnet 5.5 and Haiku 5.5, with Opus 4.5/4.6 and Haiku 4.5 kept as legacy entries.",
-    "zh": "2026-09-22 Anthropic 发布 Claude Opus 5.5，官方说明其在多数任务上达到 Claude Fable 5.1 的水平、运行成本比 Opus 5 低 40%。API 模型清单目前为 Fable 5.1、Opus 5.5、Sonnet 5.5、Haiku 5.5，Opus 4.5/4.6 与 Haiku 4.5 作为旧版仍可查。",
-    "ja": "2026-09-22 に Anthropic が Claude Opus 5.5 を公開。公式説明では多数のタスクで Claude Fable 5.1 に匹敵し、Opus 5 より実行コストが40%低い。API のモデル一覧は現在 Fable 5.1、Opus 5.5、Sonnet 5.5、Haiku 5.5 で、Opus 4.5/4.6 と Haiku 4.5 はレガシー扱いで残る。",
-    "es": "Anthropic publicó Claude Opus 5.5 el 2026-09-22 y afirma que iguala a Claude Fable 5.1 en la mayoría de tareas costando un 40% menos que Opus 5. La lista de modelos de la API es hoy Fable 5.1, Opus 5.5, Sonnet 5.5 y Haiku 5.5, con Opus 4.5/4.6 y Haiku 4.5 como entradas heredadas.",
-    "fr": "Anthropic a publié Claude Opus 5.5 le 2026-09-22, en indiquant qu'il égale Claude Fable 5.1 sur la plupart des tâches pour un coût d'exécution inférieur de 40 % à Opus 5. La liste des modèles de l'API affiche Fable 5.1, Opus 5.5, Sonnet 5.5 et Haiku 5.5, Opus 4.5/4.6 et Haiku 4.5 restant référencés en héritage."
+    "en": "Pricing re-checked on 2026-12-26: Free $0, Pro $20, Max $100, Ultra $200/month (Ultra replaces the previous Max upper tier)",
+    "zh": "2026-12-26 核价：免费 $0、Pro $20、Max $100、Ultra $200/月（Ultra 取代原先 Max 的上限档）",
+    "ja": "2026-12-26 核价：無料0ドル、Proは20ドル、Maxは100ドル、Ultraは月200ドル（Ultraが従来のMax上位枠を置き換え）",
+    "es": "Precio reverificado el 26-12-2026: Gratis 0 US$, Pro 20 US$, Max 100 US$, Ultra 200 US$/mes (Ultra sustituye el antiguo tope de Max)",
+    "fr": "Tarifs revérifiés le 26-12-2026 : Gratuit 0 $, Pro 20 $, Max 100 $, Ultra 200 $/mois (Ultra remplace l'ancien plafond de Max)"
   },
   "verdict": {
     "badge": "Highly Recommended",
@@ -263,9 +263,9 @@
     }
   },
   "meta": {
-    "lastVerified": "2026-10-15",
-    "verdictDate": "2026-07-27",
-    "pricingVerified": "2026-07-27",
+    "lastVerified": "2026-12-26",
+    "verdictDate": "2026-12-26",
+    "pricingVerified": "2026-12-26",
     "pricingUrl": "https://claude.com/pricing"
   },
   "pricingInfo": {

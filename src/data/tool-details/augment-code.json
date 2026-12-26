@@ -42,19 +42,26 @@
     ]
   },
   "pricing": {
-    "free": {
-      "en": "No free plan — Augment Code is sold to teams and enterprises only, though trials are available on request",
-      "zh": "没有免费版——Augment Code 只面向团队与企业销售，可按需申请试用",
-      "ja": "無料プランなし。Augment Codeはチーム・エンタープライズ向け専売。トライアルはリクエストで利用可能",
-      "es": "Sin plan gratuito: Augment Code se vende solo a equipos y empresas, aunque hay pruebas disponibles bajo petición",
-      "fr": "Pas de plan gratuit — Augment Code n'est vendu qu'aux équipes et entreprises, avec des essais disponibles sur demande"
+    "standard": {
+      "en": "Standard $20/month flat, no per-seat charge — up to 50 seats with $20 of monthly usage across LLM, Context Engine and compute",
+      "zh": "Standard $20/月统一价，不按席位收费——最多 50 席，每月含 $20 的 LLM、Context Engine 与算力用量",
+      "ja": "Standard は月額20ドルの定額で席単位の課金なし——最大50席、月20ドルのLLM・Context Engine・計算資源の利用枠付き",
+      "es": "Standard 20 US$/mes fijo, sin cargo por plaza — hasta 50 plazas con 20 US$ de uso mensual en LLM, Context Engine y cómputo",
+      "fr": "Standard 20 $/mois forfaitaire, sans frais par siège — jusqu'à 50 sièges avec 20 $ d'usage mensuel en LLM, Context Engine et calcul"
     },
-    "paid": {
-      "en": "Business: $100/month flat per team (up to 50 seats, no per-seat fee) including a $100 usage pool shared across the team; LLM usage billed at provider list price + 40% service fee, top-ups valid 12 months. Enterprise: custom, adds SSO/OIDC/SCIM, CMEK, ISO 42001 and data residency",
-      "zh": "Business 版：100 美元/月/团队固定价（最多 50 席，无席位费），含全团队共享的 100 美元用量池；LLM 用量按供应商牌价 + 40% 服务费计，充值 12 个月内有效。企业版定制，增加 SSO/OIDC/SCIM、CMEK、ISO 42001 与数据驻留",
-      "ja": "Business版：チームあたり月額100ドル固定（最大50席、席課金なし）、チーム全体で共有する100ドル分の利用プールを含む。LLM利用はプロバイダー定価+40%のサービス料で課金、チャージは12ヶ月有効。エンタープライズ版は個別見積りで、SSO/OIDC/SCIM、CMEK、ISO 42001、データレジデンシーを追加",
-      "es": "Business: 100 $/mes fijos por equipo (hasta 50 puestos, sin cuota por asiento) con un fondo de uso de 100 $ compartido por todo el equipo; el uso de LLM se factura a precio de lista del proveedor + 40% de tarifa de servicio, las recargas valen 12 meses. Enterprise: personalizado, añade SSO/OIDC/SCIM, CMEK, ISO 42001 y residencia de datos",
-      "fr": "Business : 100 $/mois forfaitaires par équipe (jusqu'à 50 sièges, sans frais par siège) avec un pool d'usage de 100 $ partagé par toute l'équipe ; l'usage LLM est facturé au tarif catalogue du fournisseur + 40 % de frais de service, les recharges valent 12 mois. Enterprise : sur mesure, ajoute SSO/OIDC/SCIM, CMEK, ISO 42001 et résidence des données"
+    "business": {
+      "en": "Business $100/month flat, no per-seat charge — up to 50 seats with $100 of monthly usage, Cosmos, CLI access, MCP and native tools, SOC 2 Type II",
+      "zh": "Business $100/月统一价，不按席位收费——最多 50 席、每月 $100 用量、含 Cosmos、CLI、MCP 与原生工具、SOC 2 Type II",
+      "ja": "Business は月額100ドルの定額で席単位の課金なし——最大50席、月100ドルの利用枠、Cosmos、CLI、MCPとネイティブツール、SOC 2 Type II付き",
+      "es": "Business 100 US$/mes fijo, sin cargo por plaza — hasta 50 plazas, 100 US$ de uso mensual, Cosmos, CLI, MCP y herramientas nativas, SOC 2 Type II",
+      "fr": "Business 100 $/mois forfaitaire, sans frais par siège — jusqu'à 50 sièges, 100 $ d'usage mensuel, Cosmos, CLI, MCP et outils natifs, SOC 2 Type II"
+    },
+    "enterprise": {
+      "en": "Enterprise — custom pricing with bespoke usage limits, SSO/OIDC/SCIM, CMEK, ISO 42001 compliance and dedicated support",
+      "zh": "Enterprise——定制价格，含定制用量上限、SSO/OIDC/SCIM、CMEK、ISO 42001 合规与专属支持",
+      "ja": "Enterprise——カスタム料金。カスタム利用枠、SSO/OIDC/SCIM、CMEK、ISO 42001準拠、専任サポート付き",
+      "es": "Enterprise — precio personalizado con límites de uso a medida, SSO/OIDC/SCIM, CMEK, cumplimiento ISO 42001 y soporte dedicado",
+      "fr": "Enterprise — tarif personnalisé avec limites d'usage sur mesure, SSO/OIDC/SCIM, CMEK, conformité ISO 42001 et support dédié"
     }
   },
   "useCases": {
@@ -154,11 +161,11 @@
     ]
   },
   "latestUpdate": {
-    "en": "2026: Augment Code consolidates pricing into a flat $100/month Business plan (up to 50 seats, pooled usage, LLM at list price +40%) plus custom Enterprise, launches the Cosmos parallel-agent product, and earns ISO 42001 alongside SOC 2 Type II",
-    "zh": "2026 年：Augment Code 将定价整合为 100 美元/月的 Business 固定档（最多 50 席、用量池共享、LLM 按牌价 +40% 计费）加定制企业版，推出并行智能体新品 Cosmos，并在 SOC 2 Type II 之外拿下 ISO 42001 认证",
-    "ja": "2026年：Augment Codeは料金を月額100ドルのBusiness定額プラン（最大50席、利用プール共有、LLMは定価+40%）とカスタムのエンタープライズ版に集約。並列エージェント新製品Cosmosを発表し、SOC 2 Type IIに加えISO 42001認証を取得",
-    "es": "2026: Augment Code consolida su precio en un plan Business fijo de 100 $/mes (hasta 50 puestos, uso compartido, LLM a precio de lista +40%) más Enterprise personalizado, lanza el producto de agentes paralelos Cosmos y obtiene ISO 42001 junto a SOC 2 Type II",
-    "fr": "2026 : Augment Code consolide sa tarification en un plan Business forfaitaire à 100 $/mois (jusqu'à 50 sièges, usage mutualisé, LLM au tarif catalogue +40 %) plus un Enterprise sur mesure, lance le produit d'agents parallèles Cosmos et obtient ISO 42001 en plus de SOC 2 Type II"
+    "en": "Pricing re-checked on 2026-12-26: Standard $20/month and Business $100/month are flat per team with up to 50 seats; there is no free plan",
+    "zh": "2026-12-26 核价：Standard $20/月、Business $100/月均为每团队统一价（含最多 50 席）；无免费档",
+    "ja": "2026-12-26 核价：Standardは月20ドル、Businessは月100ドルでいずれもチーム定額（最大50席）。無料プランなし",
+    "es": "Precio reverificado el 26-12-2026: Standard 20 US$/mes y Business 100 US$/mes son fijos por equipo con hasta 50 plazas; no hay plan gratuito",
+    "fr": "Tarifs revérifiés le 26-12-2026 : Standard 20 $/mois et Business 100 $/mois sont forfaitaires par équipe avec jusqu'à 50 sièges ; pas d'offre gratuite"
   },
   "verdict": {
     "badge": "For Specific Needs",
@@ -227,9 +234,9 @@
     }
   },
   "meta": {
-    "lastVerified": "2026-07-27",
-    "verdictDate": "2026-07-27",
-    "pricingVerified": "2026-07-27",
+    "lastVerified": "2026-12-26",
+    "verdictDate": "2026-12-26",
+    "pricingVerified": "2026-12-26",
     "pricingUrl": "https://www.augmentcode.com/pricing"
   },
   "pricingInfo": {

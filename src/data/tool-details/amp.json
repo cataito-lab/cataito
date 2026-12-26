@@ -42,19 +42,33 @@
     ]
   },
   "pricing": {
-    "free": {
-      "en": "Amp Free (ad-supported, training-data trade-off) closed to new signups in February 2026; existing users keep access for now.",
-      "zh": "Amp Free（广告支持、以训练数据为交换）已于 2026 年 2 月停止新注册；存量用户暂时保留使用权。",
-      "ja": "Amp Free（広告付き・訓練データとの交換）は2026年2月に新規受付を停止。既存ユーザーは当面利用可能。",
-      "es": "Amp Free (con anuncios, a cambio de datos de entrenamiento) cerró a nuevos registros en febrero de 2026; los usuarios existentes mantienen el acceso por ahora.",
-      "fr": "Amp Free (financé par la pub, en échange de données d'entraînement) est fermé aux nouvelles inscriptions depuis février 2026 ; les utilisateurs existants gardent l'accès pour l'instant."
+    "hobby": {
+      "en": "Hobby (Free) — the full Amp experience, unlimited self-hosted orbs and runners, public and private repositories",
+      "zh": "Hobby（免费）——完整 Amp 体验、无限自托管 orb 与 runner、公开与私有仓库",
+      "ja": "Hobby（無料）——Ampの全機能、セルフホストのorbとrunnerは無制限、公開・非公開リポジトリ",
+      "es": "Hobby (Gratis) — la experiencia completa de Amp, orbs y runners autoalojados ilimitados, repositorios públicos y privados",
+      "fr": "Hobby (Gratuit) — l'expérience Amp complète, orbs et runners auto-hébergés illimités, dépôts publics et privés"
     },
-    "paid": {
-      "en": "Subscriptions launched in beta in July 2026: Megawatt at $20/month and Gigawatt at $200/month with usage allowances, while classic pay-as-you-go credits remain available. (Verified against the official pricing page, 2026-07-29.)",
-      "zh": "订阅制于 2026 年 7 月以 Beta 推出：Megawatt $20/月、Gigawatt $200/月并含用量额度，经典的按量付费 credits 依然保留。（对照官方定价页核实，2026-07-29。）",
-      "ja": "サブスクリプションは2026年7月にベータで開始：Megawattは月$20、Gigawattは月$200で利用枠付き。従来の従量課金クレジットも引き続き利用可能。（公式価格ページと照合、2026-07-29。）",
-      "es": "Las suscripciones llegaron en beta en julio de 2026: Megawatt a $20/mes y Gigawatt a $200/mes con asignaciones de uso, mientras los créditos de pago por uso clásicos siguen disponibles. (Verificado con la página oficial de precios, 2026-07-29.)",
-      "fr": "Les abonnements sont arrivés en bêta en juillet 2026 : Megawatt à 20 $/mois et Gigawatt à 200 $/mois avec des quotas d'usage, les crédits classiques à la consommation restant disponibles. (Vérifié avec la page tarifaire officielle, 2026-07-29.)"
+    "individual": {
+      "en": "Individual $20/month — $20 of Amp credits a month, 45,000 orb minutes, unlimited repositories, custom Portal domains",
+      "zh": "Individual $20/月——每月 $20 Amp 额度、45,000 orb 分钟、无限仓库、自定义 Portal 域名",
+      "ja": "Individual は月額20ドル——月20ドルのAmpクレジット、45,000 orb分、リポジトリ無制限、Portalの独自ドメイン",
+      "es": "Individual 20 US$/mes — 20 US$ de créditos Amp al mes, 45.000 minutos de orb, repositorios ilimitados, dominios de Portal propios",
+      "fr": "Individual 20 $/mois — 20 $ de crédits Amp par mois, 45 000 minutes d'orb, dépôts illimités, domaines Portal personnalisés"
+    },
+    "teams": {
+      "en": "Teams — no extra charge: each member's tier plus SAML/OIDC SSO, service accounts, shared billing and admin controls",
+      "zh": "Teams——不额外收费：按成员档位计费，另含 SAML/OIDC SSO、服务账号、统一计费与管理控制",
+      "ja": "Teams——追加料金なし：各メンバーのプランに加え、SAML/OIDC SSO、サービスアカウント、請求と管理を一本化",
+      "es": "Teams — sin coste adicional: el nivel de cada miembro más SAML/OIDC SSO, cuentas de servicio y facturación y administración compartidas",
+      "fr": "Teams — sans surcoût : l'offre de chaque membre plus SAML/OIDC SSO, comptes de service, facturation et administration partagées"
+    },
+    "enterprise": {
+      "en": "Enterprise — custom pricing with SCIM, audit logs, SIEM, network and MCP controls, priority support",
+      "zh": "Enterprise——定制价格，含 SCIM、审计日志、SIEM、网络与 MCP 控制、优先支持",
+      "ja": "Enterprise——カスタム料金。SCIM、監査ログ、SIEM、ネットワークとMCPの制御、優先サポート付き",
+      "es": "Enterprise — precio personalizado con SCIM, registros de auditoría, SIEM, controles de red y MCP y soporte prioritario",
+      "fr": "Enterprise — tarif personnalisé avec SCIM, journaux d'audit, SIEM, contrôles réseau et MCP et support prioritaire"
     }
   },
   "useCases": {
@@ -154,11 +168,11 @@
     ]
   },
   "latestUpdate": {
-    "en": "2026: now independent from Sourcegraph (spun out December 2025), Amp retired its VS Code extension to go CLI + web, closed Amp Free to new signups, and launched Megawatt ($20) and Gigawatt ($200) subscriptions in beta — with Orbs remote agents as the flagship capability.",
-    "zh": "2026 年：从 Sourcegraph 独立（2025 年 12 月拆分）后，Amp 砍掉 VS Code 扩展转向 CLI + Web，关闭 Amp Free 新注册，并以 Beta 推出 Megawatt（$20）与 Gigawatt（$200）订阅——旗舰能力是 Orbs 远程智能体。",
-    "ja": "2026年：Sourcegraphから独立（2025年12月分社）したAmpは、VS Code拡張を廃止してCLI + Webへ移行し、Amp Freeの新規受付を停止、Megawatt（$20）とGigawatt（$200）のサブスクリプションをベータで開始——旗艦機能はOrbsリモートエージェント。",
-    "es": "2026: ya independiente de Sourcegraph (escindida en diciembre de 2025), Amp retiró su extensión de VS Code para ser CLI + web, cerró Amp Free a nuevos registros y lanzó en beta las suscripciones Megawatt ($20) y Gigawatt ($200) — con los agentes remotos Orbs como capacidad estrella.",
-    "fr": "2026 : désormais indépendante de Sourcegraph (scission en décembre 2025), Amp a retiré son extension VS Code pour passer en CLI + web, fermé Amp Free aux nouvelles inscriptions et lancé en bêta les abonnements Megawatt (20 $) et Gigawatt (200 $) — avec les agents distants Orbs comme capacité phare."
+    "en": "Pricing re-checked on 2026-12-26: Hobby free, Individual $20/month, Teams at no extra charge, Enterprise custom (the earlier Megawatt/Gigawatt tiers are gone)",
+    "zh": "2026-12-26 核价：Hobby 免费、Individual $20/月、Teams 不额外收费、Enterprise 定制（原先的 Megawatt/Gigawatt 档已取消）",
+    "ja": "2026-12-26 核价：Hobbyは無料、Individualは月20ドル、Teamsは追加料金なし、Enterpriseはカスタム（従来のMegawatt/Gigawattは廃止）",
+    "es": "Precio reverificado el 26-12-2026: Hobby gratis, Individual 20 US$/mes, Teams sin coste adicional, Enterprise personalizado (desaparecen Megawatt/Gigawatt)",
+    "fr": "Tarifs revérifiés le 26-12-2026 : Hobby gratuit, Individual 20 $/mois, Teams sans surcoût, Enterprise sur mesure (les offres Megawatt/Gigawatt ont disparu)"
   },
   "verdict": {
     "badge": "Worth Trying",
@@ -227,9 +241,9 @@
     }
   },
   "meta": {
-    "lastVerified": "2026-07-29",
-    "verdictDate": "2026-07-29",
-    "pricingVerified": "2026-07-29",
+    "lastVerified": "2026-12-26",
+    "verdictDate": "2026-12-26",
+    "pricingVerified": "2026-12-26",
     "pricingUrl": "https://ampcode.com/pricing"
   },
   "pricingInfo": {

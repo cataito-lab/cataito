@@ -43,32 +43,39 @@
   },
   "pricing": {
     "free": {
-      "en": "Personal free version",
-      "zh": "个人免费版",
-      "ja": "個人向け無料版",
-      "es": "Versión gratuita personal",
-      "fr": "Version gratuite personnelle"
+      "en": "Free plan $0 — limited chat and agent usage, CLI and agent mode included",
+      "zh": "免费版 $0——对话与 Agent 用量受限，含 CLI 与 Agent 模式",
+      "ja": "無料プラン0ドル——チャットとエージェントの利用が制限付き、CLIとエージェントモード込み",
+      "es": "Plan gratuito 0 US$ — uso limitado de chat y agentes; incluye CLI y modo agente",
+      "fr": "Offre gratuite 0 $ — usage limité du chat et des agents ; CLI et mode agent inclus"
     },
     "pro": {
-      "en": "$10/month (personal pro)",
-      "zh": "$10/月（个人专业版）",
-      "ja": "月額10ドル（個人 Pro）",
-      "es": "10 $/mes (pro personal)",
-      "fr": "10 $/mois (pro personnel)"
+      "en": "Pro $15/month — $10 base AI credits plus a $5/month flex allotment, agent mode, code review, Copilot CLI",
+      "zh": "Pro $15/月——含 $10 基础 AI 额度 + 每月 $5 弹性额度，可用 Agent 模式、代码审查、Copilot CLI",
+      "ja": "Pro は月額15ドル——基本AIクレジット10ドル＋月5ドルのフレックス枠。エージェントモード、コードレビュー、Copilot CLIが利用可能",
+      "es": "Pro 15 US$/mes — 10 US$ de créditos base más 5 US$/mes flexibles; modo agente, revisión de código y Copilot CLI",
+      "fr": "Pro 15 $/mois — 10 $ de crédits de base plus 5 $/mois flexibles ; mode agent, revue de code et Copilot CLI"
+    },
+    "pro-plus": {
+      "en": "Pro+ $70/month — $39 base AI credits plus $31/month flex allotment, highest individual tier below Max",
+      "zh": "Pro+ $70/月——含 $39 基础额度 + 每月 $31 弹性额度，是 Max 以下最高的个人档",
+      "ja": "Pro+ は月額70ドル——基本クレジット39ドル＋月31ドルのフレックス枠。Max未満で最高の個人プラン",
+      "es": "Pro+ 70 US$/mes — 39 US$ de créditos base más 31 US$/mes flexibles; el nivel individual más alto por debajo de Max",
+      "fr": "Pro+ 70 $/mois — 39 $ de crédits de base plus 31 $/mois flexibles ; le niveau individuel le plus haut sous Max"
+    },
+    "max": {
+      "en": "Max $200/month — $100 base AI credits plus $100/month flex allotment, the largest individual allowance",
+      "zh": "Max $200/月——含 $100 基础额度 + 每月 $100 弹性额度，个人档中额度最高",
+      "ja": "Max は月額200ドル——基本クレジット100ドル＋月100ドルのフレックス枠。個人プランで最大の枠",
+      "es": "Max 200 US$/mes — 100 US$ de créditos base más 100 US$/mes flexibles; la mayor asignación individual",
+      "fr": "Max 200 $/mois — 100 $ de crédits de base plus 100 $/mois flexibles ; l'allocation individuelle la plus élevée"
     },
     "business": {
-      "en": "$19/user/month (business)",
-      "zh": "$19/人/月（企业版）",
-      "ja": "1ユーザー月額19ドル（ビジネス）",
-      "es": "19 $/usuario/mes (empresas)",
-      "fr": "19 $/utilisateur/mois (entreprise)"
-    },
-    "enterprise": {
-      "en": "$39/user/month (enterprise)",
-      "zh": "$39/人/月（企业高级版）",
-      "ja": "1ユーザー月額39ドル（エンタープライズ）",
-      "es": "39 $/usuario/mes (corporativo)",
-      "fr": "39 $/utilisateur/mois (entreprise avancée)"
+      "en": "Business and Enterprise — pooled AI credits shared org-wide with admin spend controls, quoted per seat",
+      "zh": "Business 与 Enterprise——AI 额度按组织共享池计费，含管理员支出控制，按席位报价",
+      "ja": "BusinessとEnterprise——AIクレジットは組織全体で共有プール、管理者による支出管理付き。シート単位の見積り",
+      "es": "Business y Enterprise — créditos de IA en un grupo compartido por la organización con controles de gasto para administradores, con precio por plaza",
+      "fr": "Business et Enterprise — crédits d'IA mutualisés à l'échelle de l'organisation avec contrôles de dépenses pour les admins, au prix par siège"
     }
   },
   "useCases": {
@@ -173,11 +180,11 @@
     ]
   },
   "latestUpdate": {
-    "en": "GitHub Copilot's supported-models page now lists the GPT-5 through GPT-6.1 line plus Claude Fable 5 / Fable 5.1; the Claude Opus 4.6 this page previously named has been superseded. Per the GitHub changelog, GPT-5.2 and GPT-5.2-Codex were deprecated on 2026-06-05 e-checked 2026-10-16: our pricingUrl had pointed at github.com/pricing (GitHub's general plan page, which does not carry Copilot tiers) and now points at the official github.com/features/copilot/plans. On that page $10/month and $39/month appear in the rendered text and $19 (per user) ships with the page data — the three prices we list match GitHub, so no pricing change was needed.",
-    "zh": "GitHub Copilot 官方支持模型页目前列有 GPT-5 至 GPT-6.1 系列，以及 Claude Fable 5 / Fable 5.1；本页此前写的 Claude Opus 4.6 已被换代。另据 GitHub changelog，GPT-5.2 与 GPT-5.2-Codex 已于 2026-06-05 弃用 026-10-16 复核：本站 pricingUrl 原先指向 github.com/pricing（GitHub 通用定价页，不含 Copilot 档位），已改为官方的 github.com/features/copilot/plans。在该页实测 $10/月与 $39/月以正文形式出现，$19（每人）随页面数据渲染 —— 本站所写三档价格与官方一致，无需改动。",
-    "ja": "GitHub Copilot の公式対応モデルページには現在 GPT-5 から GPT-6.1 系と Claude Fable 5 / Fable 5.1 が並ぶ。かつて記載した Claude Opus 4.6 は世代交代済み。GitHub changelog によれば GPT-5.2 と GPT-5.2-Codex は 2026-06-05 に非推奨化 026-10-16 再確認：当サイトの pricingUrl は github.com/pricing（Copilot のプランを載せていない GitHub 汎用価格ページ）を指していたため、公式の github.com/features/copilot/plans に修正した。当該ページでは $10/月と $39/月が本文に描画され、$19（1人あたり）はページデータとともに配信されている。当サイトの3档価格は公式と一致しており、価格の修正は不要。",
-    "es": "La página de modelos compatibles de GitHub Copilot enumera ahora la línea GPT-5 a GPT-6.1 más Claude Fable 5 / Fable 5.1; el Claude Opus 4.6 que citábamos ha sido sustituido. Según el changelog de GitHub, GPT-5.2 y GPT-5.2-Codex se retiraron el 2026-06-05 evisado el 2026-10-16: nuestro pricingUrl apuntaba a github.com/pricing (la página general de GitHub, que no incluye los planes de Copilot) y ahora apunta a la oficial github.com/features/copilot/plans. En esa página $10/mes y $39/mes aparecen en el texto renderizado y $19 (por usuario) llega con los datos de la página: los tres precios que publicamos coinciden con GitHub, sin necesidad de cambios.",
-    "fr": "La page des modèles pris en charge par GitHub Copilot liste désormais la gamme GPT-5 à GPT-6.1 ainsi que Claude Fable 5 / Fable 5.1 ; le Claude Opus 4.6 que nous citions a été remplacé. D'après le changelog GitHub, GPT-5.2 et GPT-5.2-Codex ont été retirés le 2026-06-05 evérifié le 2026-10-16 : notre pricingUrl pointait vers github.com/pricing (la page générale de GitHub, sans les offres Copilot) et renvoie désormais à la page officielle github.com/features/copilot/plans. On y voit $10/mois et $39/mois dans le texte rendu, et $19 (par utilisateur) arrive avec les données de la page — nos trois tarifs correspondent à GitHub, aucune correction nécessaire."
+    "en": "Pricing re-checked on 2026-12-26: Copilot now bills in GitHub AI Credits — Pro $15/mo ($10 base + $5 flex), Pro+ $70/mo, Max $200/mo",
+    "zh": "2026-12-26 核价：Copilot 改用 GitHub AI Credits 计费——Pro $15/月（$10 基础 + $5 弹性）、Pro+ $70/月、Max $200/月",
+    "ja": "2026-12-26 核价：CopilotはGitHub AIクレジット課金に移行——Proは月15ドル（基本10ドル＋フレックス5ドル）、Pro+は月70ドル、Maxは月200ドル",
+    "es": "Precio reverificado el 26-12-2026: Copilot ahora factura en GitHub AI Credits — Pro 15 US$/mes (10 base + 5 flex), Pro+ 70 US$/mes, Max 200 US$/mes",
+    "fr": "Tarifs revérifiés le 26-12-2026 : Copilot facture désormais en GitHub AI Credits — Pro 15 $/mois (10 de base + 5 flex), Pro+ 70 $/mois, Max 200 $/mois"
   },
   "verdict": {
     "badge": "Highly Recommended",
@@ -256,9 +263,9 @@
     }
   },
   "meta": {
-    "lastVerified": "2026-10-16",
-    "verdictDate": "2026-07-27",
-    "pricingVerified": "2026-10-16",
+    "lastVerified": "2026-12-26",
+    "verdictDate": "2026-12-26",
+    "pricingVerified": "2026-12-26",
     "pricingUrl": "https://github.com/features/copilot/plans"
   },
   "pricingInfo": {
