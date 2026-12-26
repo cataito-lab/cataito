@@ -43,18 +43,32 @@
   },
   "pricing": {
     "free": {
-      "en": "A free plan gives about 100 compute units a day to try image, video and 3D generation with the standard models.",
-      "zh": "免费档每日约 100 个计算单位，可试用标准模型的图像、视频与 3D 生成。",
-      "ja": "無料プランでは1日約100の計算ユニットが付与され、標準モデルで画像・動画・3D生成を試せる。",
-      "es": "Un plan gratuito ofrece unas 100 unidades de cómputo al día para probar la generación de imagen, vídeo y 3D con los modelos estándar.",
-      "fr": "Un plan gratuit offre environ 100 unités de calcul par jour pour essayer la génération d'image, vidéo et 3D avec les modèles standard."
+      "en": "Free $0 — 100 compute units a day with access to real-time models, LoRA training and a commercial licence",
+      "zh": "免费 $0——每天 100 计算单位，可用实时模型、LoRA 训练与商用授权",
+      "ja": "無料 $0——1日100コンピュートユニット。リアルタイムモデル、LoRA訓練、商用ライセンスが利用可能",
+      "es": "Gratis 0 US$ — 100 unidades de cómputo al día con acceso a modelos en tiempo real, entrenamiento LoRA y licencia comercial",
+      "fr": "Gratuit 0 $ — 100 unités de calcul par jour avec accès aux modèles temps réel, entraînement LoRA et licence commerciale"
     },
-    "paid": {
-      "en": "Paid plans are metered by monthly compute units — roughly Basic ~5,000, Pro ~20,000 and Max ~60,000 units — with yearly billing saving about 40% and pricing in the ~$10–60/month range depending on tier and billing. The API is priced separately. (Verified against the official pricing page, 2026-07-28; exact dollar amounts are rendered dynamically, so treat figures as approximate.)",
-      "zh": "付费档按每月计算单位计费——大致 Basic 约 5,000、Pro 约 20,000、Max 约 60,000 单位——年付约省 40%，视档位与计费方式落在约 $10–60/月区间。API 单独计价。（对照官方定价页核实，2026-07-28；美元数字为动态渲染，请将金额视为约值。）",
-      "ja": "有料プランは月間計算ユニットで従量課金——おおよそBasic約5,000、Pro約20,000、Max約60,000ユニット——年払いで約40%節約でき、プランと支払い方式により月$10〜60程度。APIは別料金。（公式価格ページと照合、2026-07-28。ドル金額は動的表示のため概算として扱う。）",
-      "es": "Los planes de pago se miden por unidades de cómputo mensuales — aproximadamente Basic ~5000, Pro ~20 000 y Max ~60 000 unidades — con facturación anual que ahorra un ~40% y precios en el rango de ~$10–60/mes según nivel y facturación. La API se cobra aparte. (Verificado con la página oficial de precios, 2026-07-28; las cifras en dólares se muestran dinámicamente, trátalas como aproximadas.)",
-      "fr": "Les plans payants sont mesurés en unités de calcul mensuelles — environ Basic ~5 000, Pro ~20 000 et Max ~60 000 unités — la facturation annuelle faisant économiser ~40 %, avec des prix dans la fourchette ~10–60 $/mois selon l'offre et la facturation. L'API est facturée séparément. (Vérifié avec la page tarifaire officielle, 2026-07-28 ; les montants en dollars sont affichés dynamiquement, à considérer comme approximatifs.)"
+    "basic": {
+      "en": "Basic $9/month ($5/month billed yearly) — 5,000 units a month, about 200 Nano Banana generations or 16 Seedance videos",
+      "zh": "Basic $9/月（年付 $5/月）——每月 5,000 单位，约 200 张 Nano Banana 或 16 段 Seedance 视频",
+      "ja": "Basic は月額9ドル（年払いで月5ドル）——月5,000ユニット、Nano Banana約200枚またはSeedance動画16本",
+      "es": "Basic 9 US$/mes (5 US$/mes en anual) — 5.000 unidades al mes, unas 200 generaciones de Nano Banana o 16 vídeos de Seedance",
+      "fr": "Basic 9 $/mois (5 $/mois en annuel) — 5 000 unités par mois, environ 200 générations Nano Banana ou 16 vidéos Seedance"
+    },
+    "pro": {
+      "en": "Pro $42/month ($21/month billed yearly) — 20,000 units a month, about 803 Nano Banana generations or 65 Seedance videos, unlimited relaxed generations",
+      "zh": "Pro $42/月（年付 $21/月）——每月 20,000 单位，约 803 张 Nano Banana 或 65 段 Seedance 视频，不限量慢速生成",
+      "ja": "Pro は月額42ドル（年払いで月21ドル）——月20,000ユニット、Nano Banana約803枚またはSeedance動画65本、緩めの生成は無制限",
+      "es": "Pro 42 US$/mes (21 US$/mes en anual) — 20.000 unidades al mes, unas 803 generaciones de Nano Banana o 65 vídeos de Seedance, generaciones relajadas ilimitadas",
+      "fr": "Pro 42 $/mois (21 $/mois en annuel) — 20 000 unités par mois, environ 803 générations Nano Banana ou 65 vidéos Seedance, générations relax illimitées"
+    },
+    "enterprise": {
+      "en": "Higher tiers and Business are priced per compute units; the API is billed separately",
+      "zh": "更高档位与 Business 按计算单位计价；API 单独计费",
+      "ja": "上位プランとBusinessはコンピュートユニット単位の課金。APIは別料金",
+      "es": "Los planes superiores y Business se cobran por unidades de cómputo; la API se factura aparte",
+      "fr": "Les offres supérieures et Business sont facturées en unités de calcul ; l'API est facturée séparément"
     }
   },
   "useCases": {
@@ -154,11 +168,11 @@
     ]
   },
   "latestUpdate": {
-    "en": "2026: Krea kept expanding its all-in-one creative suite — real-time generation, its in-house Krea models, video and 3D, LoRA training and the Krea Nodes visual workflow builder — while serving a user base it puts at around 40 million and offering a developer API.",
-    "zh": "2026 年：Krea 持续扩展其一体化创作套件——实时生成、自研 Krea 模型、视频与 3D、LoRA 训练以及 Krea Nodes 可视化工作流编排器——服务其自称约 4000 万的用户群，并提供开发者 API。",
-    "ja": "2026年：Kreaはオールインワンの創作スイートを拡張し続けた——リアルタイム生成、自社Kreaモデル、動画・3D、LoRA学習、Krea Nodesの視覚的ワークフロービルダー——約4000万とする利用者基盤にサービスを提供し、開発者APIも用意する。",
-    "es": "2026: Krea siguió ampliando su suite creativa todo en uno — generación en tiempo real, sus modelos propios Krea, vídeo y 3D, entrenamiento LoRA y el constructor visual Krea Nodes — atendiendo a una base de usuarios que cifra en unos 40 millones y ofreciendo una API para desarrolladores.",
-    "fr": "2026 : Krea a continué d'étendre sa suite créative tout-en-un — génération temps réel, ses modèles maison Krea, vidéo et 3D, entraînement LoRA et le constructeur visuel Krea Nodes — au service d'une base d'utilisateurs qu'elle évalue à environ 40 millions et proposant une API développeur."
+    "en": "Pricing re-checked on 2026-12-26: Free (100 units/day), Basic $9/month ($5 annual), Pro $42/month ($21 annual)",
+    "zh": "2026-12-26 核价：免费（每天 100 单位）、Basic $9/月（年付 $5）、Pro $42/月（年付 $21）",
+    "ja": "2026-12-26 核价：無料（1日100ユニット）、Basicは月9ドル（年払い5ドル）、Proは月42ドル（年払い21ドル）",
+    "es": "Precio reverificado el 26-12-2026: Gratis (100 unidades/día), Basic 9 US$/mes (5 en anual), Pro 42 US$/mes (21 en anual)",
+    "fr": "Tarifs revérifiés le 26-12-2026 : Gratuit (100 unités/jour), Basic 9 $/mois (5 en annuel), Pro 42 $/mois (21 en annuel)"
   },
   "verdict": {
     "badge": "Recommended",
@@ -227,9 +241,9 @@
     }
   },
   "meta": {
-    "lastVerified": "2026-07-28",
-    "verdictDate": "2026-07-28",
-    "pricingVerified": "2026-07-28",
+    "lastVerified": "2026-12-26",
+    "verdictDate": "2026-12-26",
+    "pricingVerified": "2026-12-26",
     "pricingUrl": "https://www.krea.ai/pricing"
   },
   "pricingInfo": {

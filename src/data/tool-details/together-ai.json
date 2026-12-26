@@ -43,18 +43,18 @@
   },
   "pricing": {
     "free": {
-      "en": "A free tier of selected models (including Llama-family endpoints) lets you build and test without a credit card; new accounts also get starter credits.",
-      "zh": "精选模型免费档（含 Llama 系端点）无需信用卡即可开发测试；新账号另有入门额度。",
-      "ja": "厳選モデルの無料枠（Llama系エンドポイントを含む）でクレジットカードなしで開発・テスト可能。新規アカウントにはスタータークレジットも付与。",
-      "es": "Un nivel gratuito de modelos seleccionados (incluidos endpoints de la familia Llama) permite construir y probar sin tarjeta de crédito; las cuentas nuevas también reciben créditos iniciales.",
-      "fr": "Un niveau gratuit de modèles sélectionnés (dont des endpoints de la famille Llama) permet de développer et tester sans carte bancaire ; les nouveaux comptes reçoivent aussi des crédits de départ."
+      "en": "A free tier of selected models (including Llama-family endpoints) lets you build and test without a credit card; new accounts also get starter credits",
+      "zh": "部分模型（含 Llama 系列端点）有免费额度，无需绑卡即可试用；新账户还送启动额度",
+      "ja": "一部のモデル（Llama系エンドポイントを含む）に無料枠があり、カードなしで試せる。新規アカウントには開始クレジットも付く",
+      "es": "Un nivel gratuito de modelos seleccionados (incluidos los endpoints de la familia Llama) permite probar sin tarjeta; las cuentas nuevas reciben créditos iniciales",
+      "fr": "Un palier gratuit pour une sélection de modèles (dont les points de terminaison Llama) permet de tester sans carte ; les nouveaux comptes reçoivent des crédits de démarrage"
     },
     "paid": {
-      "en": "Pay-as-you-go token pricing, with the official page listing per-model input/output rates per million tokens (cached input cheaper). Samples checked 2026-10-16: Kimi K3 $3.00/$15.00, DeepSeek V4 Pro $1.32/$3.96, MiniMax M3 $0.30/$1.20, GLM-5.3 from $1.40; batch inference is half price, and dedicated endpoints plus GPU clusters bill by time at rates shown on the official page.",
-      "zh": "按量 token 计价，官方定价页按模型逐档列出输入/输出单价（每百万 token，缓存输入更低）。2026-10-16 实测样例：Kimi K3 $3.00/$15.00、DeepSeek V4 Pro $1.32/$3.96、MiniMax M3 $0.30/$1.20、GLM-5.3 $1.40 起；批量推理半价，专属端点与 GPU 集群按时长计费，单价见官方页。",
-      "ja": "トークン従量課金で、公式ページはモデル別の入力/出力単価（100 万トークンあたり、キャッシュ入力はより安い）を掲載。2026-10-16 実測例：Kimi K3 $3.00/$15.00、DeepSeek V4 Pro $1.32/$3.96、MiniMax M3 $0.30/$1.20、GLM-5.3 は $1.40 から。バッチ推論は半額、専用エンドポイントと GPU クラスタは時間課金で単価は公式ページ参照。",
-      "es": "Pago por token, con la página oficial listando tarifas de entrada/salida por millón de tokens según el modelo (la entrada en caché es más barata). Muestras verificadas el 2026-10-16: Kimi K3 $3.00/$15.00, DeepSeek V4 Pro $1.32/$3.96, MiniMax M3 $0.30/$1.20, GLM-5.3 desde $1.40; la inferencia por lotes cuesta la mitad, y los endpoints dedicados y clústeres GPU se facturan por tiempo según la página oficial.",
-      "fr": "Facturation à l'usage par token, la page officielle affichant les tarifs entrée/sortie par million de tokens selon le modèle (l'entrée en cache est moins chère). Exemples vérifiés le 2026-10-16 : Kimi K3 $3.00/$15.00, DeepSeek V4 Pro $1.32/$3.96, MiniMax M3 $0.30/$1.20, GLM-5.3 à partir de $1.40 ; l'inférence par lot est à moitié prix, et les endpoints dédiés comme les clusters GPU se facturent à la durée selon la page officielle."
+      "en": "Pay-as-you-go per-million-token rates, cached input cheaper: GLM-5.3 $1.26/$3.96, Kimi K3.1 Pro $2.00/$10.00, DeepSeek V4.1 Flash $0.24/$0.96, MiniMax M3.1 Flash $0.15/$0.60; provisioned throughput and dedicated clusters priced separately",
+      "zh": "按百万 token 计费，缓存输入更便宜：GLM-5.3 $1.26/$3.96、Kimi K3.1 Pro $2.00/$10.00、DeepSeek V4.1 Flash $0.24/$0.96、MiniMax M3.1 Flash $0.15/$0.60；预留吞吐与专属集群另行计价",
+      "ja": "100万トークン単位の従量課金でキャッシュ入力は割安：GLM-5.3は1.26/3.96ドル、Kimi K3.1 Proは2.00/10.00ドル、DeepSeek V4.1 Flashは0.24/0.96ドル、MiniMax M3.1 Flashは0.15/0.60ドル。プロビジョンドスループットと専用クラスタは別料金",
+      "es": "Tarifa por millón de tokens, con la entrada en caché más barata: GLM-5.3 1,26/3,96 US$, Kimi K3.1 Pro 2,00/10,00 US$, DeepSeek V4.1 Flash 0,24/0,96 US$, MiniMax M3.1 Flash 0,15/0,60 US$; el rendimiento aprovisionado y los clústeres dedicados se cobran aparte",
+      "fr": "Tarification au million de tokens, entrée en cache moins chère : GLM-5.3 1,26/3,96 $, Kimi K3.1 Pro 2,00/10,00 $, DeepSeek V4.1 Flash 0,24/0,96 $, MiniMax M3.1 Flash 0,15/0,60 $ ; le débit provisionné et les clusters dédiés sont facturés séparément"
     }
   },
   "useCases": {
@@ -154,11 +154,11 @@
     ]
   },
   "latestUpdate": {
-    "en": "2026: Together AI keeps racing model releases — DeepSeek, Qwen, Kimi and Llama variants appear on the platform within days — while building out the compute ladder: batch inference at half price, fine-tuning upgrades, and B200/H200 GPU clusters from $1.49/hr alongside its serverless API.",
-    "zh": "2026 年：Together AI 持续追平模型发布节奏——DeepSeek、Qwen、Kimi 与 Llama 变体数日内即上架——同时把算力阶梯做全：批量推理半价、微调升级、B200/H200 GPU 集群 $1.49/小时起，与 Serverless API 并行。",
-    "ja": "2026年：Together AIはモデルリリースへの追随を続けている——DeepSeek、Qwen、Kimi、Llamaの各バリアントが数日以内にプラットフォームに登場——同時にコンピュートのはしごを拡充：バッチ推論半額、ファインチューニングの強化、サーバーレスAPIと並ぶ$1.49/時からのB200/H200 GPUクラスター。",
-    "es": "2026: Together AI sigue el ritmo de los lanzamientos de modelos —variantes de DeepSeek, Qwen, Kimi y Llama aparecen en la plataforma en días— mientras completa la escalera de cómputo: inferencia por lotes a mitad de precio, mejoras de fine-tuning y clústeres GPU B200/H200 desde $1.49/hora junto a su API serverless.",
-    "fr": "2026 : Together AI suit le rythme des sorties de modèles — les variantes DeepSeek, Qwen, Kimi et Llama arrivent sur la plateforme en quelques jours — tout en complétant l'échelle de calcul : inférence par lots à moitié prix, fine-tuning amélioré et clusters GPU B200/H200 dès 1,49 $/h aux côtés de son API serverless."
+    "en": "Pricing re-checked on 2026-12-26: per-token rates updated (GLM-5.3 $1.26/$3.96, DeepSeek V4.1 Flash $0.24/$0.96, MiniMax M3.1 Flash $0.15/$0.60)",
+    "zh": "2026-12-26 核价：按 token 单价已更新（GLM-5.3 $1.26/$3.96、DeepSeek V4.1 Flash $0.24/$0.96、MiniMax M3.1 Flash $0.15/$0.60）",
+    "ja": "2026-12-26 核价：トークン単価を更新（GLM-5.3は1.26/3.96ドル、DeepSeek V4.1 Flashは0.24/0.96ドル、MiniMax M3.1 Flashは0.15/0.60ドル）",
+    "es": "Precio reverificado el 26-12-2026: tarifas por token actualizadas (GLM-5.3 1,26/3,96 US$, DeepSeek V4.1 Flash 0,24/0,96 US$, MiniMax M3.1 Flash 0,15/0,60 US$)",
+    "fr": "Tarifs revérifiés le 26-12-2026 : tarifs par token mis à jour (GLM-5.3 1,26/3,96 $, DeepSeek V4.1 Flash 0,24/0,96 $, MiniMax M3.1 Flash 0,15/0,60 $)"
   },
   "verdict": {
     "badge": "Recommended",
@@ -227,9 +227,9 @@
     }
   },
   "meta": {
-    "lastVerified": "2026-10-16",
-    "verdictDate": "2026-07-28",
-    "pricingVerified": "2026-10-16",
+    "lastVerified": "2026-12-26",
+    "verdictDate": "2026-12-26",
+    "pricingVerified": "2026-12-26",
     "pricingUrl": "https://www.together.ai/pricing"
   },
   "pricingInfo": {

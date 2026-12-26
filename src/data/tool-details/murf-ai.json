@@ -43,18 +43,32 @@
   },
   "pricing": {
     "free": {
-      "en": "The free trial grants only about 10 minutes of voice generation and downloads are locked — enough to judge quality, not to produce anything.",
-      "zh": "免费试用仅约 10 分钟语音生成且不能下载——够判断音质，不够做任何成品。",
-      "ja": "無料トライアルは約10分の音声生成のみでダウンロード不可——品質判断には足りるが制作には足りない。",
-      "es": "La prueba gratuita da solo unos 10 minutos de generación de voz y las descargas están bloqueadas — suficiente para juzgar la calidad, no para producir nada.",
-      "fr": "L'essai gratuit n'accorde qu'environ 10 minutes de génération vocale et les téléchargements sont verrouillés — assez pour juger la qualité, pas pour produire."
+      "en": "Free $0 — 10 projects, 10 minutes of voice generation, no downloads and no commercial rights",
+      "zh": "免费 $0——10 个项目、10 分钟语音生成，不可下载、不含商用授权",
+      "ja": "無料 $0——10プロジェクト、10分の音声生成、ダウンロード不可・商用利用権なし",
+      "es": "Gratis 0 US$ — 10 proyectos, 10 minutos de generación de voz, sin descargas ni derechos comerciales",
+      "fr": "Gratuit 0 $ — 10 projets, 10 minutes de génération vocale, sans téléchargement ni droits commerciaux"
     },
-    "paid": {
-      "en": "Creator is $29/month ($19/month billed yearly), Business $99/month ($66/month yearly) with more voices, users and dubbing; the API and Voice Agent platform are billed separately by usage. (Verified against the official pricing page, 2026-07-29.)",
-      "zh": "Creator $29/月（年付折合 $19/月），Business $99/月（年付折合 $66/月）含更多音色、席位与配音；API 与 Voice Agent 平台按用量单独计费。（对照官方定价页核实，2026-07-29。）",
-      "ja": "Creatorは月$29（年払いで月$19）、Businessは月$99（年払いで月$66）でボイス・ユーザー数・吹き替えが増量。APIとVoice Agentプラットフォームは使用量に応じて別課金。（公式価格ページと照合、2026-07-29。）",
-      "es": "Creator cuesta $29/mes ($19/mes con pago anual), Business $99/mes ($66/mes anual) con más voces, usuarios y doblaje; la API y la plataforma Voice Agent se facturan aparte por uso. (Verificado con la página oficial de precios, 2026-07-29.)",
-      "fr": "Creator coûte 29 $/mois (19 $/mois en annuel), Business 99 $/mois (66 $/mois en annuel) avec plus de voix, d'utilisateurs et de doublage ; l'API et la plateforme Voice Agent sont facturées séparément à l'usage. (Vérifié avec la page tarifaire officielle, 2026-07-29.)"
+    "creator": {
+      "en": "Creator $19/month ($228 billed annually) — 100 projects, 24 hours of voice generation a year, 200+ voices, commercial rights",
+      "zh": "Creator $19/月（年付 $228）——100 个项目、每年 24 小时语音生成、200+ 声音、含商用授权",
+      "ja": "Creator は月額19ドル（年額228ドル）——100プロジェクト、年24時間の音声生成、200以上の声、商用利用権付き",
+      "es": "Creator 19 US$/mes (228 US$/año) — 100 proyectos, 24 horas de generación de voz al año, más de 200 voces, derechos comerciales",
+      "fr": "Creator 19 $/mois (228 $/an) — 100 projets, 24 heures de génération vocale par an, plus de 200 voix, droits commerciaux"
+    },
+    "business": {
+      "en": "Business $66/month ($792 billed annually) — 500 projects, 96 hours of voice generation a year, business licence, audio-to-text",
+      "zh": "Business $66/月（年付 $792）——500 个项目、每年 96 小时语音生成、商业许可、音频转文字",
+      "ja": "Business は月額66ドル（年額792ドル）——500プロジェクト、年96時間の音声生成、ビジネスライセンス、音声からテキスト",
+      "es": "Business 66 US$/mes (792 US$/año) — 500 proyectos, 96 horas de generación de voz al año, licencia comercial, audio a texto",
+      "fr": "Business 66 $/mois (792 $/an) — 500 projets, 96 heures de génération vocale par an, licence commerciale, audio vers texte"
+    },
+    "enterprise": {
+      "en": "Enterprise — custom pricing with SSO, no training on your data and a dedicated success manager",
+      "zh": "Enterprise——定制价格，含 SSO、不用你的数据训练、专属客户成功经理",
+      "ja": "Enterprise——カスタム料金。SSO、データを訓練に使わない、専任のカスタマーサクセスマネージャー付き",
+      "es": "Enterprise — precio personalizado con SSO, sin entrenamiento con tus datos y gestor de éxito dedicado",
+      "fr": "Enterprise — tarif personnalisé avec SSO, pas d'entraînement sur vos données et un chargé de succès dédié"
     }
   },
   "useCases": {
@@ -154,11 +168,11 @@
     ]
   },
   "latestUpdate": {
-    "en": "2026: the Gen2 model now anchors the whole platform — voices, cloning and dubbing across 20+ languages — while Murf pushed hard into developer territory with its API and a Voice Agent platform for building conversational voice apps.",
-    "zh": "2026 年：Gen2 模型已成为整个平台的底座——20+ 语言的音色、克隆与配音全部基于它——同时 Murf 借 API 与 Voice Agent 平台大举进军开发者领域，支持构建对话式语音应用。",
-    "ja": "2026年：Gen2モデルがプラットフォーム全体の土台に——20以上の言語のボイス・クローン・吹き替えすべてを支える——同時にMurfはAPIと対話型音声アプリを作るVoice Agentプラットフォームで開発者領域へ強く進出。",
-    "es": "2026: el modelo Gen2 ancla ahora toda la plataforma — voces, clonación y doblaje en más de 20 idiomas — mientras Murf empujó fuerte hacia el terreno de desarrolladores con su API y una plataforma Voice Agent para apps de voz conversacionales.",
-    "fr": "2026 : le modèle Gen2 ancre désormais toute la plateforme — voix, clonage et doublage dans plus de 20 langues — tandis que Murf pousse fort côté développeurs avec son API et une plateforme Voice Agent pour créer des applications vocales conversationnelles."
+    "en": "Pricing re-checked on 2026-12-26: Free $0, Creator $19/month ($228/yr), Business $66/month ($792/yr)",
+    "zh": "2026-12-26 核价：免费 $0、Creator $19/月（年付 $228）、Business $66/月（年付 $792）",
+    "ja": "2026-12-26 核价：無料0ドル、Creatorは月19ドル（年228ドル）、Businessは月66ドル（年792ドル）",
+    "es": "Precio reverificado el 26-12-2026: Gratis 0 US$, Creator 19 US$/mes (228 US$/año), Business 66 US$/mes (792 US$/año)",
+    "fr": "Tarifs revérifiés le 26-12-2026 : Gratuit 0 $, Creator 19 $/mois (228 $/an), Business 66 $/mois (792 $/an)"
   },
   "verdict": {
     "badge": "Recommended",
@@ -227,9 +241,9 @@
     }
   },
   "meta": {
-    "lastVerified": "2026-07-29",
-    "verdictDate": "2026-07-29",
-    "pricingVerified": "2026-07-29",
+    "lastVerified": "2026-12-26",
+    "verdictDate": "2026-12-26",
+    "pricingVerified": "2026-12-26",
     "pricingUrl": "https://murf.ai/pricing"
   },
   "pricingInfo": {

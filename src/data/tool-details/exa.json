@@ -43,18 +43,18 @@
   },
   "pricing": {
     "free": {
-      "en": "New accounts get about $10 in free credits to try the API, and the content of the first ~10 results per search is returned at no extra charge.",
-      "zh": "新账号获约 $10 免费额度试用 API，每次搜索前约 10 条结果的内容免费返回。",
-      "ja": "新規アカウントにはAPIを試すための約$10の無料クレジットが付与され、1検索あたり最初の約10件の結果内容は追加料金なしで返される。",
-      "es": "Las cuentas nuevas reciben unos $10 en créditos gratis para probar la API, y el contenido de los primeros ~10 resultados por búsqueda se devuelve sin coste adicional.",
-      "fr": "Les nouveaux comptes reçoivent environ 10 $ de crédits gratuits pour essayer l'API, et le contenu des ~10 premiers résultats par recherche est renvoyé sans frais supplémentaires."
+      "en": "Starter — $10 of free credits a month plus a $10 bonus, no payment method required (about 2,500 Lite searches)",
+      "zh": "Starter——每月 10 美元免费额度 + 10 美元赠额，无需绑卡（约 2,500 次 Lite 搜索）",
+      "ja": "Starter——月10ドルの無料クレジット＋10ドルのボーナス、支払い方法不要（Lite検索約2,500回）",
+      "es": "Starter — 10 US$ de crédito gratis al mes más 10 US$ de bono, sin método de pago (unas 2.500 búsquedas Lite)",
+      "fr": "Starter — 10 $ de crédit gratuit par mois plus 10 $ de bonus, sans moyen de paiement (environ 2 500 recherches Lite)"
     },
     "paid": {
-      "en": "Usage-based: a Search (with content) runs about $7 per 1,000 requests and Deep Search about $12–15 per 1,000; content for the first ~10 results is free. Websets is a separate subscription from about $49/month (~8,000 credits). Exa simplified and lowered these rates in early 2026. (Verified against the official pricing page, 2026-07-28.)",
-      "zh": "按用量计费：Search（含内容）约 $7/千次，Deep Search 约 $12–15/千次；前约 10 条结果内容免费。Websets 为单独订阅，约 $49/月（约 8000 信用点）。Exa 于 2026 年初简化并下调了这些费率。（对照官方定价页核实，2026-07-28。）",
-      "ja": "従量課金：Search（コンテンツ付き）は約$7/1,000リクエスト、Deep Searchは約$12〜15/1,000。最初の約10件の結果コンテンツは無料。Websetsは別サブスクで約$49/月（約8,000クレジット）。Exaは2026年初頭にこれらの料率を簡素化・引き下げた。（公式価格ページと照合、2026-07-28。）",
-      "es": "Basado en uso: una Search (con contenido) cuesta unos $7 por 1000 solicitudes y Deep Search unos $12–15 por 1000; el contenido de los primeros ~10 resultados es gratis. Websets es una suscripción aparte desde unos $49/mes (~8000 créditos). Exa simplificó y bajó estas tarifas a comienzos de 2026. (Verificado con la página oficial de precios, 2026-07-28.)",
-      "fr": "Basé sur l'usage : une Search (avec contenu) coûte environ 7 $ pour 1 000 requêtes et Deep Search environ 12–15 $ pour 1 000 ; le contenu des ~10 premiers résultats est gratuit. Websets est un abonnement séparé à partir d'environ 49 $/mois (~8 000 crédits). Exa a simplifié et baissé ces tarifs début 2026. (Vérifié avec la page tarifaire officielle, 2026-07-28.)"
+      "en": "Developer pay-as-you-go: search from $4 per 1,000 requests; Growth $1,000/month or $10,000/year for teams; Enterprise custom with HIPAA and EU data residency",
+      "zh": "Developer 按量付费：搜索 4 美元/1,000 次起；Growth 团队版 $1,000/月或 $10,000/年；Enterprise 定制，含 HIPAA 与欧盟数据驻留",
+      "ja": "Developer は従量課金で検索1,000回あたり4ドルから。Growthは月1,000ドルまたは年10,000ドル。EnterpriseはHIPAAとEUデータレジデンシー付きでカスタム",
+      "es": "Developer pago por uso: búsqueda desde 4 US$ por 1.000 peticiones; Growth 1.000 US$/mes o 10.000 US$/año; Enterprise personalizado con HIPAA y residencia de datos en la UE",
+      "fr": "Developer à l'usage : recherche à partir de 4 $ les 1 000 requêtes ; Growth 1 000 $/mois ou 10 000 $/an ; Enterprise sur mesure avec HIPAA et résidence des données dans l'UE"
     }
   },
   "useCases": {
@@ -154,11 +154,11 @@
     ]
   },
   "latestUpdate": {
-    "en": "2026: Exa simplified and lowered its API pricing early in the year, keeping content for the top results free, and continued to position its neural search, Deep Search and Websets as the search layer for AI agents and RAG applications.",
-    "zh": "2026 年：Exa 于年初简化并下调 API 定价，头部结果内容保持免费，并持续把其神经搜索、Deep Search 与 Websets 定位为 AI 智能体与 RAG 应用的搜索层。",
-    "ja": "2026年：Exaは年初にAPI価格を簡素化・引き下げ、上位結果のコンテンツは無料のままとし、ニューラル検索・Deep Search・WebsetsをAIエージェントとRAGアプリケーションのための検索レイヤーとして位置づけ続けている。",
-    "es": "2026: Exa simplificó y bajó los precios de su API a comienzos de año, manteniendo gratis el contenido de los primeros resultados, y siguió posicionando su búsqueda neural, Deep Search y Websets como la capa de búsqueda para agentes de IA y aplicaciones RAG.",
-    "fr": "2026 : Exa a simplifié et abaissé les tarifs de son API en début d'année, gardant gratuit le contenu des premiers résultats, et a continué à positionner sa recherche neuronale, Deep Search et Websets comme la couche de recherche pour les agents IA et les applications RAG."
+    "en": "Pricing re-checked on 2026-12-26: Starter free with $10/month in credits, Developer from $4 per 1,000 searches, Growth $1,000/month",
+    "zh": "2026-12-26 核价：Starter 免费含每月 10 美元额度、Developer 搜索 4 美元/1,000 次起、Growth $1,000/月",
+    "ja": "2026-12-26 核价：Starterは月10ドルのクレジット付き無料、Developerは1,000検索あたり4ドルから、Growthは月1,000ドル",
+    "es": "Precio reverificado el 26-12-2026: Starter gratis con 10 US$/mes en crédito, Developer desde 4 US$ por 1.000 búsquedas, Growth 1.000 US$/mes",
+    "fr": "Tarifs revérifiés le 26-12-2026 : Starter gratuit avec 10 $/mois de crédit, Developer à partir de 4 $ les 1 000 recherches, Growth 1 000 $/mois"
   },
   "verdict": {
     "badge": "Worth Trying",
@@ -227,9 +227,9 @@
     }
   },
   "meta": {
-    "lastVerified": "2026-07-28",
-    "verdictDate": "2026-07-28",
-    "pricingVerified": "2026-07-28",
+    "lastVerified": "2026-12-26",
+    "verdictDate": "2026-12-26",
+    "pricingVerified": "2026-12-26",
     "pricingUrl": "https://exa.ai/pricing"
   },
   "pricingInfo": {

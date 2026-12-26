@@ -43,18 +43,18 @@
   },
   "pricing": {
     "free": {
-      "en": "Free credits on signup let you test models in the browser playground before wiring up the API; many models expose free preview runs.",
-      "zh": "注册即送免费额度，可先在浏览器 Playground 里试模型再接 API；不少模型提供免费预览运行。",
-      "ja": "登録時の無料クレジットで、APIを繋ぐ前にブラウザのプレイグラウンドでモデルをテスト可能。多くのモデルが無料プレビュー実行を提供。",
-      "es": "Los créditos gratuitos al registrarse permiten probar modelos en el playground del navegador antes de conectar la API; muchos modelos ofrecen ejecuciones de vista previa gratuitas.",
-      "fr": "Des crédits gratuits à l'inscription permettent de tester les modèles dans le playground navigateur avant de brancher l'API ; de nombreux modèles offrent des exécutions d'aperçu gratuites."
+      "en": "Free credits on signup let you test models in the browser playground before wiring up the API; many models expose free preview runs",
+      "zh": "注册送免费额度，可在浏览器 Playground 里先试模型再接 API；许多模型提供免费预览运行",
+      "ja": "登録時に無料クレジットが付き、APIを組む前にブラウザのプレイグラウンドで試せる。多くのモデルが無料プレビュー実行を提供",
+      "es": "Créditos gratis al registrarse para probar modelos en el playground del navegador antes de conectar la API; muchos modelos ofrecen ejecuciones de vista previa gratuitas",
+      "fr": "Des crédits gratuits à l'inscription permettent de tester les modèles dans le playground du navigateur avant de brancher l'API ; de nombreux modèles offrent des exécutions de prévisualisation gratuites"
     },
     "paid": {
-      "en": "Pay-per-use by model output (e.g. FLUX images from fractions of a cent per megapixel, video models per second of footage) or serverless GPU time — H100 from $1.89/hr, with H200 and B200 tiers above; volume and enterprise pricing on request. (Verified against the official pricing page, 2026-07-28.)",
-      "zh": "按模型产出计价（如 FLUX 图像按百万像素计、不足一美分起，视频模型按成片秒数计），或按 Serverless GPU 时长——H100 $1.89/小时起，H200、B200 档更高；批量与企业价格另议。（对照官方定价页核实，2026-07-28。）",
-      "ja": "モデル出力ごとの従量課金（例：FLUX画像はメガピクセルあたり1セント未満から、動画モデルは映像秒数単位）またはサーバーレスGPU時間——H100は$1.89/時から、上位にH200、B200帯。ボリュームとエンタープライズ価格は応相談。（公式価格ページと照合、2026-07-28。）",
-      "es": "Pago por uso según la salida del modelo (p. ej. imágenes FLUX desde fracciones de centavo por megapíxel, modelos de video por segundo de metraje) o tiempo de GPU serverless: H100 desde $1.89/hora, con niveles H200 y B200 por encima; precios por volumen y enterprise bajo consulta. (Verificado con la página oficial de precios, 2026-07-28.)",
-      "fr": "Paiement à l'usage selon la sortie du modèle (p. ex. images FLUX dès des fractions de centime par mégapixel, modèles vidéo à la seconde de séquence) ou temps GPU serverless — H100 dès 1,89 $/h, avec des paliers H200 et B200 au-dessus ; tarifs volume et enterprise sur demande. (Vérifié avec la page tarifaire officielle, 2026-07-28.)"
+      "en": "Serverless GPUs billed per second: H100 $4.50/hr (from $2.49), H200 $6.00/hr (from $2.99), B200 $7.99/hr, B300 $12.99/hr (from $5.99); model APIs billed per output — e.g. Nano Banana 2 $0.08 per image, Veo 3.1 Fast $0.15 per second",
+      "zh": "Serverless GPU 按秒计费：H100 $4.50/小时（低至 $2.49）、H200 $6.00/小时（低至 $2.99）、B200 $7.99/小时、B300 $12.99/小时（低至 $5.99）；模型 API 按输出计费——如 Nano Banana 2 每张 $0.08、Veo 3.1 Fast 每秒 $0.15",
+      "ja": "Serverless GPUは秒単位課金：H100は時4.50ドル（最安2.49ドル）、H200は時6.00ドル（最安2.99ドル）、B200は時7.99ドル、B300は時12.99ドル（最安5.99ドル）。モデルAPIは出力単位——Nano Banana 2は1枚0.08ドル、Veo 3.1 Fastは1秒0.15ドル",
+      "es": "GPU serverless facturada por segundo: H100 4,50 US$/h (desde 2,49), H200 6,00 US$/h (desde 2,99), B200 7,99 US$/h, B300 12,99 US$/h (desde 5,99); las API de modelos se cobran por salida — Nano Banana 2 0,08 US$/imagen, Veo 3.1 Fast 0,15 US$/segundo",
+      "fr": "GPU serverless facturées à la seconde : H100 4,50 $/h (dès 2,49), H200 6,00 $/h (dès 2,99), B200 7,99 $/h, B300 12,99 $/h (dès 5,99) ; les API de modèles sont facturées à la sortie — Nano Banana 2 0,08 $/image, Veo 3.1 Fast 0,15 $/seconde"
     }
   },
   "useCases": {
@@ -154,11 +154,11 @@
     ]
   },
   "latestUpdate": {
-    "en": "2026: fal cemented its position as the generative media backbone — the catalog passed 1000 models spanning FLUX, Kling, Veo-class video and Wan, realtime WebSocket generation went mainstream in design tools, and B200 GPUs joined the serverless fleet while H100 pricing held at $1.89/hr.",
-    "zh": "2026 年：fal 坐实了生成媒体基础设施的位置——目录突破 1000 个模型，覆盖 FLUX、Kling、Veo 级视频与 Wan；实时 WebSocket 生成在设计工具中成为主流；B200 GPU 加入 Serverless 集群，H100 价格稳在 $1.89/小时。",
-    "ja": "2026年：falは生成メディアの基盤としての地位を固めた——カタログはFLUX、Kling、Veo級動画、Wanにまたがる1000モデルを突破。リアルタイムWebSocket生成はデザインツールで主流になり、B200 GPUがサーバーレス群に加わる一方、H100の価格は$1.89/時を維持。",
-    "es": "2026: fal consolidó su posición como columna vertebral del media generativo: el catálogo superó los 1000 modelos abarcando FLUX, Kling, video clase Veo y Wan, la generación WebSocket en tiempo real se volvió corriente en herramientas de diseño, y las GPUs B200 se unieron a la flota serverless mientras el precio del H100 se mantuvo en $1.89/hora.",
-    "fr": "2026 : fal a consolidé sa position d'épine dorsale du média génératif — le catalogue a dépassé les 1000 modèles couvrant FLUX, Kling, la vidéo de classe Veo et Wan, la génération WebSocket temps réel s'est généralisée dans les outils de design, et les GPU B200 ont rejoint la flotte serverless tandis que le H100 restait à 1,89 $/h."
+    "en": "Pricing re-checked on 2026-12-26: H100 $4.50/hr (from $2.49), H200 $6.00/hr, B200 $7.99/hr, B300 $12.99/hr",
+    "zh": "2026-12-26 核价：H100 $4.50/小时（低至 $2.49）、H200 $6.00/小时、B200 $7.99/小时、B300 $12.99/小时",
+    "ja": "2026-12-26 核价：H100は時4.50ドル（最安2.49ドル）、H200は時6.00ドル、B200は時7.99ドル、B300は時12.99ドル",
+    "es": "Precio reverificado el 26-12-2026: H100 4,50 US$/h (desde 2,49), H200 6,00 US$/h, B200 7,99 US$/h, B300 12,99 US$/h",
+    "fr": "Tarifs revérifiés le 26-12-2026 : H100 4,50 $/h (dès 2,49), H200 6,00 $/h, B200 7,99 $/h, B300 12,99 $/h"
   },
   "verdict": {
     "badge": "Recommended",
@@ -227,9 +227,9 @@
     }
   },
   "meta": {
-    "lastVerified": "2026-07-28",
-    "verdictDate": "2026-07-28",
-    "pricingVerified": "2026-07-28",
+    "lastVerified": "2026-12-26",
+    "verdictDate": "2026-12-26",
+    "pricingVerified": "2026-12-26",
     "pricingUrl": "https://fal.ai/pricing"
   },
   "pricingInfo": {

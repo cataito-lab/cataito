@@ -43,18 +43,25 @@
   },
   "pricing": {
     "free": {
-      "en": "New accounts get $1 in free credits — enough to benchmark a few models — with no credit card required to start experimenting.",
-      "zh": "新账号赠 $1 免费额度——够跑几个模型的基准测试——上手实验无需信用卡。",
-      "ja": "新規アカウントには$1の無料クレジット付与——いくつかのモデルのベンチマークには十分——実験開始にクレジットカードは不要。",
-      "es": "Las cuentas nuevas reciben $1 en créditos gratuitos —suficiente para evaluar unos cuantos modelos— sin necesidad de tarjeta de crédito para empezar a experimentar.",
-      "fr": "Les nouveaux comptes reçoivent 1 $ de crédits gratuits — assez pour comparer quelques modèles — sans carte bancaire pour commencer à expérimenter."
+      "en": "New accounts get $1 in free credits — enough to benchmark a few models — with no credit card required to start experimenting",
+      "zh": "新账户送 1 美元额度，够基准测试几个模型；开始试用无需绑卡",
+      "ja": "新規アカウントに1ドルのクレジット。数モデルのベンチマークには足り、試用開始にカードは不要",
+      "es": "Las cuentas nuevas reciben 1 US$ de crédito, suficiente para comparar unos modelos, sin tarjeta para empezar",
+      "fr": "Les nouveaux comptes reçoivent 1 $ de crédit, assez pour comparer quelques modèles, sans carte pour commencer"
     },
     "paid": {
-      "en": "Serverless pay-per-token pricing varies by model (small models from cents per million tokens up to several dollars for frontier-scale open models); batch requests are 50% off; on-demand GPUs bill per second (H100-class from about $5.80/hr); fine-tuning charged on tokens processed. (Verified against the official pricing page, 2026-07-28.)",
-      "zh": "Serverless 按 token 计价，随模型浮动（小模型每百万 token 几美分，前沿级开源大模型数美元）；批量请求五折；按需 GPU 按秒计费（H100 级约 $5.80/小时起）；微调按处理 token 数计费。（对照官方定价页核实，2026-07-28。）",
-      "ja": "サーバーレスのトークン従量課金はモデルにより変動（小型モデルは100万トークンあたり数セント、フロンティア級オープンモデルは数ドル）。バッチリクエストは50%オフ。オンデマンドGPUは秒単位課金（H100級で約$5.80/時から）。ファインチューニングは処理トークン数で課金。（公式価格ページと照合、2026-07-28。）",
-      "es": "Los precios serverless por token varían según el modelo (modelos pequeños desde centavos por millón de tokens hasta varios dólares para modelos abiertos de escala frontera); las solicitudes por lotes tienen 50% de descuento; las GPUs bajo demanda se facturan por segundo (clase H100 desde unos $5.80/hora); el fine-tuning se cobra por tokens procesados. (Verificado con la página oficial de precios, 2026-07-28.)",
-      "fr": "La tarification serverless au token varie selon le modèle (petits modèles à quelques centimes par million de tokens, jusqu'à plusieurs dollars pour les modèles ouverts d'échelle frontière) ; les requêtes par lots sont à moitié prix ; les GPU à la demande sont facturés à la seconde (classe H100 dès environ 5,80 $/h) ; le fine-tuning est facturé aux tokens traités. (Vérifié avec la page tarifaire officielle, 2026-07-28.)"
+      "en": "Serverless from $0.05 per 1M input tokens, billed per token — e.g. GLM-5.3 $1.40/$4.40, Kimi K3 $3.00/$15.00, DeepSeek V4.1 Flash $0.30/$1.20 (priority tiers higher); reserved throughput and dedicated GPUs priced separately",
+      "zh": "Serverless 每百万输入 token 0.05 美元起，按 token 计费——如 GLM-5.3 $1.40/$4.40、Kimi K3 $3.00/$15.00、DeepSeek V4.1 Flash $0.30/$1.20（Priority 档更贵）；预留吞吐与专属 GPU 另行计价",
+      "ja": "Serverlessは入力100万トークンあたり0.05ドルから、トークン課金——GLM-5.3は1.40/4.40ドル、Kimi K3は3.00/15.00ドル、DeepSeek V4.1 Flashは0.30/1.20ドル（Priorityは割高）。予約スループットと専用GPUは別料金",
+      "es": "Serverless desde 0,05 US$ por millón de tokens de entrada, facturado por token — GLM-5.3 1,40/4,40 US$, Kimi K3 3,00/15,00 US$, DeepSeek V4.1 Flash 0,30/1,20 US$ (el nivel Priority cuesta más); el rendimiento reservado y las GPU dedicadas se cobran aparte",
+      "fr": "Serverless à partir de 0,05 $ le million de tokens d'entrée, facturé au token — GLM-5.3 1,40/4,40 $, Kimi K3 3,00/15,00 $, DeepSeek V4.1 Flash 0,30/1,20 $ (le niveau Priority coûte plus cher) ; le débit réservé et les GPU dédiés sont facturés séparément"
+    },
+    "nexus": {
+      "en": "Nexus: Pro $8/month, Team $10 per seat/month (up to 200 seats)",
+      "zh": "Nexus：Pro $8/月、Team $10/席/月（最多 200 席）",
+      "ja": "Nexus：Proは月8ドル、Teamは1席あたり月10ドル（最大200席）",
+      "es": "Nexus: Pro 8 US$/mes, Team 10 US$/plaza/mes (hasta 200 plazas)",
+      "fr": "Nexus : Pro 8 $/mois, Team 10 $/siège/mois (jusqu'à 200 sièges)"
     }
   },
   "useCases": {
@@ -154,11 +161,11 @@
     ]
   },
   "latestUpdate": {
-    "en": "2026: Fireworks AI keeps pressing its speed advantage — FireAttention now pairs with speculative decoding and quantization-aware serving across DeepSeek, Qwen and Llama lines, Anthropic-compatible endpoints joined the OpenAI-compatible ones, and B200-class GPUs entered the per-second on-demand fleet alongside 50%-off batch inference.",
-    "zh": "2026 年：Fireworks AI 继续放大速度优势——FireAttention 在 DeepSeek、Qwen、Llama 各系上叠加投机解码与量化感知部署，OpenAI 兼容端点之外新增 Anthropic 兼容端点，B200 级 GPU 加入按秒计费的按需集群，批量推理保持五折。",
-    "ja": "2026年：Fireworks AIはスピードの優位を押し広げ続けている——FireAttentionはDeepSeek、Qwen、Llama各系で投機的デコーディングと量子化対応サービングを組み合わせ、OpenAI互換に加えてAnthropic互換エンドポイントが登場。B200級GPUが秒単位課金のオンデマンド群に加わり、バッチ推論は50%オフを維持。",
-    "es": "2026: Fireworks AI sigue explotando su ventaja de velocidad: FireAttention ahora se combina con decodificación especulativa y serving consciente de cuantización en las líneas DeepSeek, Qwen y Llama, los endpoints compatibles con Anthropic se sumaron a los compatibles con OpenAI, y las GPUs clase B200 entraron en la flota bajo demanda por segundo junto a la inferencia por lotes al 50%.",
-    "fr": "2026 : Fireworks AI continue d'appuyer son avantage de vitesse — FireAttention se combine désormais au décodage spéculatif et au serving conscient de la quantification sur les gammes DeepSeek, Qwen et Llama, des endpoints compatibles Anthropic ont rejoint ceux compatibles OpenAI, et des GPU de classe B200 ont intégré la flotte à la demande facturée à la seconde, avec l'inférence par lots à moitié prix."
+    "en": "Pricing re-checked on 2026-12-26: serverless from $0.05/1M input tokens, Nexus Pro $8/mo, Nexus Team $10/seat/mo",
+    "zh": "2026-12-26 核价：Serverless 每百万输入 token 0.05 美元起、Nexus Pro $8/月、Nexus Team $10/席/月",
+    "ja": "2026-12-26 核价：Serverlessは入力100万トークンあたり0.05ドルから、Nexus Proは月8ドル、Nexus Teamは1席あたり月10ドル",
+    "es": "Precio reverificado el 26-12-2026: serverless desde 0,05 US$/1M tokens de entrada, Nexus Pro 8 US$/mes, Nexus Team 10 US$/plaza/mes",
+    "fr": "Tarifs revérifiés le 26-12-2026 : serverless à partir de 0,05 $/1M tokens d'entrée, Nexus Pro 8 $/mois, Nexus Team 10 $/siège/mois"
   },
   "verdict": {
     "badge": "Worth Trying",
@@ -227,9 +234,9 @@
     }
   },
   "meta": {
-    "lastVerified": "2026-07-28",
-    "verdictDate": "2026-07-28",
-    "pricingVerified": "2026-07-28",
+    "lastVerified": "2026-12-26",
+    "verdictDate": "2026-12-26",
+    "pricingVerified": "2026-12-26",
     "pricingUrl": "https://fireworks.ai/pricing"
   },
   "pricingInfo": {

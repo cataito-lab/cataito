@@ -43,18 +43,32 @@
   },
   "pricing": {
     "free": {
-      "en": "Free tier includes 8,000 credits monthly (about 7 minutes of generation), up to 500 characters per generation and 3 public voice slots — no credit card needed. Self-hosting the open-source models is free.",
-      "zh": "免费档每月 8000 积分（约 7 分钟生成额度），单次最多 500 字符，3 个公共声音位——无需信用卡。自部署开源模型则完全免费。",
-      "ja": "無料プランは月8,000クレジット（生成約7分ぶん）、1回あたり最大500文字、公開音声スロット3つ——クレジットカード不要。オープンソースモデルのセルフホストは無料。",
-      "es": "El nivel gratuito incluye 8,000 créditos al mes (unos 7 minutos de generación), hasta 500 caracteres por generación y 3 huecos de voz públicos, sin tarjeta. Autoalojar los modelos de código abierto es gratis.",
-      "fr": "L'offre gratuite inclut 8 000 crédits par mois (environ 7 minutes de génération), jusqu'à 500 caractères par génération et 3 emplacements de voix publics — sans carte bancaire. L'auto-hébergement des modèles open source est gratuit."
+      "en": "Free — 8,000 credits a month (about 7 minutes), 500 characters per generation, 3 public voice slots; self-hosting the open models is free",
+      "zh": "免费——每月 8,000 积分（约 7 分钟）、单次 500 字符、3 个公开音色位；开源模型可自行部署",
+      "ja": "無料——月8,000クレジット（約7分）、1回500文字、公開音色3枠。オープンモデルの自前運用は無料",
+      "es": "Gratis — 8.000 créditos al mes (unos 7 minutos), 500 caracteres por generación, 3 ranuras de voz pública; los modelos abiertos se pueden autoalojar",
+      "fr": "Gratuit — 8 000 crédits par mois (environ 7 minutes), 500 caractères par génération, 3 emplacements de voix publique ; les modèles ouverts peuvent être auto-hébergés"
     },
-    "paid": {
-      "en": "Plus is $15/month or $5.5/month billed annually ($66/year, 250K credits ≈ 200 minutes). Pro is $100/month or $37.5/month annually ($450/year, 2M credits ≈ 1,620 minutes, 3 team seats). Max is $999/month or $749/month annually (25M credits). Enterprise is custom, and the API bills pay-as-you-go. (Verified against the official pricing page, 2026-07-28.)",
-      "zh": "Plus 月付 $15 或年付折合 $5.5/月（$66/年，25 万积分约 200 分钟）；Pro 月付 $100 或年付折合 $37.5/月（$450/年，200 万积分约 1620 分钟，含 3 个团队席位）；Max 月付 $999 或年付折合 $749/月（2500 万积分）；Enterprise 定制，API 按量计费。（对照官方定价页核实，2026-07-28。）",
-      "ja": "Plusは月$15、年払いなら月換算$5.5（年$66、25万クレジット≈200分）。Proは月$100、年払いなら月換算$37.5（年$450、200万クレジット≈1,620分、チーム3席込み）。Maxは月$999、年払いなら月換算$749（2,500万クレジット）。Enterpriseはカスタム、APIは従量課金。（公式価格ページと照合、2026-07-28。）",
-      "es": "Plus cuesta $15/mes o $5.5/mes con pago anual ($66/año, 250K créditos ≈ 200 minutos). Pro cuesta $100/mes o $37.5/mes anual ($450/año, 2M créditos ≈ 1,620 minutos, 3 asientos de equipo). Max cuesta $999/mes o $749/mes anual (25M créditos). Enterprise es a medida y la API se factura por uso. (Verificado con la página oficial de precios, 2026-07-28.)",
-      "fr": "Plus coûte 15 $/mois ou 5,5 $/mois en facturation annuelle (66 $/an, 250 K crédits ≈ 200 minutes). Pro coûte 100 $/mois ou 37,5 $/mois en annuel (450 $/an, 2 M crédits ≈ 1 620 minutes, 3 sièges d'équipe). Max coûte 999 $/mois ou 749 $/mois en annuel (25 M crédits). Enterprise est sur mesure et l'API est facturée à l'usage. (Vérifié avec la page tarifaire officielle, 2026-07-28.)"
+    "plus": {
+      "en": "Plus $15/month ($11/month billed yearly, $132/year) — 250K credits, about 200 minutes, 15,000 characters per generation, commercial use",
+      "zh": "Plus $15/月（年付 $11/月，$132/年）——25 万积分、约 200 分钟、单次 15,000 字符、含商用",
+      "ja": "Plus は月額15ドル（年払いで月11ドル、年132ドル）——25万クレジット、約200分、1回15,000文字、商用利用可",
+      "es": "Plus 15 US$/mes (11 US$/mes en anual, 132 US$/año) — 250K créditos, unos 200 minutos, 15.000 caracteres por generación, uso comercial",
+      "fr": "Plus 15 $/mois (11 $/mois en annuel, 132 $/an) — 250K crédits, environ 200 minutes, 15 000 caractères par génération, usage commercial"
+    },
+    "pro": {
+      "en": "Pro $100/month ($75/month billed yearly, $900/year) — 2M credits, about 1,620 minutes, 3 team seats, unlimited voice slots",
+      "zh": "Pro $100/月（年付 $75/月，$900/年）——200 万积分、约 1,620 分钟、3 个团队席位、无限音色位",
+      "ja": "Pro は月額100ドル（年払いで月75ドル、年900ドル）——200万クレジット、約1,620分、チーム3席、音色枠無制限",
+      "es": "Pro 100 US$/mes (75 US$/mes en anual, 900 US$/año) — 2M créditos, unos 1.620 minutos, 3 plazas de equipo, ranuras de voz ilimitadas",
+      "fr": "Pro 100 $/mois (75 $/mois en annuel, 900 $/an) — 2M crédits, environ 1 620 minutes, 3 sièges d'équipe, emplacements de voix illimités"
+    },
+    "max": {
+      "en": "Max $999/month ($749/month billed yearly, $8,988/year) — 25M credits, about 20,000 minutes, 10 team seats",
+      "zh": "Max $999/月（年付 $749/月，$8,988/年）——2,500 万积分、约 20,000 分钟、10 个团队席位",
+      "ja": "Max は月額999ドル（年払いで月749ドル、年8,988ドル）——2,500万クレジット、約20,000分、チーム10席",
+      "es": "Max 999 US$/mes (749 US$/mes en anual, 8.988 US$/año) — 25M créditos, unos 20.000 minutos, 10 plazas de equipo",
+      "fr": "Max 999 $/mois (749 $/mois en annuel, 8 988 $/an) — 25M crédits, environ 20 000 minutes, 10 sièges d'équipe"
     }
   },
   "useCases": {
@@ -154,11 +168,11 @@
     ]
   },
   "latestUpdate": {
-    "en": "2026: The S2 generation sharpened voice cloning from 10-30 second samples while the open-source Fish Speech / OpenAudio line (including the self-hostable S1-mini) keeps topping community TTS benchmarks. Pricing now spans a free 8,000-credit tier through Plus ($15/mo), Pro ($100/mo) and Max ($999/mo), with steep annual discounts and a pay-as-you-go API.",
-    "zh": "2026 年：S2 一代把 10-30 秒样本的声音克隆又磨利了一层，开源的 Fish Speech / OpenAudio 系列（含可自部署的 S1-mini）持续霸榜社区 TTS 基准。定价从免费 8000 积分档到 Plus（$15/月）、Pro（$100/月）、Max（$999/月），年付折扣力度大，另有按量 API。",
-    "ja": "2026年：S2世代は10〜30秒サンプルからの声クローンをさらに研ぎ澄まし、オープンソースのFish Speech / OpenAudioライン（セルフホスト可能なS1-miniを含む）はコミュニティのTTSベンチマークで首位を守り続けている。価格は無料8,000クレジット枠からPlus（月$15）、Pro（月$100）、Max（月$999）まで。年払い割引が大きく、従量課金APIもある。",
-    "es": "2026: La generación S2 afinó el clonado de voz con muestras de 10-30 segundos mientras la línea de código abierto Fish Speech / OpenAudio (incluido el autoalojable S1-mini) sigue liderando los benchmarks comunitarios de TTS. Los precios van del nivel gratuito de 8,000 créditos a Plus ($15/mes), Pro ($100/mes) y Max ($999/mes), con grandes descuentos anuales y una API de pago por uso.",
-    "fr": "2026 : la génération S2 a affûté le clonage vocal à partir d'échantillons de 10-30 secondes, tandis que la gamme open source Fish Speech / OpenAudio (dont le S1-mini auto-hébergeable) continue de dominer les benchmarks TTS communautaires. Les tarifs vont de l'offre gratuite de 8 000 crédits à Plus (15 $/mois), Pro (100 $/mois) et Max (999 $/mois), avec de fortes remises annuelles et une API à l'usage."
+    "en": "Pricing re-checked on 2026-12-26: Plus $15/mo ($132/yr), Pro $100/mo ($900/yr), Max $999/mo ($8,988/yr)",
+    "zh": "2026-12-26 核价：Plus $15/月（年付 $132）、Pro $100/月（年付 $900）、Max $999/月（年付 $8,988）",
+    "ja": "2026-12-26 核价：Plusは月15ドル（年132ドル）、Proは月100ドル（年900ドル）、Maxは月999ドル（年8,988ドル）",
+    "es": "Precio reverificado el 26-12-2026: Plus 15 US$/mes (132 al año), Pro 100 US$/mes (900 al año), Max 999 US$/mes (8.988 al año)",
+    "fr": "Tarifs revérifiés le 26-12-2026 : Plus 15 $/mois (132 $/an), Pro 100 $/mois (900 $/an), Max 999 $/mois (8 988 $/an)"
   },
   "verdict": {
     "badge": "Recommended",
@@ -227,9 +241,9 @@
     }
   },
   "meta": {
-    "lastVerified": "2026-07-28",
-    "verdictDate": "2026-07-28",
-    "pricingVerified": "2026-07-28",
+    "lastVerified": "2026-12-26",
+    "verdictDate": "2026-12-26",
+    "pricingVerified": "2026-12-26",
     "pricingUrl": "https://fish.audio/plan/"
   },
   "pricingInfo": {

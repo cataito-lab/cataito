@@ -43,18 +43,32 @@
   },
   "pricing": {
     "free": {
-      "en": "Free plan lets you experience the full CVI pipeline — real-time face-to-face conversations — with limited minutes before committing.",
-      "zh": "免费档可体验完整 CVI 管线——实时面对面对话——含有限分钟数，先试再买。",
-      "ja": "無料プランでは、コミット前に限られた分数でCVIパイプライン全体——リアルタイムの対面会話——を体験できる。",
-      "es": "El plan gratuito permite experimentar todo el pipeline CVI —conversaciones cara a cara en tiempo real— con minutos limitados antes de comprometerse.",
-      "fr": "L'offre gratuite permet d'expérimenter tout le pipeline CVI — conversations en face à face en temps réel — avec des minutes limitées avant de s'engager."
+      "en": "Free — 25 minutes of conversational video, 5 minutes of video generation, 25 stock replicas, 30+ languages",
+      "zh": "免费——25 分钟对话视频、5 分钟视频生成、25 个预置形象、30 多种语言",
+      "ja": "無料——25分の対話型動画、5分の動画生成、25のストックレプリカ、30以上の言語",
+      "es": "Gratis — 25 minutos de vídeo conversacional, 5 minutos de generación de vídeo, 25 réplicas de stock, más de 30 idiomas",
+      "fr": "Gratuit — 25 minutes de vidéo conversationnelle, 5 minutes de génération vidéo, 25 répliques de stock, plus de 30 langues"
     },
-    "paid": {
-      "en": "Starter $39/month with pay-as-you-go usage and 3 personal replica slots; Growth $375/month adds volume and concurrency; higher tiers around $975/month bundle about 4,000 conversational minutes, 15 replica slots and Google Meet configurations, with enterprise plans on request. (Verified against the official pricing page, 2026-07-28.)",
-      "zh": "Starter $39/月，按量计费，含 3 个个人分身位；Growth $375/月提升用量与并发；更高档约 $975/月，打包约 4000 对话分钟、15 个分身位与 Google Meet 配置，企业方案另议。（对照官方定价页核实，2026-07-28。）",
-      "ja": "Starterは月$39で従量課金、パーソナルレプリカ枠3つ付き。Growthは月$375でボリュームと同時実行数を拡大。上位プランは月約$975で約4,000会話分、レプリカ枠15、Google Meet設定をバンドル。エンタープライズは応相談。（公式価格ページと照合、2026-07-28。）",
-      "es": "Starter $39/mes con uso de pago por consumo y 3 huecos de réplica personal; Growth $375/mes añade volumen y concurrencia; los niveles superiores, en torno a $975/mes, incluyen unos 4.000 minutos conversacionales, 15 huecos de réplica y configuraciones de Google Meet, con planes enterprise bajo consulta. (Verificado con la página oficial de precios, 2026-07-28.)",
-      "fr": "Starter à 39 $/mois avec usage à la consommation et 3 emplacements de réplique personnelle ; Growth à 375 $/mois ajoute volume et concurrence ; les paliers supérieurs vers 975 $/mois regroupent environ 4 000 minutes conversationnelles, 15 emplacements de réplique et des configurations Google Meet, offres enterprise sur demande. (Vérifié avec la page tarifaire officielle, 2026-07-28.)"
+    "starter": {
+      "en": "Starter $59/month plus pay-as-you-go — 3 custom replica trainings, 100 minutes of conversational video, up to 3 concurrent streams",
+      "zh": "Starter $59/月 + 按量计费——每月 3 次定制形象训练、100 分钟对话视频、最多 3 路并发",
+      "ja": "Starter は月額59ドル＋従量課金——月3回のカスタムレプリカ訓練、100分の対話型動画、同時3ストリームまで",
+      "es": "Starter 59 US$/mes más pago por uso — 3 entrenamientos de réplica al mes, 100 minutos de vídeo conversacional, hasta 3 transmisiones concurrentes",
+      "fr": "Starter 59 $/mois plus paiement à l'usage — 3 entraînements de réplique par mois, 100 minutes de vidéo conversationnelle, jusqu'à 3 flux simultanés"
+    },
+    "growth": {
+      "en": "Growth $397/month plus pay-as-you-go — 7 replica trainings, 1,250 minutes of conversational video, 100+ stock replicas, up to 10 concurrent streams",
+      "zh": "Growth $397/月 + 按量计费——7 次形象训练、1,250 分钟对话视频、100+ 预置形象、最多 10 路并发",
+      "ja": "Growth は月額397ドル＋従量課金——7回のレプリカ訓練、1,250分の対話型動画、100以上のストックレプリカ、同時10ストリームまで",
+      "es": "Growth 397 US$/mes más pago por uso — 7 entrenamientos de réplica, 1.250 minutos de vídeo conversacional, más de 100 réplicas de stock, hasta 10 transmisiones concurrentes",
+      "fr": "Growth 397 $/mois plus paiement à l'usage — 7 entraînements de réplique, 1 250 minutes de vidéo conversationnelle, plus de 100 répliques de stock, jusqu'à 10 flux simultanés"
+    },
+    "enterprise": {
+      "en": "Enterprise — custom pricing with 100% white-label, volume discounts and guaranteed SLAs",
+      "zh": "Enterprise——定制价格，含完全白标、批量折扣与 SLA 保证",
+      "ja": "Enterprise——カスタム料金。完全ホワイトラベル、ボリューム割引、SLA保証付き",
+      "es": "Enterprise — precio personalizado con marca blanca total, descuentos por volumen y SLAs garantizados",
+      "fr": "Enterprise — tarif personnalisé avec marque blanche totale, remises sur volume et SLA garantis"
     }
   },
   "useCases": {
@@ -154,11 +168,11 @@
     ]
   },
   "latestUpdate": {
-    "en": "2026: Tavus doubled down on its 'human computing' vision — the CVI stack now runs Phoenix-4 rendering with Raven perception and Sparrow turn-taking, powering PAL-style conversational agents with sub-second latency, Google Meet integration and 100+ stock replicas. Plans span a free tier, $39/month Starter and $375/month Growth, with high-volume tiers around $975/month.",
-    "zh": "2026 年：Tavus 深耕「人本计算」愿景——CVI 技术栈现由 Phoenix-4 渲染、Raven 感知与 Sparrow 轮次对话驱动，以亚秒级延迟支撑 PAL 式对话 Agent，集成 Google Meet 并提供 100+ 库存分身。方案涵盖免费档、$39/月 Starter 与 $375/月 Growth，高用量档约 $975/月。",
-    "ja": "2026年：Tavusは「ヒューマンコンピューティング」ビジョンを推し進めた——CVIスタックはPhoenix-4レンダリング、Raven知覚、Sparrowターンテイキングで構成され、サブ秒レイテンシのPAL型会話エージェントを実現。Google Meet統合と100以上のストックレプリカを提供。プランは無料枠、月$39のStarter、月$375のGrowth、高容量帯は月約$975。",
-    "es": "2026: Tavus redobló su visión de 'computación humana': el stack CVI ahora ejecuta renderizado Phoenix-4 con percepción Raven y turnos Sparrow, impulsando agentes conversacionales estilo PAL con latencia subsegundo, integración con Google Meet y más de 100 réplicas de stock. Los planes van del nivel gratuito al Starter de $39/mes y Growth de $375/mes, con niveles de alto volumen en torno a $975/mes.",
-    "fr": "2026 : Tavus a intensifié sa vision du « human computing » — la pile CVI tourne désormais avec le rendu Phoenix-4, la perception Raven et les tours de parole Sparrow, animant des agents conversationnels de type PAL avec une latence sous la seconde, l'intégration Google Meet et plus de 100 répliques de stock. Les offres vont du gratuit au Starter à 39 $/mois et Growth à 375 $/mois, avec des paliers haut volume vers 975 $/mois."
+    "en": "Pricing re-checked on 2026-12-26: Starter $59/month and Growth $397/month (both plus pay-as-you-go); PALs consumer plans at $0/$20/$50",
+    "zh": "2026-12-26 核价：Starter $59/月、Growth $397/月（均另加按量计费）；面向个人的 PALs 档位为 $0/$20/$50",
+    "ja": "2026-12-26 核价：Starterは月59ドル、Growthは月397ドル（いずれも従量課金加算）。個人向けPALsは0/20/50ドル",
+    "es": "Precio reverificado el 26-12-2026: Starter 59 US$/mes y Growth 397 US$/mes (más pago por uso); planes PALs para particulares a 0/20/50 US$",
+    "fr": "Tarifs revérifiés le 26-12-2026 : Starter 59 $/mois et Growth 397 $/mois (plus paiement à l'usage) ; offres PALs à 0/20/50 $"
   },
   "verdict": {
     "badge": "Worth Trying",
@@ -227,9 +241,9 @@
     }
   },
   "meta": {
-    "lastVerified": "2026-07-28",
-    "verdictDate": "2026-07-28",
-    "pricingVerified": "2026-07-28",
+    "lastVerified": "2026-12-26",
+    "verdictDate": "2026-12-26",
+    "pricingVerified": "2026-12-26",
     "pricingUrl": "https://www.tavus.io/pricing"
   },
   "pricingInfo": {
