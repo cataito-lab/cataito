@@ -134,26 +134,40 @@
   },
   "pricing": {
     "free": {
-      "en": "Free tier limited tokens",
-      "zh": "免费版有限 token",
-      "ja": "無料版トークン制限",
-      "es": "Gratuito tokens",
-      "fr": "Gratuit tokens limités"
+      "en": "Free $0 — 300K tokens daily limit, 1M tokens per month, public and private projects, Bolt branding on sites",
+      "zh": "免费版 $0——每日 30 万 token、每月 100 万 token、公开与私有项目、站点带 Bolt 品牌标识",
+      "ja": "無料 $0——1日30万トークン、月100万トークン、公開・非公開プロジェクト、サイトにBoltのブランド表記",
+      "es": "Gratis 0 US$ — 300K tokens diarios, 1M tokens al mes, proyectos públicos y privados, marca de Bolt en los sitios",
+      "fr": "Gratuit 0 $ — 300K tokens par jour, 1M tokens par mois, projets publics et privés, marque Bolt sur les sites"
     },
     "pro": {
-      "en": "Pro $20-50/month",
-      "zh": "Pro $20-50/月",
-      "ja": "Pro 月額$20-50",
-      "es": "Pro 20-50$/mes",
-      "fr": "Pro 20-50$/mois"
+      "en": "Pro $25/month — no daily token limit, starts at 10M tokens/month, custom domain support, no Bolt branding",
+      "zh": "Pro $25/月——无每日 token 上限、每月 1000 万 token 起、支持自定义域名、去掉 Bolt 品牌标识",
+      "ja": "Pro は月額25ドル——1日のトークン上限なし、月1,000万トークンから、独自ドメイン対応、Boltブランド表記なし",
+      "es": "Pro 25 US$/mes — sin límite diario de tokens, desde 10M tokens al mes, dominio propio y sin marca de Bolt",
+      "fr": "Pro 25 $/mois — pas de limite quotidienne de tokens, à partir de 10M tokens/mois, domaine personnalisé, sans marque Bolt"
+    },
+    "teams": {
+      "en": "Teams $30/month per paid seat — shared capacity and team controls",
+      "zh": "Teams $30/席位/月——共享额度与团队管理",
+      "ja": "Teams は有料シート1席あたり月30ドル——共有容量とチーム管理",
+      "es": "Teams 30 US$/plaza/mes — capacidad compartida y controles de equipo",
+      "fr": "Teams 30 $/siège/mois — capacité partagée et contrôles d'équipe"
+    },
+    "enterprise": {
+      "en": "Enterprise — custom pricing",
+      "zh": "Enterprise——定制价格",
+      "ja": "Enterprise——カスタム料金",
+      "es": "Enterprise — precio personalizado",
+      "fr": "Enterprise — tarif personnalisé"
     }
   },
   "latestUpdate": {
-    "en": "2026: Bolt.new expands framework support",
-    "zh": "2026年：Bolt.new 扩展框架支持",
-    "ja": "2026年：Bolt.new がフレームワーク対応拡大",
-    "es": "2026: Bolt.new amplía soporte frameworks",
-    "fr": "2026 : Bolt.new étend le support des frameworks"
+    "en": "Pricing re-checked on 2026-12-26: Free $0, Pro $25/month, Teams $30/seat/month",
+    "zh": "2026-12-26 核价：免费 $0、Pro $25/月、Teams $30/席位/月",
+    "ja": "2026-12-26 核价：無料0ドル、Proは月25ドル、Teamsはシートあたり月30ドル",
+    "es": "Precio reverificado el 26-12-2026: Gratis 0 US$, Pro 25 US$/mes, Teams 30 US$/plaza/mes",
+    "fr": "Tarifs revérifiés le 26-12-2026 : Gratuit 0 $, Pro 25 $/mois, Teams 30 $/siège/mois"
   },
   "verdict": {
     "badge": "Recommended",
@@ -232,9 +246,9 @@
     }
   },
   "meta": {
-    "lastVerified": "2026-07-27",
-    "verdictDate": "2026-07-27",
-    "pricingVerified": "2026-07-27",
+    "lastVerified": "2026-12-26",
+    "verdictDate": "2026-12-26",
+    "pricingVerified": "2026-12-26",
     "pricingUrl": "https://bolt.new/pricing/"
   },
   "pricingInfo": {

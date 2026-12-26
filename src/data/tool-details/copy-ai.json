@@ -42,33 +42,33 @@
     ]
   },
   "pricing": {
-    "free": {
-      "en": "Free plan (limited)",
-      "zh": "免费版（受限）",
-      "ja": "無料プラン（機能制限あり）",
-      "es": "Plan gratuito (limitado)",
-      "fr": "Offre gratuite (limitée)"
+    "chat": {
+      "en": "Chat from $29/month (billed monthly; 20% off annually) — 5 seats, unlimited chat projects, access to OpenAI, Anthropic and Gemini models",
+      "zh": "Chat 版 $29/月起（月付；年付省 20%）——5 个席位、无限聊天项目、可使用 OpenAI、Anthropic 与 Gemini 模型",
+      "ja": "Chat は月額29ドルから（月払い、年払いで20%オフ）——5席、無制限のチャットプロジェクト、OpenAI・Anthropic・Geminiモデルが利用可能",
+      "es": "Chat desde 29 US$/mes (facturación mensual; 20 % de descuento anual) — 5 plazas, proyectos de chat ilimitados y acceso a modelos de OpenAI, Anthropic y Gemini",
+      "fr": "Chat à partir de 29 $/mois (facturation mensuelle ; 20 % de remise en annuel) — 5 sièges, projets de chat illimités, accès aux modèles OpenAI, Anthropic et Gemini"
     },
-    "starter": {
-      "en": "From $49/month",
-      "zh": "$49/月起",
-      "ja": "月額49ドル〜",
-      "es": "Desde 49 $/mes",
-      "fr": "À partir de 49 $/mois"
+    "growth": {
+      "en": "Growth $1,000/month ($12,000/yr) — 75 seats, unlimited chat, 20K workflow credits/month",
+      "zh": "Growth $1,000/月（年付 $12,000）——75 个席位、无限聊天、每月 2 万工作流积分",
+      "ja": "Growth は月額1,000ドル（年額12,000ドル）——75席、無制限チャット、月20,000ワークフロークレジット",
+      "es": "Growth 1.000 US$/mes (12.000 US$/año) — 75 plazas, chat ilimitado, 20.000 créditos de workflow al mes",
+      "fr": "Growth 1 000 $/mois (12 000 $/an) — 75 sièges, chat illimité, 20 000 crédits de workflow par mois"
     },
-    "advanced": {
-      "en": "From $249/month (workflows)",
-      "zh": "$249/月起（工作流）",
-      "ja": "月額249ドル〜（ワークフロー）",
-      "es": "Desde 249 $/mes (flujos)",
-      "fr": "À partir de 249 $/mois (workflows)"
+    "expansion": {
+      "en": "Expansion $2,000/month ($24,000/yr) — 150 seats, 45K workflow credits/month",
+      "zh": "Expansion $2,000/月（年付 $24,000）——150 个席位、每月 4.5 万工作流积分",
+      "ja": "Expansion は月額2,000ドル（年額24,000ドル）——150席、月45,000ワークフロークレジット",
+      "es": "Expansion 2.000 US$/mes (24.000 US$/año) — 150 plazas, 45.000 créditos de workflow al mes",
+      "fr": "Expansion 2 000 $/mois (24 000 $/an) — 150 sièges, 45 000 crédits de workflow par mois"
     },
-    "enterprise": {
-      "en": "Custom pricing",
-      "zh": "定制价格",
-      "ja": "カスタム料金",
-      "es": "Precio personalizado",
-      "fr": "Tarif personnalisé"
+    "scale": {
+      "en": "Scale $3,000/month ($36,000/yr) — 200 seats, 75K workflow credits/month; Enterprise quotes on request",
+      "zh": "Scale $3,000/月（年付 $36,000）——200 个席位、每月 7.5 万工作流积分；Enterprise 按需报价",
+      "ja": "Scale は月額3,000ドル（年額36,000ドル）——200席、月75,000ワークフロークレジット。Enterpriseは見積り",
+      "es": "Scale 3.000 US$/mes (36.000 US$/año) — 200 plazas, 75.000 créditos de workflow al mes; Enterprise bajo presupuesto",
+      "fr": "Scale 3 000 $/mois (36 000 $/an) — 200 sièges, 75 000 crédits de workflow par mois ; Enterprise sur devis"
     }
   },
   "useCases": {
@@ -173,11 +173,11 @@
     ]
   },
   "latestUpdate": {
-    "en": "July 2026: Copy.ai repositioned as a GTM AI platform automating end-to-end go-to-market workflows",
-    "zh": "2026年7月：Copy.ai 转型为 GTM AI 平台，自动化端到端 go-to-market 工作流",
-    "ja": "2026年7月：Copy.ai は、エンドツーエンドの go-to-market ワークフローを自動化する GTM AI プラットフォームへと再定義",
-    "es": "Julio de 2026: Copy.ai se reposicionó como una plataforma de IA GTM que automatiza flujos de go-to-market de extremo a extremo",
-    "fr": "Juillet 2026 : Copy.ai s'est repositionné en plateforme IA GTM automatisant les workflows go-to-market de bout en bout"
+    "en": "Pricing re-checked on 2026-12-26: plans are now Chat ($29/mo), Growth ($1,000/mo), Expansion ($2,000/mo) and Scale ($3,000/mo), replacing the earlier Starter/Advanced tiers",
+    "zh": "2026-12-26 核价：现行档位为 Chat（$29/月）、Growth（$1,000/月）、Expansion（$2,000/月）、Scale（$3,000/月），取代原先的 Starter/Advanced",
+    "ja": "2026-12-26 核价：現行プランはChat（月29ドル）、Growth（月1,000ドル）、Expansion（月2,000ドル）、Scale（月3,000ドル）で、以前のStarter/Advancedから変更",
+    "es": "Precio reverificado el 26-12-2026: los planes son Chat (29 US$/mes), Growth (1.000 US$/mes), Expansion (2.000 US$/mes) y Scale (3.000 US$/mes), en lugar de Starter/Advanced",
+    "fr": "Tarifs revérifiés le 26-12-2026 : les offres sont Chat (29 $/mois), Growth (1 000 $/mois), Expansion (2 000 $/mois) et Scale (3 000 $/mois), au lieu de Starter/Advanced"
   },
   "verdict": {
     "badge": "For Specific Needs",
@@ -246,9 +246,9 @@
     }
   },
   "meta": {
-    "lastVerified": "2026-07-29",
-    "verdictDate": "2026-07-27",
-    "pricingVerified": "2026-07-27",
+    "lastVerified": "2026-12-26",
+    "verdictDate": "2026-12-26",
+    "pricingVerified": "2026-12-26",
     "pricingUrl": "https://www.copy.ai/prices"
   },
   "pricingInfo": {

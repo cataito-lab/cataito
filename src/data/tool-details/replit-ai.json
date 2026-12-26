@@ -44,31 +44,31 @@
   "pricing": {
     "free": {
       "en": "Starter free (limited)",
-      "zh": "Starter 免费（受限）",
-      "ja": "Starter は無料（制限あり）",
-      "es": "Starter gratis (limitado)",
-      "fr": "Starter gratuit (limité)"
+      "zh": "免费版（受限）",
+      "ja": "無料版（制限あり）",
+      "es": "Plan gratuito (limitado)",
+      "fr": "Offre gratuite (limitée)"
     },
     "core": {
-      "en": "$20/month annual ($25 monthly), effort-based Agent billing",
-      "zh": "$20/月（年付，月付 $25），Agent 按任务复杂度计费",
-      "ja": "年払い月額20ドル（月払い25ドル）、Agentは作業量ベース課金",
-      "es": "20 $/mes anual (25 $ mensual), Agent con cobro por esfuerzo",
-      "fr": "20 $/mois annuel (25 $ mensuel), Agent facturé à l’effort"
+      "en": "Core $20/month ($18/mo billed annually) — up to 30 hours of chat on Free Mode, unlimited workspaces",
+      "zh": "Core $20/月（年付 $18/月）——Free Mode 下最多 30 小时对话、无限工作区",
+      "ja": "Core は月額20ドル（年払いで月18ドル）——Free Modeで最大30時間のチャット、無制限のワークスペース",
+      "es": "Core 20 US$/mes (18 US$/mes en anual) — hasta 30 horas de chat en Free Mode, espacios de trabajo ilimitados",
+      "fr": "Core 20 $/mois (18 $/mois en annuel) — jusqu'à 30 heures de chat en Free Mode, espaces de travail illimités"
     },
     "pro": {
-      "en": "$95/month annual ($100 monthly)",
-      "zh": "$95/月（年付），月付 $100",
-      "ja": "年払い月額95ドル（月払い100ドル）",
-      "es": "95 $/mes anual (100 $ mensual)",
-      "fr": "95 $/mois annuel (100 $ mensuel)"
+      "en": "Pro $100/month ($90/mo billed annually) — everything in Core plus more Free Mode usage",
+      "zh": "Pro $100/月（年付 $90/月）——含 Core 全部权益及更多 Free Mode 用量",
+      "ja": "Pro は月額100ドル（年払いで月90ドル）——Coreの全機能に加えFree Modeの利用枠拡大",
+      "es": "Pro 100 US$/mes (90 US$/mes en anual) — todo lo de Core más más uso de Free Mode",
+      "fr": "Pro 100 $/mois (90 $/mois en annuel) — tout Core plus davantage d'usage Free Mode"
     },
-    "teams": {
-      "en": "Team plans available",
-      "zh": "提供团队方案",
-      "ja": "チームプランあり",
-      "es": "Planes de equipo disponibles",
-      "fr": "Offres d'équipe disponibles"
+    "enterprise": {
+      "en": "Enterprise — contact Replit",
+      "zh": "Enterprise——需联系 Replit",
+      "ja": "Enterprise——Replitに問い合わせ",
+      "es": "Enterprise — contacta con Replit",
+      "fr": "Enterprise — contacter Replit"
     }
   },
   "useCases": {
@@ -178,11 +178,11 @@
     ]
   },
   "latestUpdate": {
-    "en": "July 2026: Replit became Agent-first, centering the platform on Replit Agent with effort-based pricing",
-    "zh": "2026年7月：Replit 转向 Agent 优先，平台以 Replit Agent 为核心并采用按工作量计费",
-    "ja": "2026年7月：Replit は Agent 優先へ移行し、作業量ベースの課金とともに Replit Agent を中心に据えたプラットフォームへ",
-    "es": "Julio de 2026: Replit adoptó un enfoque Agent-first, centrando la plataforma en Replit Agent con precios según el esfuerzo",
-    "fr": "Juillet 2026 : Replit est passé au « Agent-first », centrant la plateforme sur Replit Agent avec une tarification à l'effort"
+    "en": "Pricing re-checked on 2026-12-26: Core $20/month ($18 annual), Pro $100/month ($90 annual)",
+    "zh": "2026-12-26 核价：Core $20/月（年付 $18），Pro $100/月（年付 $90）",
+    "ja": "2026-12-26 核价：Coreは月額20ドル（年払い18ドル）、Proは月額100ドル（年払い90ドル）",
+    "es": "Precio reverificado el 26-12-2026: Core 20 US$/mes (18 en anual), Pro 100 US$/mes (90 en anual)",
+    "fr": "Tarifs revérifiés le 26-12-2026 : Core 20 $/mois (18 en annuel), Pro 100 $/mois (90 en annuel)"
   },
   "verdict": {
     "badge": "Worth Trying",
@@ -251,9 +251,9 @@
     }
   },
   "meta": {
-    "lastVerified": "2026-07-29",
-    "verdictDate": "2026-07-27",
-    "pricingVerified": "2026-07-29",
+    "lastVerified": "2026-12-26",
+    "verdictDate": "2026-12-26",
+    "pricingVerified": "2026-12-26",
     "pricingUrl": "https://replit.com/pricing"
   },
   "pricingInfo": {

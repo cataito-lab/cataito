@@ -43,32 +43,32 @@
   },
   "pricing": {
     "free": {
-      "en": "Free plan (limited tasks)",
-      "zh": "免费版（有限任务）",
-      "ja": "無料プラン（タスク制限あり）",
-      "es": "Plan gratuito (tareas limitadas)",
-      "fr": "Offre gratuite (tâches limitées)"
+      "en": "Free $0 — 100 tasks/month, two-step Zaps, Zapier MCP and SDK (beta)",
+      "zh": "免费 $0——每月 100 次任务、两步 Zap、Zapier MCP 与 SDK（测试版）",
+      "ja": "無料 $0——月100タスク、2ステップのZap、Zapier MCPとSDK（ベータ）",
+      "es": "Gratis 0 US$ — 100 tareas/mes, Zaps de dos pasos, Zapier MCP y SDK (beta)",
+      "fr": "Gratuit 0 $ — 100 tâches/mois, Zaps en deux étapes, Zapier MCP et SDK (bêta)"
     },
     "professional": {
-      "en": "From $19.99/month",
-      "zh": "$19.99/月起",
-      "ja": "月額19.99ドル〜",
-      "es": "Desde 19,99 $/mes",
-      "fr": "À partir de 19,99 $/mois"
+      "en": "Professional from $19.99/month billed annually (750 tasks) — multi-step Zaps, unlimited premium apps, webhooks",
+      "zh": "Professional $19.99/月起（年付，含 750 次任务）——多步 Zap、无限高级应用、Webhook",
+      "ja": "Professional は年払いで月19.99ドルから（750タスク）——多段Zap、プレミアムアプリ無制限、Webhook",
+      "es": "Professional desde 19,99 US$/mes en anual (750 tareas) — Zaps multi-paso, apps premium ilimitadas, webhooks",
+      "fr": "Professional à partir de 19,99 $/mois en annuel (750 tâches) — Zaps multi-étapes, apps premium illimitées, webhooks"
     },
     "team": {
-      "en": "From $59/month",
-      "zh": "$59/月起",
-      "ja": "月額59ドル〜",
-      "es": "Desde 59 $/mes",
-      "fr": "À partir de 59 $/mois"
+      "en": "Team from $69/month billed annually (2,000 tasks) — 25 users, shared Zaps and connections, SAML SSO",
+      "zh": "Team $69/月起（年付，含 2,000 次任务）——25 个用户、共享 Zap 与连接、SAML SSO",
+      "ja": "Team は年払いで月69ドルから（2,000タスク）——25ユーザー、共有Zapと接続、SAML SSO",
+      "es": "Team desde 69 US$/mes en anual (2.000 tareas) — 25 usuarios, Zaps y conexiones compartidas, SAML SSO",
+      "fr": "Team à partir de 69 $/mois en annuel (2 000 tâches) — 25 utilisateurs, Zaps et connexions partagés, SAML SSO"
     },
     "enterprise": {
-      "en": "Custom pricing",
-      "zh": "定制价格",
-      "ja": "カスタム料金",
-      "es": "Precio personalizado",
-      "fr": "Tarif personnalisé"
+      "en": "Enterprise — contact sales for pricing",
+      "zh": "Enterprise——需联系销售报价",
+      "ja": "Enterprise——営業に問い合わせ",
+      "es": "Enterprise — contacta con ventas para precio",
+      "fr": "Enterprise — contacter le service commercial pour un tarif"
     }
   },
   "useCases": {
@@ -173,11 +173,11 @@
     ]
   },
   "latestUpdate": {
-    "en": "July 2026: Zapier expanded into a full AI orchestration platform with agents and Copilot across 9000+ apps",
-    "zh": "2026年7月：Zapier 扩展为完整的 AI 编排平台，跨 9000+ 应用提供智能体与 Copilot",
-    "ja": "2026年7月：Zapier は 9000以上のアプリでエージェントと Copilot を提供する完全な AI オーケストレーションプラットフォームへ拡張",
-    "es": "Julio de 2026: Zapier se amplió a una plataforma completa de orquestación de IA con agentes y Copilot en más de 9000 apps",
-    "fr": "Juillet 2026 : Zapier s'est étendu en une plateforme complète d'orchestration IA avec des agents et Copilot sur plus de 9000 applis"
+    "en": "Pricing re-checked on 2026-12-26: Free $0 (100 tasks/mo), Professional from $19.99/mo annual, Team from $69/mo annual",
+    "zh": "2026-12-26 核价：免费 $0（每月 100 任务）、Professional 年付 $19.99/月起、Team 年付 $69/月起",
+    "ja": "2026-12-26 核价：無料0ドル（月100タスク）、Professionalは年払い月19.99ドルから、Teamは年払い月69ドルから",
+    "es": "Precio reverificado el 26-12-2026: Gratis 0 US$ (100 tareas/mes), Professional desde 19,99 US$/mes anual, Team desde 69 US$/mes anual",
+    "fr": "Tarifs revérifiés le 26-12-2026 : Gratuit 0 $ (100 tâches/mois), Professional à partir de 19,99 $/mois en annuel, Team à partir de 69 $/mois en annuel"
   },
   "verdict": {
     "badge": "For Specific Needs",
@@ -246,9 +246,9 @@
     }
   },
   "meta": {
-    "lastVerified": "2026-07-27",
-    "verdictDate": "2026-07-27",
-    "pricingVerified": "2026-07-27",
+    "lastVerified": "2026-12-26",
+    "verdictDate": "2026-12-26",
+    "pricingVerified": "2026-12-26",
     "pricingUrl": "https://zapier.com/pricing"
   },
   "pricingInfo": {

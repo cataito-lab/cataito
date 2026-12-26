@@ -43,18 +43,18 @@
   },
   "pricing": {
     "free": {
-      "en": "Free plan at $0 for personal use, capped at roughly 10–15 image generations every 3 hours and free (non-Pro) templates, without commercial usage rights.",
-      "zh": "免费版 $0，供个人使用，约每 3 小时限 10–15 次生成，可用免费（非 Pro）模板，不含商用授权。",
-      "ja": "無料プランは$0で個人利用向け。3時間ごとに約10〜15回の生成に制限され、無料（非Pro）テンプレートが使えるが、商用利用権はなし。",
-      "es": "Plan gratuito de $0 para uso personal, limitado a unas 10–15 generaciones cada 3 horas y plantillas gratuitas (no Pro), sin derechos de uso comercial.",
-      "fr": "Plan gratuit à 0 $ pour usage personnel, plafonné à environ 10–15 générations toutes les 3 heures et modèles gratuits (non Pro), sans droits d'usage commercial."
+      "en": "Free $0 — up to 5 images every 3 hours, limited model access, 6 monthly credits, slower generation at peak hours, no commercial rights",
+      "zh": "免费 $0——每 3 小时最多 5 张图、模型选择受限、每月 6 积分、高峰时段生成较慢、不含商用授权",
+      "ja": "無料 $0——3時間ごとに最大5枚、モデルは限定、月6クレジット、ピーク時は生成が遅い、商用利用権なし",
+      "es": "Gratis 0 US$ — hasta 5 imágenes cada 3 horas, acceso limitado a modelos, 6 créditos al mes, generación más lenta en horas punta, sin derechos comerciales",
+      "fr": "Gratuit 0 $ — jusqu'à 5 images toutes les 3 heures, accès limité aux modèles, 6 crédits par mois, génération plus lente aux heures de pointe, sans droits commerciaux"
     },
     "paid": {
-      "en": "Pro is $15/month (or $144/year, about $12/month) with around 75 generations per 3 hours and commercial usage rights. Pro Plus is $45/month for higher limits. Credits are shared across all models. (Verified against the official pricing page, 2026-07-28.)",
-      "zh": "Pro 版 $15/月（或 $144/年，约合 $12/月），约每 3 小时 75 次生成，含商用授权。Pro Plus 版 $45/月，额度更高。积分在所有模型间共享。（对照官方定价页核实，2026-07-28。）",
-      "ja": "Proは月$15（または年$144、約月$12）で、3時間ごとに約75回の生成と商用利用権付き。Pro Plusは月$45で上限が高い。クレジットは全モデルで共有。（公式価格ページと照合、2026-07-28。）",
-      "es": "Pro cuesta $15/mes (o $144/año, unos $12/mes) con unas 75 generaciones cada 3 horas y derechos de uso comercial. Pro Plus cuesta $45/mes para límites mayores. Los créditos se comparten entre todos los modelos. (Verificado con la página oficial, 2026-07-28.)",
-      "fr": "Pro est à 15 $/mois (ou 144 $/an, environ 12 $/mois) avec environ 75 générations toutes les 3 heures et des droits d'usage commercial. Pro Plus est à 45 $/mois pour des limites supérieures. Les crédits sont partagés entre tous les modèles. (Vérifié avec la page officielle, 2026-07-28.)"
+      "en": "Pro $15/month ($12/month billed annually, $144/year) — up to 75 images every 3 hours, 1,500 monthly credits, premium templates, upscaling and background removal, editing up to 2048×2048",
+      "zh": "Pro $15/月（年付 $12/月，$144/年）——每 3 小时最多 75 张、每月 1,500 积分、高级模板、超分与去背景、最高 2048×2048 编辑",
+      "ja": "Pro は月額15ドル（年払いで月12ドル、年144ドル）——3時間ごとに最大75枚、月1,500クレジット、プレミアムテンプレート、超解像と背景除去、最大2048×2048の編集",
+      "es": "Pro 15 US$/mes (12 US$/mes en anual, 144 US$/año) — hasta 75 imágenes cada 3 horas, 1.500 créditos al mes, plantillas premium, upscaling y eliminación de fondo, edición hasta 2048×2048",
+      "fr": "Pro 15 $/mois (12 $/mois en annuel, 144 $/an) — jusqu'à 75 images toutes les 3 heures, 1 500 crédits par mois, modèles premium, upscaling et suppression d'arrière-plan, édition jusqu'à 2048×2048"
     }
   },
   "useCases": {
@@ -154,11 +154,11 @@
     ]
   },
   "latestUpdate": {
-    "en": "2026: Playground has fully pivoted from a raw image generator into a template-driven graphic design platform, aggregating GPT Image 2, Nano Banana Pro and Seedream behind a shared credit pool. Founded by Mixpanel's Suhail Doshi, it now claims 13M+ creators across 120 countries, with Free, Pro ($15/mo) and Pro Plus ($45/mo) tiers and a native iOS app.",
-    "zh": "2026 年：Playground 已从纯图像生成器彻底转型为模板驱动的图形设计平台，在共享积分池后聚合 GPT Image 2、Nano Banana Pro 与 Seedream。由 Mixpanel 创始人 Suhail Doshi 打造，现称覆盖 120 个国家、1300 万+ 创作者，提供 Free、Pro（$15/月）与 Pro Plus（$45/月）档及原生 iOS 应用。",
-    "ja": "2026年：Playgroundは素の画像生成器からテンプレート駆動のグラフィックデザイン基盤へ完全に転換し、共有クレジットプールの背後にGPT Image 2・Nano Banana Pro・Seedreamを集約。Mixpanel創業者Suhail Doshiが手掛け、いまや120か国・1,300万人以上のクリエイターを擁すると主張。Free・Pro（月$15）・Pro Plus（月$45）とネイティブiOSアプリを提供。",
-    "es": "2026: Playground ha girado por completo de un generador de imágenes en bruto a una plataforma de diseño gráfico por plantillas, agregando GPT Image 2, Nano Banana Pro y Seedream tras una bolsa de créditos compartida. Fundada por Suhail Doshi (de Mixpanel), ahora afirma tener más de 13M de creadores en 120 países, con niveles Free, Pro ($15/mes) y Pro Plus ($45/mes) y app nativa de iOS.",
-    "fr": "2026 : Playground a totalement pivoté d'un générateur d'images brut vers une plateforme de design graphique par modèles, agrégeant GPT Image 2, Nano Banana Pro et Seedream derrière une réserve de crédits partagée. Fondé par Suhail Doshi (de Mixpanel), il revendique désormais plus de 13 M de créateurs dans 120 pays, avec les offres Free, Pro (15 $/mois) et Pro Plus (45 $/mois) et une app iOS native."
+    "en": "Pricing re-checked on 2026-12-26: Free (5 images per 3 hours), Pro $15/month or $144/year",
+    "zh": "2026-12-26 核价：免费档（每 3 小时 5 张）、Pro $15/月或 $144/年",
+    "ja": "2026-12-26 核价：無料（3時間ごとに5枚）、Proは月15ドルまたは年144ドル",
+    "es": "Precio reverificado el 26-12-2026: Gratis (5 imágenes cada 3 horas), Pro 15 US$/mes o 144 US$/año",
+    "fr": "Tarifs revérifiés le 26-12-2026 : Gratuit (5 images toutes les 3 heures), Pro 15 $/mois ou 144 $/an"
   },
   "verdict": {
     "badge": "Worth Trying",
@@ -227,9 +227,9 @@
     }
   },
   "meta": {
-    "lastVerified": "2026-07-28",
-    "verdictDate": "2026-07-28",
-    "pricingVerified": "2026-07-28",
+    "lastVerified": "2026-12-26",
+    "verdictDate": "2026-12-26",
+    "pricingVerified": "2026-12-26",
     "pricingUrl": "https://playgroundai.com/design/pricing"
   },
   "pricingInfo": {
