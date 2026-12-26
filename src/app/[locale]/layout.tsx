@@ -4,8 +4,6 @@ import { NextIntlClientProvider } from 'next-intl';
 import { getMessages, setRequestLocale } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import GoogleAnalytics from '../GoogleAnalytics';
-import AdSense from '../AdSense';
-import { ADSENSE_CLIENT } from '@/lib/adsense';
 import { ThemeProvider } from '@/components/ThemeProvider';
 import ConsentBanner from '@/components/ConsentBanner';
 import { routing, TEMP_NOINDEX_LOCALES } from '@/i18n/routing';
@@ -37,8 +35,6 @@ export async function generateMetadata({ params }: LayoutMetadataProps): Promise
     description: "Explore Cataito's curated AI tools, agent skills and MCP servers. Compare features, pricing and use cases for ChatGPT, DeepSeek, Kling AI, Grok and more.",
     keywords: "AI portal, AI tools directory, AI models, AI agents, ChatGPT, DeepSeek, Kling AI, Grok, Gemini, Claude, AI reviews, free AI tools, artificial intelligence",
     authors: [{ name: "Cataito" }],
-    // AdSense 站点所有权元标记（配合根目录 public/ads.txt，双通道验证）
-    other: { "google-adsense-account": ADSENSE_CLIENT },
     icons: {
       // 浏览器 tab：亮/暗双版 SVG（A 字母：V 形主体 + 蓝点横杠），用 media 属性让浏览器按系统偏好自动选
       // 注意：SVG 作为 favicon 加载时（外部图像），内部 <style> 和 @media 不生效，
@@ -102,7 +98,6 @@ export default async function LocaleLayout({
     <html lang={locale} className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`} suppressHydrationWarning>
       <body className="min-h-full flex flex-col bg-[var(--background)] text-[var(--foreground)]">
         <GoogleAnalytics />
-        <AdSense />
         <ThemeProvider>
           <NextIntlClientProvider messages={messages}>
             {children}

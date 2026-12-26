@@ -187,7 +187,6 @@
     "relatedTutorials": "Tutoriels associés",
     "allTools": "Tous les outils",
     "verdictGame-Changing": "Révolutionnaire",
-    "adLabel": "Publicité",
     "toolStars": "étoiles GitHub"
   },
   "detail": {
@@ -210,25 +209,24 @@
       "Type d'appareil et résolution d'écran"
     ],
     "collect_user_title": "2.2 Informations Fournies par Vous",
-    "collect_user_text": "Lorsque vous soumettez un outil IA via notre formulaire, nous collectons le nom, l'URL, la description et la catégorie que vous fournissez volontairement.",
+    "collect_user_text": "Lorsque vous envoyez un outil IA par e-mail, nous collectons le nom, l'URL, la description et la catégorie que vous fournissez volontairement.",
     "use_title": "3. Utilisation de Vos Informations",
     "use_text": "Nous utilisons les informations collectées pour :",
     "use_items": [
       "Exploiter et maintenir le Site",
       "Améliorer l'expérience utilisateur et les performances",
       "Analyser le trafic et les schémas d'utilisation",
-      "Afficher des publicités pertinentes via des services tiers",
       "Traiter les soumissions d'outils"
     ],
     "third_title": "4. Services Tiers",
     "third_text": "Notre Site utilise les services tiers suivants :",
     "third_items": [
       "Google Analytics - Pour analyser le trafic et les schémas d'utilisation",
-      "Google AdSense - Pour afficher des publicités",
       "Google Favicon Service - Pour afficher les icônes des sites d'outils IA",
       "Cloudflare - Pour les services CDN et de sécurité",
       "Cloudflare Pages - Pour l.hébergement web",
-      "Formsubmit - Pour traiter les soumissions de ressources des utilisateurs"
+      "Formsubmit - Pour traiter les soumissions de ressources des utilisateurs",
+      "E-mail - Pour recevoir les propositions de ressources"
     ],
     "third_text2": "Ces services peuvent collecter et traiter des données selon leurs propres politiques de confidentialité.",
     "cookies_title": "5. Cookies",
@@ -281,8 +279,6 @@
       "Certains outils ont des conditions qui affectent vos droits",
       "Les outils IA ne remplacent pas les conseils professionnels"
     ],
-    "ads_title": "7. Publicités",
-    "ads_text": "Le Site peut afficher des publicités de réseaux publicitaires tiers (comme Google AdSense). Nous ne sommes pas responsables du contenu ou de l'exactitude de ces publicités.",
     "liability_title": "8. Limitation de Responsabilité",
     "liability_text": "En aucun cas Cataito ne sera responsable de dommages directs, indirects, accessoires ou consécutifs, y compris :",
     "liability_items": [

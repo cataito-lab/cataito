@@ -9,7 +9,6 @@ import Breadcrumb from '@/components/Breadcrumb';
 import ToolTldr from '@/components/ToolTldr';
 import { Tool, PLATFORM_META, getLocalizedDescription } from '@/components/ToolCard';
 import { TwitterIcon, LinkedinIcon, FacebookIcon } from '@/components/SocialIcons';
-import AdUnit from '@/components/AdUnit';
 import LogoTile from '@/components/LogoTile';
 import { categoryToSlug } from '@/lib/categories';
 import { useState } from 'react';
@@ -451,9 +450,6 @@ export default function ToolDetailClient({ tool, locale, details: detailsProp, s
                   ))}
                 </div>
               </div>
-
-              {/* AdSense — Features 之后、Pricing 之前（仅长内容页插入） */}
-              <AdUnit label={t('adLabel')} />
 
               {/* Pricing */}
               <div className="bg-[var(--card-bg)] rounded-2xl shadow-[var(--card-shadow)] p-8">

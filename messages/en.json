@@ -187,7 +187,6 @@
     "relatedTutorials": "Related Tutorials",
     "allTools": "All Tools",
     "verdictGame-Changing": "Game-Changing",
-    "adLabel": "Advertisement",
     "toolStars": "GitHub stars"
   },
   "detail": {
@@ -210,25 +209,23 @@
       "Device type and screen resolution"
     ],
     "collect_user_title": "2.2 Information You Provide",
-    "collect_user_text": "When you submit an AI tool through our submission form, we collect the tool name, URL, description, and category that you voluntarily provide.",
+    "collect_user_text": "When you submit an AI tool by email, we collect the tool name, URL, description, and category that you voluntarily provide.",
     "use_title": "3. How We Use Your Information",
     "use_text": "We use collected information to:",
     "use_items": [
       "Operate and maintain the Site",
       "Improve user experience and site performance",
       "Analyze traffic and usage patterns",
-      "Display relevant advertisements through third-party services",
       "Process tool submissions"
     ],
     "third_title": "4. Third-Party Services",
     "third_text": "Our Site uses the following third-party services:",
     "third_items": [
       "Google Analytics - To analyze website traffic and usage patterns",
-      "Google AdSense - To display advertisements",
       "Google Favicon Service - To display website icons for AI tools",
       "Cloudflare - For CDN and security services",
       "Cloudflare Pages - For website hosting",
-      "Formsubmit - For processing user resource submissions"
+      "Email - To receive resource submissions"
     ],
     "third_text2": "These services may collect and process data according to their own privacy policies. We encourage you to review their policies.",
     "cookies_title": "5. Cookies",
@@ -281,8 +278,6 @@
       "Some tools may have terms of service that affect your rights",
       "AI tools should not be used as a substitute for professional advice"
     ],
-    "ads_title": "7. Advertisements",
-    "ads_text": "The Site may display advertisements served by third-party advertising networks (such as Google AdSense). These advertisements are selected and served by third parties, and we are not responsible for the content, accuracy, or opinions expressed in such advertising.",
     "liability_title": "8. Limitation of Liability",
     "liability_text": "In no event shall Cataito, its owners, operators, or affiliates be liable for any direct, indirect, incidental, special, consequential, or exemplary damages, including but not limited to:",
     "liability_items": [
@@ -291,11 +286,11 @@
       "Damages resulting from any reliance on information provided on the Site",
       "Damages resulting from unauthorized access to or alteration of your data"
     ],
-    "trademark_title": "9. Trademarks",
+    "trademark_title": "8. Trademarks",
     "trademark_text": "All trademarks, logos, brand names, and service marks displayed on the Site are the property of their respective owners. Their use does not imply any affiliation with or endorsement by these owners. Cataito respects the intellectual property rights of others.",
-    "changes_title": "10. Changes to This Disclaimer",
+    "changes_title": "8. Changes to This Disclaimer",
     "changes_text": "We reserve the right to modify this Disclaimer at any time. Changes will be effective immediately upon posting on the Site. Your continued use of the Site constitutes acceptance of any modifications.",
-    "contact_title": "11. Contact",
+    "contact_title": "8. Contact",
     "contact_text": "If you have any questions about this Disclaimer, please contact us at:"
   },
   "editorialPolicy": {

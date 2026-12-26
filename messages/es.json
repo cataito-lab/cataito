@@ -187,7 +187,6 @@
     "relatedTutorials": "Tutoriales relacionados",
     "allTools": "Todas las herramientas",
     "verdictGame-Changing": "Cambio de Juego",
-    "adLabel": "Publicidad",
     "toolStars": "estrellas de GitHub"
   },
   "detail": {
@@ -210,7 +209,7 @@
       "Tipo de dispositivo y resolución de pantalla"
     ],
     "collect_user_title": "2.2 Información que Proporcionas",
-    "collect_user_text": "Cuando envías una herramienta de IA a través de nuestro formulario, recopilamos el nombre, URL, descripción y categoría que proporcionas voluntariamente.",
+    "collect_user_text": "Cuando envías una herramienta de IA por correo electrónico, recopilamos el nombre, URL, descripción y categoría que proporcionas voluntariamente.",
     "use_title": "3. Cómo Usamos tu Información",
     "use_text": "Usamos la información recopilada para:",
     "use_items": [
@@ -224,11 +223,11 @@
     "third_text": "Nuestro Sitio utiliza los siguientes servicios de terceros:",
     "third_items": [
       "Google Analytics - Para analizar el tráfico y patrones de uso",
-      "Google AdSense - Para mostrar anuncios",
       "Google Favicon Service - Para mostrar iconos de sitios web de herramientas de IA",
       "Cloudflare - Para servicios de CDN y seguridad",
       "Cloudflare Pages - Para alojamiento web",
-      "Formsubmit - Para procesar envíos de recursos de usuarios"
+      "Formsubmit - Para procesar envíos de recursos de usuarios",
+      "Correo electrónico - Para recibir propuestas de recursos"
     ],
     "third_text2": "Estos servicios pueden recopilar y procesar datos según sus propias políticas de privacidad.",
     "cookies_title": "5. Cookies",
@@ -281,8 +280,6 @@
       "Algunas herramientas tienen términos que afectan tus derechos",
       "Las herramientas de IA no sustituyen el asesoramiento profesional"
     ],
-    "ads_title": "7. Anuncios",
-    "ads_text": "El Sitio puede mostrar anuncios de redes publicitarias de terceros (como Google AdSense). No somos responsables del contenido o precisión de dichos anuncios.",
     "liability_title": "8. Limitación de Responsabilidad",
     "liability_text": "En ningún caso Cataito será responsable de daños directos, indirectos, incidentales o consecuentes, incluyendo:",
     "liability_items": [

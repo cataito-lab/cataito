@@ -68,11 +68,6 @@ export default function DisclaimerClient() {
             </section>
 
             <section>
-              <h2 className="text-xl font-semibold text-[var(--foreground)] mb-3">{t('ads_title')}</h2>
-              <p>{t('ads_text')}</p>
-            </section>
-
-            <section>
               <h2 className="text-xl font-semibold text-[var(--foreground)] mb-3">{t('liability_title')}</h2>
               <p>{t('liability_text')}</p>
               <ul className="list-disc pl-6 space-y-1 mt-2">

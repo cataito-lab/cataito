@@ -187,7 +187,6 @@
     "relatedTutorials": "相关教程",
     "allTools": "全部工具",
     "verdictGame-Changing": "变革级",
-    "adLabel": "广告",
     "toolStars": "GitHub 星数"
   },
   "detail": {
@@ -210,25 +209,23 @@
       "设备类型和屏幕分辨率"
     ],
     "collect_user_title": "2.2 您提供的信息",
-    "collect_user_text": "当您通过提交表单提交 AI 工具时，我们会收集您自愿提供的工具名称、链接、描述和分类。",
+    "collect_user_text": "当您通过电子邮件提交 AI 工具时，我们会收集您自愿提供的工具名称、链接、描述和分类。",
     "use_title": "3. 我们如何使用您的信息",
     "use_text": "我们使用收集的信息来：",
     "use_items": [
       "运营和维护本站",
       "改善用户体验和网站性能",
       "分析流量和使用模式",
-      "通过第三方服务展示相关广告",
       "处理工具提交"
     ],
     "third_title": "4. 第三方服务",
     "third_text": "本站使用以下第三方服务：",
     "third_items": [
       "Google Analytics - 分析网站流量和使用模式",
-      "Google AdSense - 展示广告",
       "Google Favicon Service - 显示 AI 工具网站图标",
       "Cloudflare - CDN 和安全服务",
       "Cloudflare Pages - 网站托管",
-      "Formsubmit - 处理用户资源提交"
+      "电子邮件 - 接收资源提交"
     ],
     "third_text2": "这些服务可能根据其各自的隐私政策收集和处理数据，建议您查阅相关政策。",
     "cookies_title": "5. Cookie",
@@ -281,8 +278,6 @@
       "部分工具的服务条款可能影响您的权利",
       "AI 工具不应替代专业建议"
     ],
-    "ads_title": "7. 广告",
-    "ads_text": "本站可能展示由第三方广告网络（如 Google AdSense）投放的广告。这些广告由第三方选择和投放，我们不对广告内容、准确性或观点负责。",
     "liability_title": "8. 责任限制",
     "liability_text": "在任何情况下，Cataito 及其所有者、运营者或关联方均不对任何直接、间接、附带、特殊、后果性或惩罚性损害负责，包括但不限于：",
     "liability_items": [
