@@ -1,56 +1,61 @@
 {
   "pros": {
     "en": [
-      "Figma Context MCP provides standardized MCP protocol access",
-      "Open source with 15,553 GitHub stars",
-      "Active development and community support"
+      "Feeds real Figma layout data — frames, styles, spacing — to coding agents instead of screenshots",
+      "Works from a Figma file or node link, so the agent implements the exact frame you point at",
+      "Widely used with Cursor and similar editors for design-to-code in one pass",
+      "Open source; runs locally with your own Figma API token"
     ],
     "zh": [
-      "Figma Context MCP 提供标准化的 MCP 协议接入",
-      "开源，GitHub 15,553 星标",
-      "活跃开发和社区支持"
+      "把真实 Figma 布局数据（画框、样式、间距）喂给编程智能体，而非截图",
+      "从 Figma 文件或节点链接出发，智能体实现你指的那一帧",
+      "常与 Cursor 等编辑器配合，一次完成设计转代码",
+      "开源本地运行，使用你自己的 Figma API 令牌"
     ],
     "ja": [
-      "Figma Context MCP は標準化されたMCPプロトコルアクセスを提供",
-      "オープンソース、GitHub 15,553 スター",
-      "活発な開発とコミュニティサポート"
+      "スクリーンショットではなく、フレームやスタイルなど実際のFigmaレイアウトデータを渡す",
+      "ファイルやノードのリンクから、指定フレームを実装",
+      "Cursorなどと組み合わせ、デザインからコードへ一気に変換",
+      "オープンソースで、自分のFigma APIトークンでローカル実行"
     ],
     "es": [
-      "Figma Context MCP proporciona acceso estandarizado al protocolo MCP",
-      "Código abierto con 15,553 estrellas en GitHub",
-      "Desarrollo activo y soporte comunitario"
+      "Entrega datos reales de layout de Figma —marcos, estilos, espaciado— en vez de capturas",
+      "Parte de un enlace de archivo o nodo: implementa el marco exacto",
+      "Muy usado con Cursor para pasar de diseño a código en una pasada",
+      "Código abierto, local, con tu propio token de Figma"
     ],
     "fr": [
-      "Figma Context MCP fournit un accès standardisé au protocole MCP",
-      "Open source avec 15,553 étoiles GitHub",
-      "Développement actif et soutien communautaire"
+      "Fournit les vraies données de layout Figma — cadres, styles, espacements — plutôt que des captures",
+      "Part d'un lien de fichier ou de nœud : implémente le cadre exact",
+      "Très utilisé avec Cursor pour passer du design au code en une passe",
+      "Open source, local, avec votre propre jeton Figma"
     ]
   },
   "cons": {
     "en": [
-      "Requires MCP-compatible client (Claude, Cursor, etc.)",
-      "Setup complexity varies by client",
-      "Some features may depend on client capabilities"
+      "Needs a Figma API token, and file access follows that account's permissions",
+      "Very large files can produce more layout data than the context can hold",
+      "Output quality depends on how cleanly the Figma file uses auto-layout and styles"
     ],
     "zh": [
-      "需要 MCP 兼容客户端（Claude、Cursor 等）",
-      "设置复杂度因客户端而异",
-      "部分功能可能依赖于客户端能力"
+      "需要 Figma API 令牌，文件访问跟随该账号权限",
+      "超大文件产生的布局数据可能超出上下文容量",
+      "产出质量取决于 Figma 文件的自动布局和样式是否规范"
     ],
     "ja": [
-      "MCP互換クライアント（Claude、Cursorなど）が必要",
-      "セットアップの複雑さはクライアントによって異なる",
-      "一部の機能はクライアントの機能に依存する場合がある"
+      "Figma APIトークンが必要で、アクセスはそのアカウント権限に従う",
+      "巨大ファイルはコンテキストを超えるデータを生む場合がある",
+      "品質はオートレイアウトやスタイルの整い方に依存"
     ],
     "es": [
-      "Requiere un cliente compatible con MCP (Claude, Cursor, etc.)",
-      "La complejidad de configuración varía según el cliente",
-      "Algunas funciones pueden depender de las capacidades del cliente"
+      "Requiere token de Figma; el acceso sigue los permisos de esa cuenta",
+      "Archivos enormes pueden superar el contexto",
+      "La calidad depende del auto-layout y estilos del archivo"
     ],
     "fr": [
-      "Nécessite un client compatible MCP (Claude, Cursor, etc.)",
-      "La complexité de configuration varie selon le client",
-      "Certaines fonctionnalités peuvent dépendre des capacités du client"
+      "Jeton Figma requis ; l'accès suit les permissions du compte",
+      "Les très gros fichiers peuvent dépasser le contexte",
+      "La qualité dépend de l'auto-layout et des styles du fichier"
     ]
   },
   "pricing": {
@@ -63,42 +68,47 @@
     }
   },
   "verdict": {
-    "en": "Figma Context MCP brings design capabilities to the MCP ecosystem. Its GitHub popularity reflects community trust, and the standardized protocol ensures broad compatibility across AI clients.",
-    "zh": "Figma Context MCP 将 Design 能力带入 MCP 生态。其 GitHub 受欢迎程度反映了社区信任，标准化的协议确保了跨 AI 客户端的广泛兼容性。",
-    "ja": "Figma Context MCP はDesign機能をMCPエコシステムにもたらします。GitHubでの人気はコミュニティの信頼を反映しており、標準化されたプロトコルによりAIクライアント間の広範な互換性を確保しています。",
-    "es": "Figma Context MCP aporta capacidades de design al ecosistema MCP. Su popularidad en GitHub refleja la confianza de la comunidad, y el protocolo estandarizado garantiza una amplia compatibilidad entre clientes de IA.",
-    "fr": "Figma Context MCP apporte des capacités design à l'écosystème MCP. Sa popularité GitHub reflète la confiance de la communauté, et le protocole standardisé garantit une large compatibilité entre les clients IA."
+    "en": "If your bottleneck is turning Figma frames into front-end code, this is the established bridge: structured layout data beats screenshot guessing by a wide margin. Point it at one frame at a time, and keep design files tidy with auto-layout for best results.",
+    "zh": "如果你的瓶颈是把 Figma 画框变成前端代码，这是成熟的桥梁：结构化布局数据远胜截图猜测。一次指向一个画框，设计文件用好自动布局效果最佳。",
+    "ja": "Figmaフレームをフロントエンドコードに変えるのがボトルネックなら、これが定番の橋渡しです。一度に1フレームを指定し、オートレイアウトを整えるのがコツです。",
+    "es": "Si tu cuello de botella es pasar marcos de Figma a código, este es el puente establecido: datos estructurados ganan a adivinar capturas. Un marco cada vez.",
+    "fr": "Si votre goulot est de transformer des cadres Figma en code, c'est le pont établi : les données structurées battent les captures. Un cadre à la fois."
   },
   "useCases": {
     "en": [
-      "Integrating design capabilities into AI agent workflows",
-      "Building custom AI-powered tools with Figma Context MCP",
-      "Enhancing AI agent functionality with standardized MCP access"
+      "Implement a landing page frame as React components",
+      "Extract exact spacing, colors and typography from a design",
+      "Rebuild a component to match an updated Figma version",
+      "Hand a designer’s frame to an agent without manual specs"
     ],
     "zh": [
-      "将 Design 能力集成到 AI 智能体工作流",
-      "使用 Figma Context MCP 构建自定义 AI 驱动工具",
-      "通过标准化 MCP 接入增强 AI 智能体功能"
+      "把落地页画框实现为 React 组件",
+      "提取设计中精确的间距、颜色和字体",
+      "按更新后的 Figma 版本重做组件",
+      "无需手写规格，把设计画框直接交给智能体"
     ],
     "ja": [
-      "Design機能をAIエージェントワークフローに統合",
-      "Figma Context MCPを使用したカスタムAI駆動ツールの構築",
-      "標準化されたMCPアクセスによるAIエージェント機能の強化"
+      "ランディングページのフレームをReactコンポーネント化",
+      "正確な余白、色、タイポグラフィの抽出",
+      "更新されたFigma版に合わせてコンポーネント再構築",
+      "手書き仕様なしでデザインフレームをエージェントへ"
     ],
     "es": [
-      "Integrando capacidades de design en flujos de trabajo de agentes de IA",
-      "Construyendo herramientas personalizadas impulsadas por IA con Figma Context MCP",
-      "Mejorando la funcionalidad de agentes de IA con acceso MCP estandarizado"
+      "Implementar un marco como componentes React",
+      "Extraer espaciado, colores y tipografía exactos",
+      "Rehacer un componente según la nueva versión de Figma",
+      "Pasar un marco al agente sin especificaciones manuales"
     ],
     "fr": [
-      "Intégration des capacités design dans les flux de travail des agents IA",
-      "Construction d'outils personnalisés pilotés par l'IA avec Figma Context MCP",
-      "Amélioration des fonctionnalités des agents IA avec un accès MCP standardisé"
+      "Implémenter un cadre en composants React",
+      "Extraire espacements, couleurs et typographie exacts",
+      "Refaire un composant selon la nouvelle version Figma",
+      "Passer un cadre à l'agent sans spécifications manuelles"
     ]
   },
   "meta": {
-    "lastVerified": "2026-08-11",
-    "verdictDate": "2026-08-11",
+    "lastVerified": "2026-12-26",
+    "verdictDate": "2026-12-26",
     "pricingVerified": "2026-08-11"
   }
 }

@@ -1,56 +1,61 @@
 {
   "pros": {
     "en": [
-      "Supabase MCP provides standardized MCP protocol access",
-      "Open source with 2,845 GitHub stars",
-      "Active development and community support"
+      "Official server from Supabase covering projects, tables, SQL, migrations and logs",
+      "Can be scoped to a single project reference and run in read-only mode",
+      "Includes database advisors that flag missing indexes and security issues",
+      "Lets the agent inspect the real schema instead of guessing table shapes"
     ],
     "zh": [
-      "Supabase MCP 提供标准化的 MCP 协议接入",
-      "开源，GitHub 2,845 星标",
-      "活跃开发和社区支持"
+      "Supabase 官方服务器，覆盖项目、表、SQL、迁移和日志",
+      "可限定到单个项目，并以只读模式运行",
+      "内置数据库顾问，能提示缺失索引和安全问题",
+      "让智能体查看真实表结构，而不是猜字段"
     ],
     "ja": [
-      "Supabase MCP は標準化されたMCPプロトコルアクセスを提供",
-      "オープンソース、GitHub 2,845 スター",
-      "活発な開発とコミュニティサポート"
+      "Supabase公式サーバーで、プロジェクト、テーブル、SQL、マイグレーション、ログをカバー",
+      "単一プロジェクトに限定し、読み取り専用モードも可能",
+      "不足インデックスやセキュリティ問題を指摘するアドバイザー付き",
+      "実際のスキーマを確認でき、推測が不要"
     ],
     "es": [
-      "Supabase MCP proporciona acceso estandarizado al protocolo MCP",
-      "Código abierto con 2,845 estrellas en GitHub",
-      "Desarrollo activo y soporte comunitario"
+      "Servidor oficial de Supabase: proyectos, tablas, SQL, migraciones y logs",
+      "Limitable a un proyecto y con modo de solo lectura",
+      "Asesores que señalan índices faltantes y problemas de seguridad",
+      "El agente inspecciona el esquema real sin adivinar"
     ],
     "fr": [
-      "Supabase MCP fournit un accès standardisé au protocole MCP",
-      "Open source avec 2,845 étoiles GitHub",
-      "Développement actif et soutien communautaire"
+      "Serveur officiel Supabase : projets, tables, SQL, migrations et logs",
+      "Limitable à un projet, avec mode lecture seule",
+      "Conseillers signalant index manquants et problèmes de sécurité",
+      "L'agent inspecte le schéma réel sans deviner"
     ]
   },
   "cons": {
     "en": [
-      "Requires MCP-compatible client (Claude, Cursor, etc.)",
-      "Setup complexity varies by client",
-      "Some features may depend on client capabilities"
+      "It can run arbitrary SQL — never point a write-enabled agent at production unreviewed",
+      "A personal access token is required; treat it like a database password",
+      "Schema changes via the agent bypass your migration review unless you enforce process"
     ],
     "zh": [
-      "需要 MCP 兼容客户端（Claude、Cursor 等）",
-      "设置复杂度因客户端而异",
-      "部分功能可能依赖于客户端能力"
+      "它能执行任意 SQL，绝不要让可写智能体未经审查碰生产库",
+      "需要个人访问令牌，要像数据库密码一样保管",
+      "经智能体改表结构会绕过迁移审查流程，除非你强制流程"
     ],
     "ja": [
-      "MCP互換クライアント（Claude、Cursorなど）が必要",
-      "セットアップの複雑さはクライアントによって異なる",
-      "一部の機能はクライアントの機能に依存する場合がある"
+      "任意SQLを実行できるため、本番DBへの書き込みはレビュー必須",
+      "個人アクセストークンが必要で、DBパスワード同等に管理",
+      "エージェント経由のスキーマ変更はレビューを迂回しうる"
     ],
     "es": [
-      "Requiere un cliente compatible con MCP (Claude, Cursor, etc.)",
-      "La complejidad de configuración varía según el cliente",
-      "Algunas funciones pueden depender de las capacidades del cliente"
+      "Puede ejecutar SQL arbitrario: nunca sin revisión en producción",
+      "Requiere token personal; trátalo como contraseña de base de datos",
+      "Cambios de esquema vía agente pueden saltarse tu revisión de migraciones"
     ],
     "fr": [
-      "Nécessite un client compatible MCP (Claude, Cursor, etc.)",
-      "La complexité de configuration varie selon le client",
-      "Certaines fonctionnalités peuvent dépendre des capacités du client"
+      "SQL arbitraire possible : jamais en production sans relecture",
+      "Jeton personnel requis, à traiter comme un mot de passe",
+      "Les changements de schéma via l'agent peuvent contourner votre revue"
     ]
   },
   "pricing": {
@@ -63,42 +68,47 @@
     }
   },
   "verdict": {
-    "en": "Supabase MCP brings cloud capabilities to the MCP ecosystem. Its GitHub popularity reflects community trust, and the standardized protocol ensures broad compatibility across AI clients.",
-    "zh": "Supabase MCP 将 Cloud 能力带入 MCP 生态。其 GitHub 受欢迎程度反映了社区信任，标准化的协议确保了跨 AI 客户端的广泛兼容性。",
-    "ja": "Supabase MCP はCloud機能をMCPエコシステムにもたらします。GitHubでの人気はコミュニティの信頼を反映しており、標準化されたプロトコルによりAIクライアント間の広範な互換性を確保しています。",
-    "es": "Supabase MCP aporta capacidades de cloud al ecosistema MCP. Su popularidad en GitHub refleja la confianza de la comunidad, y el protocolo estandarizado garantiza una amplia compatibilidad entre clientes de IA.",
-    "fr": "Supabase MCP apporte des capacités cloud à l'écosystème MCP. Sa popularité GitHub reflète la confiance de la communauté, et le protocole standardisé garantit une large compatibilité entre les clients IA."
+    "en": "The fastest way to give a coding agent ground truth about your Supabase backend. Scope it to one project, default to read-only for questions and debugging, and only enable writes on a development project where migrations still go through review.",
+    "zh": "给编程智能体 Supabase 后端真实情况的最快方式。限定单个项目，问答和排障默认只读；只在开发项目上开写权限，且迁移仍走审查。",
+    "ja": "コーディングエージェントにSupabaseの実情を渡す最速の方法。単一プロジェクトに限定し、通常は読み取り専用、書き込みは開発プロジェクトのみが安全です。",
+    "es": "La forma más rápida de dar al agente la verdad de tu backend Supabase. Limítalo a un proyecto, solo lectura por defecto y escritura solo en desarrollo con revisión.",
+    "fr": "Le moyen le plus rapide de donner à l'agent la réalité de votre backend Supabase. Un seul projet, lecture seule par défaut, écriture uniquement en développement avec revue."
   },
   "useCases": {
     "en": [
-      "Integrating cloud capabilities into AI agent workflows",
-      "Building custom AI-powered tools with Supabase MCP",
-      "Enhancing AI agent functionality with standardized MCP access"
+      "Answer schema questions and write correct queries first time",
+      "Debug slow queries with logs and advisor suggestions",
+      "Draft migrations against the actual current schema",
+      "Check RLS policies and table configuration"
     ],
     "zh": [
-      "将 Cloud 能力集成到 AI 智能体工作流",
-      "使用 Supabase MCP 构建自定义 AI 驱动工具",
-      "通过标准化 MCP 接入增强 AI 智能体功能"
+      "回答表结构问题，一次写对查询",
+      "结合日志和顾问建议排查慢查询",
+      "基于当前真实结构起草迁移",
+      "检查 RLS 策略和表配置"
     ],
     "ja": [
-      "Cloud機能をAIエージェントワークフローに統合",
-      "Supabase MCPを使用したカスタムAI駆動ツールの構築",
-      "標準化されたMCPアクセスによるAIエージェント機能の強化"
+      "スキーマ質問への回答と正しいクエリ作成",
+      "ログとアドバイザーで遅いクエリを調査",
+      "現行スキーマに基づくマイグレーション作成",
+      "RLSポリシーとテーブル設定の確認"
     ],
     "es": [
-      "Integrando capacidades de cloud en flujos de trabajo de agentes de IA",
-      "Construyendo herramientas personalizadas impulsadas por IA con Supabase MCP",
-      "Mejorando la funcionalidad de agentes de IA con acceso MCP estandarizado"
+      "Responder sobre el esquema y acertar consultas a la primera",
+      "Depurar consultas lentas con logs y asesores",
+      "Redactar migraciones sobre el esquema real",
+      "Revisar políticas RLS y configuración"
     ],
     "fr": [
-      "Intégration des capacités cloud dans les flux de travail des agents IA",
-      "Construction d'outils personnalisés pilotés par l'IA avec Supabase MCP",
-      "Amélioration des fonctionnalités des agents IA avec un accès MCP standardisé"
+      "Répondre sur le schéma et écrire juste du premier coup",
+      "Déboguer les requêtes lentes avec logs et conseillers",
+      "Rédiger des migrations sur le schéma réel",
+      "Vérifier politiques RLS et configuration"
     ]
   },
   "meta": {
-    "lastVerified": "2026-08-11",
-    "verdictDate": "2026-08-11",
+    "lastVerified": "2026-12-26",
+    "verdictDate": "2026-12-26",
     "pricingVerified": "2026-08-11"
   }
 }

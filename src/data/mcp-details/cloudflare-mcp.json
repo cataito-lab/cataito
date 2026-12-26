@@ -1,56 +1,61 @@
 {
   "pros": {
     "en": [
-      "Cloudflare MCP provides standardized MCP protocol access",
-      "Open source with 4,011 GitHub stars",
-      "Active development and community support"
+      "Official remote servers from Cloudflare — connect by URL with OAuth, nothing to install locally",
+      "Split by job: documentation search, Workers bindings, builds, observability, browser rendering and more",
+      "Documentation server answers from current Cloudflare docs instead of stale model memory",
+      "Account access follows your Cloudflare login and its permission scope"
     ],
     "zh": [
-      "Cloudflare MCP 提供标准化的 MCP 协议接入",
-      "开源，GitHub 4,011 星标",
-      "活跃开发和社区支持"
+      "Cloudflare 官方远程服务器，URL 接入加 OAuth，本地零安装",
+      "按用途拆分：文档搜索、Workers 绑定、构建、可观测性、浏览器渲染等",
+      "文档服务器基于最新官方文档作答，不靠模型过期记忆",
+      "账号访问跟随你的 Cloudflare 登录与权限范围"
     ],
     "ja": [
-      "Cloudflare MCP は標準化されたMCPプロトコルアクセスを提供",
-      "オープンソース、GitHub 4,011 スター",
-      "活発な開発とコミュニティサポート"
+      "Cloudflare公式リモートサーバー。URLとOAuthで接続、ローカル不要",
+      "用途別に分割：ドキュメント検索、Workersバインディング、ビルド、監視など",
+      "最新ドキュメントに基づく回答で、古いモデル知識に頼らない",
+      "アクセスはCloudflareログインの権限範囲に従う"
     ],
     "es": [
-      "Cloudflare MCP proporciona acceso estandarizado al protocolo MCP",
-      "Código abierto con 4,011 estrellas en GitHub",
-      "Desarrollo activo y soporte comunitario"
+      "Servidores remotos oficiales de Cloudflare: URL y OAuth, sin instalación local",
+      "Separados por tarea: docs, bindings de Workers, builds, observabilidad, renderizado",
+      "Responde desde la documentación actual, no de memoria obsoleta",
+      "El acceso sigue tu sesión y permisos de Cloudflare"
     ],
     "fr": [
-      "Cloudflare MCP fournit un accès standardisé au protocole MCP",
-      "Open source avec 4,011 étoiles GitHub",
-      "Développement actif et soutien communautaire"
+      "Serveurs distants officiels Cloudflare : URL et OAuth, rien à installer",
+      "Séparés par tâche : docs, bindings Workers, builds, observabilité, rendu navigateur",
+      "Répond depuis la documentation à jour, pas de mémoire périmée",
+      "L'accès suit votre session et vos permissions Cloudflare"
     ]
   },
   "cons": {
     "en": [
-      "Requires MCP-compatible client (Claude, Cursor, etc.)",
-      "Setup complexity varies by client",
-      "Some features may depend on client capabilities"
+      "Each server is a separate connection; connecting all of them bloats the tool list",
+      "Write-capable servers act on real zones and Workers — scope OAuth carefully",
+      "Remote servers need network access and a Cloudflare account for account-level tools"
     ],
     "zh": [
-      "需要 MCP 兼容客户端（Claude、Cursor 等）",
-      "设置复杂度因客户端而异",
-      "部分功能可能依赖于客户端能力"
+      "每个服务器是独立连接，全连上会让工具列表臃肿",
+      "可写服务器会作用于真实域名和 Worker，OAuth 授权范围要谨慎",
+      "远程服务器需要网络，账号级工具需要 Cloudflare 账号"
     ],
     "ja": [
-      "MCP互換クライアント（Claude、Cursorなど）が必要",
-      "セットアップの複雑さはクライアントによって異なる",
-      "一部の機能はクライアントの機能に依存する場合がある"
+      "サーバーごとに別接続で、全接続はツール一覧を膨らませる",
+      "書き込み可能サーバーは実ゾーンに作用するためOAuth範囲に注意",
+      "ネットワークとCloudflareアカウントが必要"
     ],
     "es": [
-      "Requiere un cliente compatible con MCP (Claude, Cursor, etc.)",
-      "La complejidad de configuración varía según el cliente",
-      "Algunas funciones pueden depender de las capacidades del cliente"
+      "Cada servidor es una conexión aparte; conectar todos infla la lista de herramientas",
+      "Los servidores con escritura actúan sobre zonas reales: cuida el alcance OAuth",
+      "Requiere red y cuenta de Cloudflare para herramientas de cuenta"
     ],
     "fr": [
-      "Nécessite un client compatible MCP (Claude, Cursor, etc.)",
-      "La complexité de configuration varie selon le client",
-      "Certaines fonctionnalités peuvent dépendre des capacités du client"
+      "Chaque serveur est une connexion distincte ; tout connecter alourdit la liste d'outils",
+      "Les serveurs en écriture agissent sur de vraies zones : soignez le périmètre OAuth",
+      "Réseau et compte Cloudflare requis pour les outils de compte"
     ]
   },
   "pricing": {
@@ -63,42 +68,47 @@
     }
   },
   "verdict": {
-    "en": "Cloudflare MCP brings cloud capabilities to the MCP ecosystem. Its GitHub popularity reflects community trust, and the standardized protocol ensures broad compatibility across AI clients.",
-    "zh": "Cloudflare MCP 将 Cloud 能力带入 MCP 生态。其 GitHub 受欢迎程度反映了社区信任，标准化的协议确保了跨 AI 客户端的广泛兼容性。",
-    "ja": "Cloudflare MCP はCloud機能をMCPエコシステムにもたらします。GitHubでの人気はコミュニティの信頼を反映しており、標準化されたプロトコルによりAIクライアント間の広範な互換性を確保しています。",
-    "es": "Cloudflare MCP aporta capacidades de cloud al ecosistema MCP. Su popularidad en GitHub refleja la confianza de la comunidad, y el protocolo estandarizado garantiza una amplia compatibilidad entre clientes de IA.",
-    "fr": "Cloudflare MCP apporte des capacités cloud à l'écosystème MCP. Sa popularité GitHub reflète la confiance de la communauté, et le protocole standardisé garantit une large compatibilité entre les clients IA."
+    "en": "Start with the documentation server — it alone fixes most outdated-Cloudflare-answer problems. Add account servers one at a time for the job at hand (bindings when building Workers, observability when debugging), and treat write access to production zones with the same care as dashboard access.",
+    "zh": "先接文档服务器，它一个就能解决多数 Cloudflare 答案过时的问题。账号类服务器按需逐个加（写 Worker 时加 bindings，排障时加 observability），对生产域名的写权限要像后台权限一样谨慎。",
+    "ja": "まずはドキュメントサーバーから。アカウント系は必要に応じて1つずつ追加し、本番ゾーンへの書き込み権限はダッシュボードと同様に慎重に扱うべきです。",
+    "es": "Empieza por el servidor de documentación; añade los de cuenta de uno en uno según la tarea y trata la escritura en zonas de producción como acceso al panel.",
+    "fr": "Commencez par le serveur de documentation ; ajoutez ceux de compte un par un et traitez l'écriture sur les zones de production comme un accès au tableau de bord."
   },
   "useCases": {
     "en": [
-      "Integrating cloud capabilities into AI agent workflows",
-      "Building custom AI-powered tools with Cloudflare MCP",
-      "Enhancing AI agent functionality with standardized MCP access"
+      "Get current Workers/Pages API answers while coding",
+      "Inspect and manage KV, D1 and R2 bindings from the agent",
+      "Check Worker logs and analytics during an incident",
+      "Render pages with Browser Rendering for screenshots or PDFs"
     ],
     "zh": [
-      "将 Cloud 能力集成到 AI 智能体工作流",
-      "使用 Cloudflare MCP 构建自定义 AI 驱动工具",
-      "通过标准化 MCP 接入增强 AI 智能体功能"
+      "写代码时获取最新的 Workers/Pages API 答案",
+      "在智能体里查看和管理 KV、D1、R2 绑定",
+      "故障时查看 Worker 日志和分析数据",
+      "用 Browser Rendering 渲染页面截图或 PDF"
     ],
     "ja": [
-      "Cloud機能をAIエージェントワークフローに統合",
-      "Cloudflare MCPを使用したカスタムAI駆動ツールの構築",
-      "標準化されたMCPアクセスによるAIエージェント機能の強化"
+      "コーディング中に最新のWorkers/Pages API回答を取得",
+      "KV、D1、R2バインディングの確認と管理",
+      "障害時のWorkerログと分析確認",
+      "Browser RenderingでスクリーンショットやPDF生成"
     ],
     "es": [
-      "Integrando capacidades de cloud en flujos de trabajo de agentes de IA",
-      "Construyendo herramientas personalizadas impulsadas por IA con Cloudflare MCP",
-      "Mejorando la funcionalidad de agentes de IA con acceso MCP estandarizado"
+      "Respuestas actuales de Workers/Pages al programar",
+      "Gestionar bindings KV, D1 y R2 desde el agente",
+      "Revisar logs y analítica de Workers en incidentes",
+      "Renderizar páginas para capturas o PDF"
     ],
     "fr": [
-      "Intégration des capacités cloud dans les flux de travail des agents IA",
-      "Construction d'outils personnalisés pilotés par l'IA avec Cloudflare MCP",
-      "Amélioration des fonctionnalités des agents IA avec un accès MCP standardisé"
+      "Réponses Workers/Pages à jour pendant le code",
+      "Gérer les bindings KV, D1 et R2 depuis l'agent",
+      "Consulter logs et analytics Workers en incident",
+      "Rendre des pages pour captures ou PDF"
     ]
   },
   "meta": {
-    "lastVerified": "2026-08-11",
-    "verdictDate": "2026-08-11",
+    "lastVerified": "2026-12-26",
+    "verdictDate": "2026-12-26",
     "pricingVerified": "2026-08-11"
   }
 }

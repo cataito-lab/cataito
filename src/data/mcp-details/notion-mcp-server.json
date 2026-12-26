@@ -1,56 +1,61 @@
 {
   "pros": {
     "en": [
-      "Notion MCP Server provides standardized MCP protocol access",
-      "Open source with 4,562 GitHub stars",
-      "Active development and community support"
+      "Official server from Notion for reading and writing pages, databases and comments",
+      "Search across the workspace the integration can access, from inside the agent",
+      "Works with an internal integration token; page access is granted per page or database",
+      "A hosted remote option with OAuth exists alongside this self-hosted package"
     ],
     "zh": [
-      "Notion MCP Server 提供标准化的 MCP 协议接入",
-      "开源，GitHub 4,562 星标",
-      "活跃开发和社区支持"
+      "Notion 官方服务器，可读写页面、数据库和评论",
+      "在智能体内搜索集成有权访问的整个工作区",
+      "使用内部集成令牌，页面访问按页面或数据库逐个授权",
+      "除自托管包外，还有带 OAuth 的托管远程版可选"
     ],
     "ja": [
-      "Notion MCP Server は標準化されたMCPプロトコルアクセスを提供",
-      "オープンソース、GitHub 4,562 スター",
-      "活発な開発とコミュニティサポート"
+      "Notion公式サーバーで、ページ、データベース、コメントを読み書き可能",
+      "統合がアクセスできるワークスペース全体を検索可能",
+      "内部統合トークンを使用し、アクセスはページ単位で付与",
+      "OAuth付きホスト版も選択可能"
     ],
     "es": [
-      "Notion MCP Server proporciona acceso estandarizado al protocolo MCP",
-      "Código abierto con 4,562 estrellas en GitHub",
-      "Desarrollo activo y soporte comunitario"
+      "Servidor oficial de Notion para leer y escribir páginas, bases de datos y comentarios",
+      "Busca en todo el espacio al que la integración tiene acceso",
+      "Usa token de integración interna; el acceso se concede por página",
+      "Existe opción remota alojada con OAuth además del paquete local"
     ],
     "fr": [
-      "Notion MCP Server fournit un accès standardisé au protocole MCP",
-      "Open source avec 4,562 étoiles GitHub",
-      "Développement actif et soutien communautaire"
+      "Serveur officiel Notion pour lire et écrire pages, bases et commentaires",
+      "Recherche dans tout l'espace accessible à l'intégration",
+      "Jeton d'intégration interne ; accès accordé page par page",
+      "Option hébergée avec OAuth en plus du paquet local"
     ]
   },
   "cons": {
     "en": [
-      "Requires MCP-compatible client (Claude, Cursor, etc.)",
-      "Setup complexity varies by client",
-      "Some features may depend on client capabilities"
+      "Pages not shared with the integration are invisible — the top cause of 'not found' confusion",
+      "Notion's block model means complex page edits take several API calls",
+      "Rate limits apply; bulk exports or mass updates will hit them"
     ],
     "zh": [
-      "需要 MCP 兼容客户端（Claude、Cursor 等）",
-      "设置复杂度因客户端而异",
-      "部分功能可能依赖于客户端能力"
+      "未分享给集成的页面不可见，这是「找不到」困惑的头号原因",
+      "Notion 的块模型使复杂页面编辑需要多次 API 调用",
+      "有速率限制，批量导出或大批更新会撞限"
     ],
     "ja": [
-      "MCP互換クライアント（Claude、Cursorなど）が必要",
-      "セットアップの複雑さはクライアントによって異なる",
-      "一部の機能はクライアントの機能に依存する場合がある"
+      "統合に共有されていないページは見えず、「見つからない」の主因",
+      "ブロックモデルにより複雑な編集は複数回のAPI呼び出しが必要",
+      "レート制限があり、一括処理で当たる"
     ],
     "es": [
-      "Requiere un cliente compatible con MCP (Claude, Cursor, etc.)",
-      "La complejidad de configuración varía según el cliente",
-      "Algunas funciones pueden depender de las capacidades del cliente"
+      "Las páginas no compartidas con la integración son invisibles",
+      "El modelo de bloques exige varias llamadas para ediciones complejas",
+      "Hay límites de velocidad; las operaciones masivas los alcanzan"
     ],
     "fr": [
-      "Nécessite un client compatible MCP (Claude, Cursor, etc.)",
-      "La complexité de configuration varie selon le client",
-      "Certaines fonctionnalités peuvent dépendre des capacités du client"
+      "Les pages non partagées avec l'intégration sont invisibles",
+      "Le modèle en blocs exige plusieurs appels pour les éditions complexes",
+      "Limites de débit : les opérations massives les atteignent"
     ]
   },
   "pricing": {
@@ -63,42 +68,47 @@
     }
   },
   "verdict": {
-    "en": "Notion MCP Server brings productivity capabilities to the MCP ecosystem. Its GitHub popularity reflects community trust, and the standardized protocol ensures broad compatibility across AI clients.",
-    "zh": "Notion MCP Server 将 Productivity 能力带入 MCP 生态。其 GitHub 受欢迎程度反映了社区信任，标准化的协议确保了跨 AI 客户端的广泛兼容性。",
-    "ja": "Notion MCP Server はProductivity機能をMCPエコシステムにもたらします。GitHubでの人気はコミュニティの信頼を反映しており、標準化されたプロトコルによりAIクライアント間の広範な互換性を確保しています。",
-    "es": "Notion MCP Server aporta capacidades de productivity al ecosistema MCP. Su popularidad en GitHub refleja la confianza de la comunidad, y el protocolo estandarizado garantiza una amplia compatibilidad entre clientes de IA.",
-    "fr": "Notion MCP Server apporte des capacités productivity à l'écosystème MCP. Sa popularité GitHub reflète la confiance de la communauté, et le protocole standardisé garantit une large compatibilité entre les clients IA."
+    "en": "Turns Notion from a place agents cannot see into working memory: meeting notes, specs and task databases become readable and updatable in conversation. Share only the pages the agent needs with the integration, and prefer the hosted OAuth version if you do not want to manage tokens.",
+    "zh": "把 Notion 从智能体看不见的地方变成工作记忆：会议纪要、规格文档、任务数据库都能在对话里读写。只把需要的页面分享给集成；不想管令牌就用托管 OAuth 版。",
+    "ja": "Notionをエージェントの作業メモリに変えます。必要なページだけを統合に共有し、トークン管理が面倒ならホスト版OAuthが便利です。",
+    "es": "Convierte Notion en memoria de trabajo del agente: notas, especificaciones y tareas legibles y editables en conversación. Comparte solo las páginas necesarias.",
+    "fr": "Transforme Notion en mémoire de travail de l'agent : notes, specs et tâches lisibles et modifiables en conversation. Ne partagez que les pages nécessaires."
   },
   "useCases": {
     "en": [
-      "Integrating productivity capabilities into AI agent workflows",
-      "Building custom AI-powered tools with Notion MCP Server",
-      "Enhancing AI agent functionality with standardized MCP access"
+      "Answer questions from internal specs and meeting notes",
+      "Create or update task database entries from chat",
+      "Draft a page from a conversation and file it in the right space",
+      "Summarize recent changes across shared pages"
     ],
     "zh": [
-      "将 Productivity 能力集成到 AI 智能体工作流",
-      "使用 Notion MCP Server 构建自定义 AI 驱动工具",
-      "通过标准化 MCP 接入增强 AI 智能体功能"
+      "基于内部规格和会议纪要回答问题",
+      "在对话里创建或更新任务数据库条目",
+      "把对话整理成页面并归档到正确空间",
+      "汇总共享页面近期的变更"
     ],
     "ja": [
-      "Productivity機能をAIエージェントワークフローに統合",
-      "Notion MCP Serverを使用したカスタムAI駆動ツールの構築",
-      "標準化されたMCPアクセスによるAIエージェント機能の強化"
+      "内部仕様や議事録から質問に回答",
+      "タスクデータベースの作成・更新",
+      "会話をページ化して適切な場所へ保存",
+      "共有ページの最近の変更を要約"
     ],
     "es": [
-      "Integrando capacidades de productivity en flujos de trabajo de agentes de IA",
-      "Construyendo herramientas personalizadas impulsadas por IA con Notion MCP Server",
-      "Mejorando la funcionalidad de agentes de IA con acceso MCP estandarizado"
+      "Responder desde especificaciones y notas internas",
+      "Crear o actualizar tareas en la base de datos",
+      "Convertir una conversación en página archivada",
+      "Resumir cambios recientes en páginas compartidas"
     ],
     "fr": [
-      "Intégration des capacités productivity dans les flux de travail des agents IA",
-      "Construction d'outils personnalisés pilotés par l'IA avec Notion MCP Server",
-      "Amélioration des fonctionnalités des agents IA avec un accès MCP standardisé"
+      "Répondre depuis specs et comptes rendus internes",
+      "Créer ou mettre à jour des tâches",
+      "Transformer une conversation en page classée",
+      "Résumer les changements récents des pages partagées"
     ]
   },
   "meta": {
-    "lastVerified": "2026-08-11",
-    "verdictDate": "2026-08-11",
+    "lastVerified": "2026-12-26",
+    "verdictDate": "2026-12-26",
     "pricingVerified": "2026-08-11"
   }
 }
