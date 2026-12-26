@@ -451,7 +451,8 @@ export default function ToolDetailClient({ tool, locale, details: detailsProp, s
                 </div>
               </div>
 
-              {/* Pricing */}
+              {/* Pricing —— 无价格档位时整块不渲染，避免出现空标题 */}
+              {Object.keys((details.pricing as Record<string, unknown>) || {}).length > 0 && (
               <div className="bg-[var(--card-bg)] rounded-2xl shadow-[var(--card-shadow)] p-8">
                 <h2 className="text-lg font-semibold text-[var(--foreground)] mb-4 flex items-center gap-2">
                   <DollarSign className="w-5 h-5 text-indigo-500" />
@@ -466,6 +467,7 @@ export default function ToolDetailClient({ tool, locale, details: detailsProp, s
                   ))}
                 </div>
               </div>
+              )}
 
               {/* Use Cases */}
               <div className="bg-[var(--card-bg)] rounded-2xl shadow-[var(--card-shadow)] p-8">

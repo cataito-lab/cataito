@@ -41,29 +41,7 @@
       "Déploiement local open source"
     ]
   },
-  "pricing": {
-    "free": {
-      "en": "Free web version",
-      "zh": "网页版免费使用",
-      "ja": "Web 版は無料",
-      "es": "Versión web gratuita",
-      "fr": "Version web gratuite"
-    },
-    "api": {
-      "en": "Pay-as-you-go, from ¥0.002/1K tokens",
-      "zh": "按量计费，低至 ¥0.002/千 tokens",
-      "ja": "従量課金、1,000トークンあたり ¥0.002〜",
-      "es": "Pago por uso, desde ¥0,002/1K tokens",
-      "fr": "Paiement à l'usage, à partir de ¥0,002/1K tokens"
-    },
-    "enterprise": {
-      "en": "Alibaba Cloud enterprise",
-      "zh": "阿里云企业定制",
-      "ja": "Alibaba Cloud エンタープライズ版",
-      "es": "Empresarial de Alibaba Cloud",
-      "fr": "Offre entreprise Alibaba Cloud"
-    }
-  },
+  "pricing": {},
   "useCases": {
     "en": [
       "Chinese content creation",
@@ -166,11 +144,11 @@
     ]
   },
   "latestUpdate": {
-    "en": "2026: Qwen 3.7 Max (agentic, 1000+ tool calls) and Qwen3.5-Omni multimodal released; Qwen3-Max-Thinking tops Alibaba's lineup",
-    "zh": "2026年：Qwen 3.7 Max（智能体，支持 1000+ 工具调用）与 Qwen3.5-Omni 多模态发布；Qwen3-Max-Thinking 登顶阿里旗舰",
-    "ja": "2026年：Qwen 3.7 Max（エージェント型、1000以上のツール呼び出し）と Qwen3.5-Omni マルチモーダルを発表。Qwen3-Max-Thinking が Alibaba の最上位に",
-    "es": "2026: se lanzan Qwen 3.7 Max (con agentes, más de 1000 llamadas a herramientas) y Qwen3.5-Omni multimodal; Qwen3-Max-Thinking encabeza la gama de Alibaba",
-    "fr": "2026 : lancement de Qwen 3.7 Max (agentique, plus de 1000 appels d'outils) et de Qwen3.5-Omni multimodal ; Qwen3-Max-Thinking domine la gamme d'Alibaba"
+    "en": "Pricing entry removed on 2026-12-26: the official pricing page has no price section to verify against, so no plan figures are published",
+    "zh": "2026-12-26 移除价格：官网定价页没有可核对的价格区，故不公布具体档位价格",
+    "ja": "2026-12-26 料金を削除：公式料金ページに照合できる料金セクションがないため、プラン価格は掲載しない",
+    "es": "Precio eliminado el 26-12-2026: la página oficial de precios no tiene una sección de precios con la que verificar, así que no se publican cifras de planes",
+    "fr": "Tarif retiré le 26-12-2026 : la page tarifs officielle n'a pas de section tarifaire vérifiable, aucune tarification n'est donc publiée"
   },
   "verdict": {
     "badge": "Recommended",
@@ -249,9 +227,9 @@
     }
   },
   "meta": {
-    "lastVerified": "2026-07-27",
+    "lastVerified": "2026-12-26",
     "verdictDate": "2026-07-27",
-    "pricingVerified": "2026-07-27",
+    "pricingVerified": "2026-12-26",
     "pricingUrl": "https://chat.qwen.ai/pricing/"
   },
   "pricingInfo": {

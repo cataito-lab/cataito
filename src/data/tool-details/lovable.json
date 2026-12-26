@@ -137,28 +137,13 @@
       "Stack limité"
     ]
   },
-  "pricing": {
-    "free": {
-      "en": "Free tier for testing",
-      "zh": "免费测试",
-      "ja": "無料テスト",
-      "es": "Prueba gratis",
-      "fr": "Test gratuit"
-    },
-    "pro": {
-      "en": "From $38/month",
-      "zh": "从 $38/月",
-      "ja": "月額38ドルから",
-      "es": "Desde 38$/mes",
-      "fr": "À partir de 38$/mois"
-    }
-  },
+  "pricing": {},
   "latestUpdate": {
-    "en": "2026: Lovable enhances Supabase integration",
-    "zh": "2026年：Lovable 增强 Supabase 集成",
-    "ja": "2026年：Lovable が Supabase 統合強化",
-    "es": "2026: Lovable mejora integración Supabase",
-    "fr": "2026 : Lovable améliore l'intégration Supabase"
+    "en": "Pricing entry removed on 2026-12-26: the official pricing page has no price section to verify against, so no plan figures are published",
+    "zh": "2026-12-26 移除价格：官网定价页没有可核对的价格区，故不公布具体档位价格",
+    "ja": "2026-12-26 料金を削除：公式料金ページに照合できる料金セクションがないため、プラン価格は掲載しない",
+    "es": "Precio eliminado el 26-12-2026: la página oficial de precios no tiene una sección de precios con la que verificar, así que no se publican cifras de planes",
+    "fr": "Tarif retiré le 26-12-2026 : la page tarifs officielle n'a pas de section tarifaire vérifiable, aucune tarification n'est donc publiée"
   },
   "verdict": {
     "badge": "Recommended",
@@ -237,9 +222,9 @@
     }
   },
   "meta": {
-    "lastVerified": "2026-07-27",
+    "lastVerified": "2026-12-26",
     "verdictDate": "2026-07-27",
-    "pricingVerified": "2026-07-27",
+    "pricingVerified": "2026-12-26",
     "pricingUrl": "https://lovable.dev/pricing/"
   },
   "pricingInfo": {
