@@ -1,0 +1,267 @@
+{
+  "features": {
+    "en": [
+      "Keyboard-first email client for Gmail, Google Workspace and Outlook — one list or one tab per account",
+      "A built-in assistant labels what needs you, drafts replies and snoozes with plain words; drafts wait for you and are never sent automatically",
+      "Give AI agents their own inbox addresses (Claude, ChatGPT, Codex connect once and can read, search and draft; sending requires your approval)",
+      "Per-mailbox limits: 100 emails a day and 10 to a single recipient, with a single Pause button that cuts both directions",
+      "Zen mode shows one email at a time; snooze, undo-send up to 30 seconds, scheduled sending, snippets, read receipts and stats",
+      "Your email stays in Gmail or Outlook — the browser reads it directly from Google or Microsoft, and the servers never store a copy of your inbox",
+      "iPhone and iPad app on the App Store with the same Priority tab, reply-from-notification and a home-screen widget",
+      "You choose the AI: your own key (OpenAI, OpenRouter, Groq or compatible), a local model, the one built into Chrome, or the hosted plan"
+    ],
+    "zh": [
+      "面向 Gmail、Google Workspace 与 Outlook 的键盘优先邮件客户端——合并列表或每个账户一个标签页",
+      "内置助手会标注需要你处理的邮件、起草回复、用日常说法推迟；草稿等你确认，绝不会自动发出",
+      "可给 AI Agent 分配独立收件地址（Claude、ChatGPT、Codex 登录一次即可读取、搜索、起草；发送需要你批准）",
+      "每个邮箱有额度：每天 100 封、同一收件人 10 封，一个 Pause 按钮双向叫停",
+      "Zen 模式一次只显示一封；推迟、30 秒内撤销发送、定时发送、片段、已读回执与统计",
+      "邮件始终留在 Gmail 或 Outlook——浏览器直接向 Google 或 Microsoft 读取，服务器不存邮箱副本",
+      "App Store 上的 iPhone 与 iPad 应用，带同样的 Priority 标签、通知内回复和桌面小组件",
+      "AI 由你选：自己的密钥（OpenAI、OpenRouter、Groq 或兼容服务）、本地模型、Chrome 内置，或订阅托管版"
+    ],
+    "ja": [
+      "Gmail、Google Workspace、Outlook 対応のキーボード操作中心のメールクライアント——1つのリストかアカウントごとのタブ",
+      "内蔵アシスタントが対応が必要なメールをラベル付けし、返信を下書きし、日常語でスヌーズ。下書きは確認待ちで自動送信はしない",
+      "AIエージェント専用の受信アドレスを付与（Claude、ChatGPT、Codexが一度ログインすれば読み取り・検索・下書き可能。送信には承認が必要）",
+      "メールボックスごとの上限：1日100通、同一宛先10通。1つの一時停止ボタンで双方向に停止",
+      "Zenモードは1通ずつ表示。スヌーズ、30秒以内の送信取り消し、予約送信、スニペット、開封確認、統計",
+      "メールはGmailまたはOutlookに留まる——ブラウザがGoogleまたはMicrosoftから直接読み、サーバーは受信箱のコピーを保存しない",
+      "App StoreのiPhone・iPadアプリは同じPriorityタブ、通知からの返信、ホーム画面ウィジェットを備える",
+      "AIは選べる：自前のキー（OpenAI、OpenRouter、Groqなど互換）、ローカルモデル、Chrome内蔵、またはホスト版のプラン"
+    ],
+    "es": [
+      "Cliente de correo pensado para el teclado, para Gmail, Google Workspace y Outlook — una sola lista o una pestaña por cuenta",
+      "El asistente integrado etiqueta lo que te necesita, redacta respuestas y pospone con palabras normales; los borradores esperan y nunca se envían solos",
+      "Da a los agentes de IA su propia dirección de buzón (Claude, ChatGPT y Codex se conectan una vez y pueden leer, buscar y redactar; enviar requiere tu aprobación)",
+      "Límites por buzón: 100 correos al día y 10 a un mismo destinatario, con un botón Pause que corta en ambos sentidos",
+      "Modo Zen muestra un correo a la vez; posponer, deshacer envío hasta 30 segundos, envío programado, fragmentos, confirmaciones de lectura y estadísticas",
+      "Tu correo se queda en Gmail u Outlook — el navegador lo lee directamente de Google o Microsoft y los servidores nunca guardan copia de tu bandeja",
+      "App para iPhone e iPad en el App Store con la misma pestaña Priority, respuesta desde la notificación y widget",
+      "Tú eliges la IA: tu propia clave (OpenAI, OpenRouter, Groq o compatible), un modelo local, el integrado en Chrome, o el plan alojado"
+    ],
+    "fr": [
+      "Client de messagerie conçu pour le clavier, pour Gmail, Google Workspace et Outlook — une seule liste ou un onglet par compte",
+      "L'assistant intégré étiquette ce qui vous demande, rédige des réponses et reporte en langage naturel ; les brouillons attendent et ne partent jamais seuls",
+      "Donnez aux agents IA leur propre adresse de boîte (Claude, ChatGPT et Codex se connectent une fois et peuvent lire, chercher et rédiger ; l'envoi demande votre approbation)",
+      "Limites par boîte : 100 e-mails par jour et 10 à un même destinataire, avec un bouton Pause qui coupe dans les deux sens",
+      "Le mode Zen affiche un e-mail à la fois ; report, annulation d'envoi jusqu'à 30 secondes, envoi programmé, extraits, confirmations de lecture et statistiques",
+      "Vos e-mails restent dans Gmail ou Outlook — le navigateur les lit directement chez Google ou Microsoft et les serveurs ne stockent jamais de copie de votre boîte",
+      "Application iPhone et iPad sur l'App Store avec le même onglet Priority, réponse depuis la notification et widget",
+      "Vous choisissez l'IA : votre propre clé (OpenAI, OpenRouter, Groq ou compatible), un modèle local, celle intégrée à Chrome, ou l'offre hébergée"
+    ]
+  },
+  "pricing": {
+    "free": {
+      "en": "Free forever with one inbox; 21 days of everything Pro free, no card, one trial per person",
+      "zh": "单个邮箱永久免费；21 天全功能 Pro 免费试用，无需绑卡，每人一次",
+      "ja": "1アカウントは永久無料。21日間すべてのPro機能を無料で試用、カード不要、1人1回",
+      "es": "Gratis para siempre con una bandeja; 21 días de todo Pro gratis, sin tarjeta, una prueba por persona",
+      "fr": "Gratuit à vie avec une boîte ; 21 jours de tout Pro gratuits, sans carte, une fois par personne"
+    },
+    "pro": {
+      "en": "$49 a year for unlimited inboxes (about $4 a month), 30-day one-button refund, no monthly plan",
+      "zh": "每年 49 美元无限邮箱（约 4 美元/月），30 天内一键退款，没有月付方案",
+      "ja": "年49ドルで受信箱は無制限（月約4ドル）、30日間ワンボタン返金、月額プランなし",
+      "es": "49 US$ al año con bandejas ilimitadas (unos 4 US$/mes), reembolso con un botón en 30 días, sin plan mensual",
+      "fr": "49 $ par an pour des boîtes illimitées (environ 4 $ par mois), remboursement d'un bouton sous 30 jours, pas d'offre mensuelle"
+    },
+    "team": {
+      "en": "$49 per license a year for shared inboxes, from two licenses",
+      "zh": "共享邮箱 49 美元/席位/年，两席起",
+      "ja": "共有受信箱は年49ドルのライセンス料、2ライセンスから",
+      "es": "49 US$ por licencia al año para bandejas compartidas, desde dos licencias",
+      "fr": "49 $ par licence et par an pour les boîtes partagées, à partir de deux licences"
+    }
+  },
+  "useCases": {
+    "en": [
+      "People with several Gmail or Outlook accounts who want one window for all of them",
+      "Anyone clearing an inbox with keyboard shortcuts rather than a mouse",
+      "Teams giving AI agents their own mailboxes for sign-ups and codes",
+      "Users who want AI help but insist the model be their own or local"
+    ],
+    "zh": [
+      "有多个 Gmail 或 Outlook 账户、想在一个窗口里处理的人",
+      "习惯用键盘快捷键而不是鼠标清空收件箱的人",
+      "给 AI Agent 分配独立邮箱用于注册和验证码的团队",
+      "想要 AI 帮忙、但坚持用自己的模型或本地模型的人"
+    ],
+    "ja": [
+      "複数のGmail・Outlookアカウントを1つのウィンドウにまとめたい人",
+      "マウスよりキーボードショートカットで受信箱を片付ける人",
+      "AIエージェント専用のメールボックスを登録や認証コードに使うチーム",
+      "AIの支援は欲しいがモデルは自前かローカルに限りたい人"
+    ],
+    "es": [
+      "Quien tiene varias cuentas de Gmail u Outlook y quiere una sola ventana",
+      "Quien vacía la bandeja con atajos de teclado en vez del ratón",
+      "Equipos que dan a los agentes de IA sus propios buzones para registros y códigos",
+      "Quien quiere ayuda de IA pero exige que el modelo sea propio o local"
+    ],
+    "fr": [
+      "Ceux qui ont plusieurs comptes Gmail ou Outlook et veulent une seule fenêtre",
+      "Ceux qui vident leur boîte au clavier plutôt qu'à la souris",
+      "Équipes qui donnent aux agents IA leurs propres boîtes pour inscriptions et codes",
+      "Ceux qui veulent l'aide de l'IA mais exigent un modèle propre ou local"
+    ]
+  },
+  "pros": {
+    "en": [
+      "Very detailed privacy policy, with a separate plain-language page on exactly what is stored and what is not",
+      "Unusually honest about scope: email stays in Gmail or Outlook, the browser reads it directly, servers never keep a copy",
+      "You can bring your own AI key or run a local model — the hosted assistant is optional",
+      "Real free tier (one inbox forever) plus a 21-day Pro trial with no card"
+    ],
+    "zh": [
+      "隐私政策非常细，还单独有一页用大白话写清楚存什么、不存什么",
+      "对边界的说明罕见地诚实：邮件留在 Gmail 或 Outlook，浏览器直接读取，服务器不留副本",
+      "可以自带 AI 密钥或用本地模型——托管助手是可选项",
+      "免费档是真的（单邮箱永久免费），另有 21 天 Pro 试用且不用绑卡"
+    ],
+    "ja": [
+      "プライバシーポリシーが非常に詳細で、何を保存し何を保存しないかを平易な言葉で書いた専用ページもある",
+      "境界の説明が珍しく誠実：メールはGmailかOutlookに残り、ブラウザが直接読み、サーバーはコピーを保持しない",
+      "自前のAIキーやローカルモデルを使える——ホスト版アシスタントは任意",
+      "無料枠は本物（1アカウント永久無料）、さらにカード不要の21日間Proトライアル"
+    ],
+    "es": [
+      "Política de privacidad muy detallada, con una página aparte en lenguaje llano sobre qué se guarda y qué no",
+      "Inusualmente honesto sobre los límites: el correo se queda en Gmail u Outlook, el navegador lo lee directo y los servidores no guardan copia",
+      "Puedes usar tu propia clave de IA o un modelo local — el asistente alojado es opcional",
+      "Plan gratuito real (una bandeja para siempre) más 21 días de Pro sin tarjeta"
+    ],
+    "fr": [
+      "Politique de confidentialité très détaillée, avec une page séparée en langage clair sur ce qui est stocké ou non",
+      "D'une honnêteté rare sur le périmètre : les e-mails restent dans Gmail ou Outlook, le navigateur les lit directement et les serveurs n'en gardent aucune copie",
+      "Vous pouvez apporter votre propre clé IA ou utiliser un modèle local — l'assistant hébergé est optionnel",
+      "Offre gratuite réelle (une boîte à vie) et 21 jours de Pro sans carte"
+    ]
+  },
+  "cons": {
+    "en": [
+      "The Google permission request is broad (read, send, calendar, contacts) — each is explained, but it is still a lot to grant",
+      "Desktop is web-only; the native app exists for iPhone and iPad but not Android",
+      "Outlook calendars can be read but not modified, and iCloud/Yahoo are still on the roadmap",
+      "Young product (version 1.0.x) with little independent review coverage yet",
+      "The per-mailbox agent limits (100 emails a day, 10 to one recipient) will feel tight for high-volume automation"
+    ],
+    "zh": [
+      "Google 权限申请较广（读取、发送、日历、联系人）——每一项都有说明，但一次性授权仍然不少",
+      "桌面端只有网页版；原生应用只有 iPhone 与 iPad，没有 Android",
+      "Outlook 日历可读不可改，iCloud/Yahoo 还在路线图上",
+      "产品较新（1.0.x 版本），独立的第三方评测还不多",
+      "每个邮箱的 Agent 限额（每天 100 封、同一收件人 10 封）对高频自动化来说偏紧"
+    ],
+    "ja": [
+      "Googleの権限要求が広い（読み取り、送信、カレンダー、連絡先）——各項目は説明されているが、まとめて許可する量は多い",
+      "デスクトップはウェブのみ。ネイティブアプリはiPhoneとiPad向けでAndroidはない",
+      "Outlookカレンダーは読み取りのみ可能で、iCloudやYahooはロードマップ上",
+      "新しい製品（1.0.x）で、独立した第三者レビューはまだ少ない",
+      "メールボックスごとのエージェント上限（1日100通、同一宛先10通）は大量自動化には厳しい"
+    ],
+    "es": [
+      "El permiso que pide a Google es amplio (leer, enviar, calendario, contactos) — cada uno se explica, pero es mucho de una vez",
+      "En escritorio es solo web; la app nativa existe para iPhone e iPad pero no para Android",
+      "Los calendarios de Outlook se pueden leer pero no modificar, y iCloud/Yahoo siguen en la hoja de ruta",
+      "Producto joven (versión 1.0.x) con poca cobertura independiente todavía",
+      "Los límites por buzón de agente (100 correos al día, 10 a un destinatario) quedan justos para automatización de alto volumen"
+    ],
+    "fr": [
+      "La demande de permissions Google est large (lire, envoyer, agenda, contacts) — chacune est expliquée, mais cela fait beaucoup d'un coup",
+      "Sur ordinateur c'est uniquement le web ; l'application native existe pour iPhone et iPad mais pas Android",
+      "Les agendas Outlook sont lisibles mais non modifiables, et iCloud/Yahoo restent sur la feuille de route",
+      "Produit jeune (version 1.0.x) avec encore peu de couverture indépendante",
+      "Les limites par boîte d'agent (100 e-mails par jour, 10 à un même destinataire) sont serrées pour une automatisation à fort volume"
+    ]
+  },
+  "latestUpdate": {
+    "en": "Verified 2026-12-26: Free (one inbox), Pro $49/year, Team $49/license/year; 21-day Pro trial without card; recent additions include translation from 100+ languages and agent mailboxes",
+    "zh": "2026-12-26 实测：免费档（单邮箱）、Pro 49 美元/年、Team 49 美元/席位/年；21 天 Pro 试用无需绑卡；近期更新包括 100+ 语言翻译与 Agent 邮箱",
+    "ja": "2026-12-26 確認：無料（1アカウント）、Proは年49ドル、Teamはライセンス年49ドル。カード不要の21日間Proトライアル。最近の追加は100以上の言語からの翻訳とエージェント用メールボックス",
+    "es": "Verificado el 26-12-2026: Free (una bandeja), Pro 49 US$/año, Team 49 US$/licencia/año; prueba de Pro de 21 días sin tarjeta; novedades recientes incluyen traducción de más de 100 idiomas y buzones de agente",
+    "fr": "Vérifié le 26-12-2026 : Free (une boîte), Pro 49 $/an, Team 49 $/licence/an ; essai Pro de 21 jours sans carte ; ajouts récents : traduction de plus de 100 langues et boîtes d'agent"
+  },
+  "verdict": {
+    "badge": "Recommended",
+    "headline": {
+      "en": "A keyboard-first inbox that lets AI agents in — carefully",
+      "zh": "让 AI Agent 进来、但守好边界的键盘优先收件箱",
+      "ja": "AIエージェントを慎重に招き入れる、キーボード操作中心の受信箱",
+      "es": "Una bandeja pensada para el teclado que deja entrar a los agentes de IA con cuidado",
+      "fr": "Une boîte conçue pour le clavier qui laisse entrer les agents IA avec prudence"
+    },
+    "body": {
+      "en": "Donezo Inbox is a fast, keyboard-first client that treats Gmail and Outlook as the source of truth rather than copying your mail into its own servers — and it documents that boundary in unusually plain language. The AI is optional and honest about it: the assistant drafts but never sends on its own, and you can bring your own key or run a local model instead of the hosted one. Agent mailboxes (own addresses for AI agents, with approval gates and daily limits) are a genuinely useful addition for people automating email work. The caveats: the Google permission grant is broad, the native app is iOS-only, Outlook calendars are read-only, and the product is young. Recommended for anyone juggling several inboxes who wants AI help without giving up control.",
+      "zh": "Donezo Inbox 是一个快、键盘优先的客户端，它把 Gmail 和 Outlook 当作数据源，而不是把你的邮件复制到自己的服务器——而且用异常平实的语言写清了这个边界。AI 是可选的，而且说得很坦白：助手会起草但绝不自己发送，你也可以自带密钥或用本地模型替代托管版。Agent 邮箱（给 AI Agent 独立地址，带审批闸和每日限额）对想自动化邮件工作的人确实有用。需要留意的是：Google 权限授权范围较广、原生应用只有 iOS、Outlook 日历只读、产品还年轻。如果你同时管好几个收件箱，又想在不让出控制权的前提下得到 AI 帮助，这是推荐选项。",
+      "ja": "Donezo Inboxは高速でキーボード操作中心のクライアントで、メールを自社サーバーに複製するのではなくGmailとOutlookを正本として扱います。その境界は珍しく平易な言葉で書かれています。AIは任意で、その姿勢も率直：アシスタントは下書きしますが自動送信はせず、自前のキーやローカルモデルをホスト版の代わりに使えます。エージェント用メールボックス（AIエージェント専用アドレス、承認ゲートと1日の上限付き）は、メール業務を自動化したい人に実用的な追加です。留意点：Googleの権限範囲が広く、ネイティブアプリはiOSのみ、Outlookカレンダーは読み取り専用、製品は若い。複数の受信箱を管理し、制御を手放さずにAIの支援を得たい人におすすめです。",
+      "es": "Donezo Inbox es un cliente rápido, pensado para el teclado, que trata Gmail y Outlook como la fuente de verdad en vez de copiar tu correo a sus propios servidores, y documenta esa frontera en un lenguaje inusualmente llano. La IA es opcional y honesta al respecto: el asistente redacta pero nunca envía por su cuenta, y puedes traer tu propia clave o usar un modelo local en lugar del alojado. Los buzones de agente (direcciones propias para agentes de IA, con puertas de aprobación y límites diarios) son una adición realmente útil para quien automatiza trabajo de correo. Los peros: el permiso de Google es amplio, la app nativa es solo iOS, los calendarios de Outlook son de solo lectura y el producto es joven. Recomendado para quien gestiona varias bandejas y quiere ayuda de IA sin perder el control.",
+      "fr": "Donezo Inbox est un client rapide, conçu pour le clavier, qui traite Gmail et Outlook comme la source de vérité plutôt que de copier vos e-mails sur ses propres serveurs — et il documente cette frontière dans un langage d'une clarté rare. L'IA est optionnelle et honnête à ce sujet : l'assistant rédige mais n'envoie jamais seul, et vous pouvez apporter votre propre clé ou un modèle local à la place de l'hébergé. Les boîtes d'agent (adresses propres aux agents IA, avec portes d'approbation et limites quotidiennes) sont un ajout vraiment utile pour qui automatise le travail d'e-mail. Les réserves : l'autorisation Google est large, l'app native est iOS uniquement, les agendas Outlook sont en lecture seule et le produit est jeune. Recommandé pour ceux qui jonglent avec plusieurs boîtes et veulent l'aide de l'IA sans perdre le contrôle."
+    },
+    "bestFor": {
+      "en": [
+        "People with several Gmail or Outlook accounts",
+        "Keyboard-driven inbox zero",
+        "Users who want AI assistance with their own model"
+      ],
+      "zh": [
+        "有多个 Gmail 或 Outlook 账户的人",
+        "习惯用键盘清空收件箱的人",
+        "想用自己的模型获得 AI 帮助的人"
+      ],
+      "ja": [
+        "複数のGmail・Outlookアカウントを持つ人",
+        "キーボードで受信箱をゼロにしたい人",
+        "自前のモデルでAIの支援を受けたい人"
+      ],
+      "es": [
+        "Quien tiene varias cuentas de Gmail u Outlook",
+        "Quien vacía la bandeja con el teclado",
+        "Quien quiere ayuda de IA con su propio modelo"
+      ],
+      "fr": [
+        "Ceux qui ont plusieurs comptes Gmail ou Outlook",
+        "Ceux qui vident leur boîte au clavier",
+        "Ceux qui veulent l'aide de l'IA avec leur propre modèle"
+      ]
+    },
+    "considerAlternatives": {
+      "en": [
+        "You need an Android app",
+        "You need Outlook calendar editing",
+        "You want a single-provider client with no agent features"
+      ],
+      "zh": [
+        "需要 Android 应用",
+        "需要编辑 Outlook 日历",
+        "想要不带 Agent 功能的单账号客户端"
+      ],
+      "ja": [
+        "Androidアプリが必要",
+        "Outlookカレンダーの編集が必要",
+        "エージェント機能のない単一プロバイダー向けクライアントが欲しい"
+      ],
+      "es": [
+        "Necesitas una app para Android",
+        "Necesitas editar el calendario de Outlook",
+        "Quieres un cliente de un solo proveedor sin funciones de agente"
+      ],
+      "fr": [
+        "Vous avez besoin d'une app Android",
+        "Vous devez modifier votre agenda Outlook",
+        "Vous voulez un client à fournisseur unique sans fonctions d'agent"
+      ]
+    }
+  },
+  "meta": {
+    "lastVerified": "2026-12-26",
+    "verdictDate": "2026-12-26",
+    "pricingVerified": "2026-12-26",
+    "pricingUrl": "https://donezoinbox.com/pricing/"
+  },
+  "pricingInfo": {
+    "model": "freemium",
+    "fromPrice": "$49",
+    "url": "https://donezoinbox.com/pricing/"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "coda-one",
+  "name": "Coda One",
+  "nameZh": "Coda One",
+  "description": "面向写作者的 AI 文本工具合集：AI 检测器（免费不限次，逐句标出像 AI 的句子和原因）、AI Humanizer、AI Rewriter 与语法检查器，另有学术 CV 生成器。检测器在自家服务器运行，不把文本发给任何 AI 公司。",
+  "descriptionEn": "A writing toolkit that flags which sentences read like AI and explains why, free and without a daily limit, alongside an AI humanizer, a rewriter and a grammar checker plus an academic CV builder. The detector runs on Coda One's own servers and never sends your text to an AI company.",
+  "descriptionJa": "どの文がAIっぽく見えるかとその理由を示すAI検出器（無料・回数制限なし）、AIヒューマナイザー、リライター、文法チェッカー、学術用CV作成ツールをまとめた文章ツール。検出器は自社サーバーで動作し、テキストをAI企業に送りません。",
+  "descriptionEs": "Conjunto de herramientas de escritura que señala qué frases suenan a IA y explica por qué, gratis y sin límite diario, junto a un humanizador, un reescribidor, un corrector gramatical y un generador de CV académico. El detector funciona en los propios servidores de Coda One y no envía tu texto a ninguna empresa de IA.",
+  "descriptionFr": "Une boîte à outils d'écriture qui signale les phrases qui sonnent comme de l'IA et explique pourquoi, gratuite et sans limite quotidienne, avec un humaniseur, un réécriveur, un correcteur grammatical et un générateur de CV académique. Le détecteur tourne sur les propres serveurs de Coda One et n'envoie jamais votre texte à une entreprise d'IA.",
+  "url": "https://www.codaone.ai",
+  "logo": "/logos/tools/coda-one.png",
+  "category": "Writing",
+  "tags": [
+    "Freemium"
+  ],
+  "featured": false,
+  "developer": "Coda One",
+  "platforms": {
+    "web": true,
+    "windows": false,
+    "macos": false,
+    "ios": false,
+    "android": false,
+    "linux": false,
+    "browser_extension": true,
+    "api": false
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "features": {
+    "en": [
+      "Draft proposals and quotes with a price table, optional line items, discounts and taxes — as a person or through an AI agent",
+      "Send a private link that a client accepts by signing; each signer gets their own link with fields placed for them",
+      "Every completed request produces a signed PDF plus an audit certificate recording who signed and when",
+      "AI agents connect over MCP (eight tools) or a REST API to draft, check status and request a send — no agent can send anything by itself",
+      "Free browser PDF tools: sign a PDF, edit it, fill forms, reorder pages, generate a signature, compute a SHA-256 hash",
+      "Local-first: the browser tools process files on your device and nothing is uploaded until you sign in and add a draft to your account"
+    ],
+    "zh": [
+      "起草带价格表的提案与报价单，含可选项、折扣与税费——人可以写，AI Agent 也能写",
+      "发出私有链接，客户签名即表示接受；每位签署人各拿一条自己的链接，字段预先放好",
+      "每份完成的请求都会产出已签名的 PDF 与审计证书，记录谁在何时签署",
+      "AI Agent 通过 MCP（八个工具）或 REST API 接入，可起草、查状态、请求发送——但任何 Agent 都不能自己把东西发出去",
+      "免费的浏览器 PDF 工具：签名、编辑、填表、重排页面、生成签名、计算 SHA-256 哈希",
+      "本地优先：浏览器工具在你的设备上处理文件，未登录并主动把草稿加入账户之前不会上传任何内容"
+    ],
+    "ja": [
+      "価格表・オプション項目・割引・税を含む提案書や見積書を、人でもAIエージェントでも作成できる",
+      "クライアントが署名して承諾する非公開リンクを送信。署名者ごとに専用リンクと記入欄が割り当てられる",
+      "完了したリクエストは署名済みPDFと、誰がいつ署名したかを記録した監査証明書を生成する",
+      "AIエージェントはMCP（8ツール）またはREST APIで接続し、下書き・状況確認・送信依頼が可能。ただしエージェント単体で送信はできない",
+      "無料のブラウザPDFツール：署名、編集、フォーム入力、ページ並べ替え、署名生成、SHA-256ハッシュ計算",
+      "ローカルファースト：ブラウザツールは端末上でファイルを処理し、ログインして下書きをアカウントに追加するまでアップロードしない"
+    ],
+    "es": [
+      "Redacta propuestas y presupuestos con tabla de precios, conceptos opcionales, descuentos e impuestos — a mano o mediante un agente de IA",
+      "Envía un enlace privado que el cliente acepta firmando; cada firmante recibe su propio enlace con los campos ya colocados",
+      "Cada solicitud completada genera un PDF firmado más un certificado de auditoría con quién firmó y cuándo",
+      "Los agentes de IA se conectan por MCP (ocho herramientas) o una API REST para redactar, consultar estado y pedir envío — ningún agente puede enviar nada por sí mismo",
+      "Herramientas PDF gratuitas en el navegador: firmar, editar, rellenar formularios, reordenar páginas, generar una firma y calcular un hash SHA-256",
+      "Local primero: las herramientas del navegador procesan los archivos en tu dispositivo y nada se sube hasta que inicias sesión y añades el borrador a tu cuenta"
+    ],
+    "fr": [
+      "Rédigez des propositions et des devis avec tableau de prix, lignes optionnelles, remises et taxes — à la main ou via un agent IA",
+      "Envoyez un lien privé que le client accepte en signant ; chaque signataire reçoit son propre lien avec les champs déjà placés",
+      "Chaque demande terminée produit un PDF signé et un certificat d'audit indiquant qui a signé et quand",
+      "Les agents IA se connectent via MCP (huit outils) ou une API REST pour rédiger, consulter le statut et demander l'envoi — aucun agent ne peut envoyer quoi que ce soit de lui-même",
+      "Outils PDF gratuits dans le navigateur : signer, modifier, remplir des formulaires, réorganiser les pages, générer une signature et calculer un hachage SHA-256",
+      "Local d'abord : les outils du navigateur traitent les fichiers sur votre appareil et rien n'est envoyé tant que vous ne vous connectez pas et n'ajoutez pas le brouillon à votre compte"
+    ]
+  },
+  "pricing": {
+    "free": {
+      "en": "10 proposals, quotes or PDFs sent per month, free, no card required — plus free browser PDF tools and free signing of your own PDFs",
+      "zh": "每月 10 份提案、报价或签名 PDF 免费发送，无需绑卡——另有免费的浏览器 PDF 工具与签署自己 PDF 的功能",
+      "ja": "月10件の提案書・見積書・PDFを無料送信、カード登録不要。ブラウザPDFツールと自身のPDFへの署名も無料",
+      "es": "10 propuestas, presupuestos o PDF al mes gratis, sin tarjeta — además de las herramientas PDF del navegador y la firma de tus propios PDF",
+      "fr": "10 propositions, devis ou PDF envoyés par mois gratuitement, sans carte — plus les outils PDF du navigateur et la signature de vos propres PDF"
+    },
+    "team": {
+      "en": "$29 per month for the whole team, no per-user charge, 200 shared sends — and additional signature PDFs at $1.99 each, one-time",
+      "zh": "整支团队 29 美元/月，不收每用户费用，含 200 次共享发送；额外的签名 PDF 每次 1.99 美元，一次性购买",
+      "ja": "チーム全体で月29ドル、ユーザー課金なし、共有送信200回。追加の署名PDFは1回1.99ドルの都度購入",
+      "es": "29 US$ al mes para todo el equipo, sin coste por usuario y 200 envíos compartidos; PDF adicionales para firmar a 1,99 US$ cada uno, pago único",
+      "fr": "29 $ par mois pour toute l'équipe, sans coût par utilisateur et 200 envois partagés ; PDF supplémentaires à signer à 1,99 $ chacun, paiement unique"
+    },
+    "note": {
+      "en": "No auto-renewal on one-time purchases; the team plan is the only recurring charge",
+      "zh": "一次性购买不自动续费；团队版是唯一的周期性收费",
+      "ja": "都度購入は自動更新なし。定期課金はチームプランのみ",
+      "es": "Las compras puntuales no se renuevan automáticamente; el plan de equipo es el único cargo recurrente",
+      "fr": "Aucun renouvellement automatique sur les achats ponctuels ; l'offre équipe est le seul prélèvement récurrent"
+    }
+  },
+  "useCases": {
+    "en": [
+      "Freelancers sending a proposal that a client signs without opening an account",
+      "Consultants who need internal approval on a proposal before it goes to the client",
+      "Teams collecting signatures on supplier contracts and keeping the signed PDF with its audit certificate",
+      "Developers wiring an AI agent into a sales workflow so it can draft and track proposals"
+    ],
+    "zh": [
+      "自由职业者发出提案，客户不用注册账号就能签",
+      "咨询顾问需要提案先过内部审批再发给客户",
+      "团队收集供应商合同签名，并把已签名 PDF 与审计证书一起保存",
+      "开发者把 AI Agent 接进销售流程，让它起草并跟踪提案"
+    ],
+    "ja": [
+      "アカウント登録なしでクライアントが署名できる提案書を送るフリーランス",
+      "クライアントに送る前に社内承認が必要なコンサルタント",
+      "取引先契約の署名を集め、署名済みPDFと監査証明書を保管したいチーム",
+      "AIエージェントを営業フローに組み込み、提案書の作成と追跡を任せたい開発者"
+    ],
+    "es": [
+      "Autónomos que envían una propuesta que el cliente firma sin abrir cuenta",
+      "Consultores que necesitan aprobación interna antes de enviarla al cliente",
+      "Equipos que recogen firmas en contratos con proveedores y guardan el PDF firmado con su certificado",
+      "Desarrolladores que integran un agente de IA en un flujo comercial para redactar y seguir propuestas"
+    ],
+    "fr": [
+      "Freelances qui envoient une proposition que le client signe sans créer de compte",
+      "Consultants ayant besoin d'une validation interne avant l'envoi au client",
+      "Équipes qui collectent des signatures sur des contrats fournisseurs et conservent le PDF signé avec son certificat",
+      "Développeurs qui intègrent un agent IA dans un flux commercial pour rédiger et suivre des propositions"
+    ]
+  },
+  "pros": {
+    "en": [
+      "A genuinely AI-native product: MCP and REST access are first-class, not a bolted-on API",
+      "Pricing is transparent and unusual for the category — $29/month flat with no per-user fee",
+      "Privacy is clearly stated: browser tools stay on the device, the policy is detailed and dated",
+      "Free tier is real (10 sends/month) with no card required"
+    ],
+    "zh": [
+      "真正为 AI 原生的产品：MCP 与 REST 接入是一等公民，不是硬加的 API",
+      "定价透明且罕见——29 美元/月整队包干，不收每用户费用",
+      "隐私说明清晰：浏览器工具留在设备上，隐私政策详细且标了日期",
+      "免费档是真实存在的（每月 10 次），不用绑卡"
+    ],
+    "ja": [
+      "本当にAIネイティブな製品：MCPとRESTアクセスが標準装備で、後付けAPIではない",
+      "この分野では珍しい明快な料金——月29ドルの定額でユーザー課金なし",
+      "プライバシーが明確：ブラウザツールは端末上に留まり、プライバシーポリシーは詳細で日付も明記",
+      "無料枠は実質的（月10回）、カード登録不要"
+    ],
+    "es": [
+      "Un producto genuinamente nativo de IA: MCP y REST son de primera clase, no una API añadida",
+      "Precio transparente e inusual en la categoría — 29 US$/mes fijo sin coste por usuario",
+      "La privacidad se explica con claridad: las herramientas del navegador se quedan en el dispositivo y la política es detallada y fechada",
+      "El plan gratuito es real (10 envíos al mes) y no pide tarjeta"
+    ],
+    "fr": [
+      "Un produit véritablement natif IA : MCP et REST sont de première classe, pas une API greffée",
+      "Une tarification transparente et inhabituelle — 29 $/mois forfaitaire sans coût par utilisateur",
+      "La confidentialité est clairement expliquée : les outils du navigateur restent sur l'appareil et la politique est détaillée et datée",
+      "L'offre gratuite est réelle (10 envois par mois) et ne demande pas de carte"
+    ]
+  },
+  "cons": {
+    "en": [
+      "Young product with limited independent coverage so far",
+      "The site is primarily Spanish; English pages exist but some detail pages are thinner",
+      "Signing is scoped to ordinary business agreements — not consumer disclosures requiring separate consent procedures",
+      "No desktop or mobile app: everything runs in the browser"
+    ],
+    "zh": [
+      "产品较新，独立的第三方评测还很少",
+      "官网以西班牙语为主，英文页存在但部分说明较薄",
+      "签名范围限于普通商业协议，不适用于需要单独同意流程的消费者告知场景",
+      "没有桌面端或移动端应用，全部在浏览器里运行"
+    ],
+    "ja": [
+      "新しい製品で、独立した第三者による評価はまだ少ない",
+      "サイトはスペイン語中心で、英語ページはあるが一部の説明は薄い",
+      "署名は通常の業務契約向けで、別途同意手続きが必要な消費者向け開示には向かない",
+      "デスクトップ版・モバイル版はなく、すべてブラウザで動作する"
+    ],
+    "es": [
+      "Producto joven con poca cobertura independiente por ahora",
+      "El sitio es principalmente en español; hay páginas en inglés pero algunos detalles son más escasos",
+      "La firma se limita a acuerdos comerciales ordinarios, no a divulgaciones al consumidor que exijan procedimientos de consentimiento aparte",
+      "Sin aplicación de escritorio ni móvil: todo funciona en el navegador"
+    ],
+    "fr": [
+      "Produit jeune avec peu de couverture indépendante pour l'instant",
+      "Le site est surtout en espagnol ; des pages anglaises existent mais certains détails sont plus légers",
+      "La signature est limitée aux accords commerciaux ordinaires, pas aux divulgations aux consommateurs exigeant une procédure de consentement distincte",
+      "Pas d'application de bureau ni mobile : tout se passe dans le navigateur"
+    ]
+  },
+  "latestUpdate": {
+    "en": "Verified 2026-12-26: free tier at 10 sends/month, team plan $29/month flat with 200 shared sends, additional signed PDFs at $1.99 each; privacy policy dated 26 Dec 2026",
+    "zh": "2026-12-26 实测：免费档每月 10 次发送，团队版 29 美元/月包干含 200 次共享发送，额外签名 PDF 每次 1.99 美元；隐私政策更新于 2026-12-26",
+    "ja": "2026-12-26 確認：無料枠は月10回、チームプランは月29ドル定額で共有送信200回、追加の署名PDFは1回1.99ドル。プライバシーポリシーは2026年12月26日付",
+    "es": "Verificado el 26-12-2026: plan gratuito de 10 envíos al mes, plan de equipo a 29 US$/mes fijo con 200 envíos compartidos, PDF firmados adicionales a 1,99 US$ cada uno; política de privacidad fechada el 26 de diciembre de 2026",
+    "fr": "Vérifié le 26-12-2026 : offre gratuite à 10 envois par mois, offre équipe à 29 $/mois forfaitaire avec 200 envois partagés, PDF signés supplémentaires à 1,99 $ chacun ; politique de confidentialité datée du 26 décembre 2026"
+  },
+  "verdict": {
+    "badge": "Worth Trying",
+    "headline": {
+      "en": "A proposal-and-signature tool that takes AI agents seriously",
+      "zh": "认真对待 AI Agent 的提案与签名工具",
+      "ja": "AIエージェントを本気で扱う提案書・署名ツール",
+      "es": "Una herramienta de propuestas y firmas que se toma en serio a los agentes de IA",
+      "fr": "Un outil de propositions et de signature qui prend les agents IA au sérieux"
+    },
+    "body": {
+      "en": "Matlack does two things well: it turns proposals and quotes into documents a client can sign without an account, and it exposes the whole workflow to AI agents over MCP and a REST API. The flat $29/month team pricing with no per-user charge is a real differentiator in a category that usually bills per seat, and the privacy stance — browser tools process files locally, nothing uploads until you choose to — is clearly stated in a dated policy. The caveats are ordinary for a young product: limited independent coverage, a Spanish-first site, and signing scoped to business agreements rather than regulated consumer disclosures. Worth trying if you send proposals regularly and want an agent to handle the drafting.",
+      "zh": "Matlack 做得好的是两件事：把提案和报价变成客户不用注册就能签的文件，以及把整套流程通过 MCP 和 REST API 开放给 AI Agent。团队版 29 美元/月包干、不收每用户费用，在普遍按席位收费的品类里是个真实的差异点；隐私立场也说得很清楚——浏览器工具本地处理文件，不主动加入账户就不上传——并写进了有日期的隐私政策。需要留意的是年轻产品的常见问题：第三方覆盖有限、站点以西班牙语为主、签名范围限于商业协议而非受监管的消费者告知。如果你经常发提案、又想让 Agent 帮忙起草，值得一试。",
+      "ja": "Matlackの強みは2つ：提案書と見積書を、アカウント登録なしでクライアントが署名できる文書に変えること、そしてワークフロー全体をMCPとREST APIでAIエージェントに開放していることです。ユーザー課金なしの月29ドル定額チームプランは、席単位課金が一般的なこの分野で実際の差別化になります。プライバシーの姿勢も明確で、ブラウザツールは端末上でファイルを処理し、アカウントに追加するまでアップロードしません。留意点は若い製品にありがちなもの——第三者による評価が限られ、サイトはスペイン語中心、署名は業務契約向けで規制対象の消費者開示には向きません。提案書をよく送り、下書きをエージェントに任せたいなら試す価値があります。",
+      "es": "Matlack hace dos cosas bien: convierte propuestas y presupuestos en documentos que el cliente firma sin cuenta, y expone todo el flujo a agentes de IA por MCP y una API REST. El precio plano de 29 US$/mes por equipo sin coste por usuario es un diferenciador real en una categoría que suele cobrar por asiento, y la postura de privacidad —las herramientas del navegador procesan en local y nada se sube hasta que lo decides— está bien explicada en una política fechada. Los peros son los habituales de un producto joven: poca cobertura independiente, un sitio principalmente en español y firma limitada a acuerdos comerciales. Vale la pena probarlo si envías propuestas con frecuencia y quieres que un agente redacte.",
+      "fr": "Matlack réussit deux choses : transformer propositions et devis en documents que le client signe sans compte, et exposer tout le flux aux agents IA via MCP et une API REST. Le tarif forfaitaire de 29 $/mois par équipe sans coût par utilisateur est un vrai différenciateur dans une catégorie qui facture généralement au siège, et la position de confidentialité — les outils du navigateur traitent en local, rien n'est envoyé tant que vous ne le décidez pas — est clairement énoncée dans une politique datée. Les réserves sont celles d'un produit jeune : couverture indépendante limitée, site surtout en espagnol, signature limitée aux accords commerciaux. À essayer si vous envoyez des propositions régulièrement et voulez qu'un agent rédige."
+    },
+    "bestFor": {
+      "en": [
+        "Freelancers and small teams sending proposals",
+        "Users who want an AI agent to draft and track proposals",
+        "Anyone signing business documents with an audit trail"
+      ],
+      "zh": [
+        "经常发提案的自由职业者和小团队",
+        "想让 AI Agent 起草并跟踪提案的人",
+        "需要审计记录来签商业文件的人"
+      ],
+      "ja": [
+        "提案書を送るフリーランスや小規模チーム",
+        "AIエージェントに提案書の作成と追跡を任せたい人",
+        "監査記録付きで業務文書に署名したい人"
+      ],
+      "es": [
+        "Autónomos y equipos pequeños que envían propuestas",
+        "Quien quiere que un agente de IA redacte y siga propuestas",
+        "Quien firma documentos comerciales con trazabilidad de auditoría"
+      ],
+      "fr": [
+        "Freelances et petites équipes qui envoient des propositions",
+        "Ceux qui veulent qu'un agent IA rédige et suive les propositions",
+        "Ceux qui signent des documents commerciaux avec piste d'audit"
+      ]
+    },
+    "considerAlternatives": {
+      "en": [
+        "You need consumer-grade regulated signing (→ DocuSign or similar)",
+        "You want a full document suite rather than proposals and signing",
+        "You prefer a desktop or mobile app over the browser"
+      ],
+      "zh": [
+        "需要受监管的消费者级签名（→ DocuSign 等）",
+        "需要完整的文档套件而非提案与签名",
+        "更偏好桌面或移动应用而不是浏览器"
+      ],
+      "ja": [
+        "規制対象の消費者向け署名が必要（→ DocuSign など）",
+        "提案と署名ではなく文書スイート全体が必要",
+        "ブラウザよりデスクトップ・モバイルアプリがいい"
+      ],
+      "es": [
+        "Necesitas firma regulada de nivel consumidor (→ DocuSign o similar)",
+        "Quieres una suite documental completa, no solo propuestas y firma",
+        "Prefieres aplicación de escritorio o móvil en vez del navegador"
+      ],
+      "fr": [
+        "Vous avez besoin d'une signature réglementée grand public (→ DocuSign ou équivalent)",
+        "Vous voulez une suite documentaire complète, pas seulement propositions et signature",
+        "Vous préférez une application de bureau ou mobile au navigateur"
+      ]
+    }
+  },
+  "meta": {
+    "lastVerified": "2026-12-26",
+    "verdictDate": "2026-12-26",
+    "pricingVerified": "2026-12-26",
+    "pricingUrl": "https://matlack.io/pricing"
+  },
+  "pricingInfo": {
+    "model": "freemium",
+    "fromPrice": "$1.99",
+    "url": "https://matlack.io/pricing"
+  }
+}

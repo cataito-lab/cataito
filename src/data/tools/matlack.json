@@ -1,0 +1,29 @@
+{
+  "slug": "matlack",
+  "name": "Matlack",
+  "nameZh": "Matlack",
+  "description": "面向自由职业者与小团队的提案与电子签名工具，支持 AI Agent 通过 MCP 或 REST API 起草提案、准备签名 PDF。免费版每月 10 份，团队版 29 美元/月且不收每用户费用，签名与审计证书随文件保存。",
+  "descriptionEn": "Proposal and e-signature software built for freelancers and small teams, with AI agents able to draft proposals and prepare PDFs for signing over MCP or a REST API. Ten documents a month free, a flat $29/month per team with no per-user charge, and every signed PDF comes with an audit certificate.",
+  "descriptionJa": "フリーランスや小規模チーム向けの提案書・電子署名ツール。AIエージェントがMCPまたはREST API経由で提案書を起草し、署名用PDFを準備できます。月10件まで無料、チーム全体で月29ドル（ユーザー課金なし）、署名済みPDFには監査証明書が付きます。",
+  "descriptionEs": "Software de propuestas y firma electrónica para autónomos y equipos pequeños, con agentes de IA que pueden redactar propuestas y preparar PDF para firmar vía MCP o una API REST. Diez documentos al mes gratis, 29 US$ al mes por equipo entero sin coste por usuario, y cada PDF firmado incluye un certificado de auditoría.",
+  "descriptionFr": "Logiciel de propositions et de signature électronique pour freelances et petites équipes, avec des agents IA capables de rédiger des propositions et de préparer des PDF à signer via MCP ou une API REST. Dix documents par mois gratuits, 29 $ par mois pour toute l'équipe sans coût par utilisateur, et chaque PDF signé est accompagné d'un certificat d'audit.",
+  "url": "https://matlack.io",
+  "logo": "/logos/tools/matlack.png",
+  "category": "Automation",
+  "tags": [
+    "Freemium",
+    "API"
+  ],
+  "featured": false,
+  "developer": "Matlack",
+  "platforms": {
+    "web": true,
+    "windows": false,
+    "macos": false,
+    "ios": false,
+    "android": false,
+    "linux": false,
+    "browser_extension": false,
+    "api": true
+  }
+}

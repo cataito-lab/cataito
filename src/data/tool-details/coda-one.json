@@ -1,0 +1,261 @@
+{
+  "features": {
+    "en": [
+      "AI Detector: shows which sentences read like AI and explains the reason for each flag, free with no daily limit and no signup",
+      "AI Humanizer, AI Rewriter (eight tones) and Grammar Checker — three runs a day free, five with a free account",
+      "AI citation generator: cites ChatGPT, Claude, Gemini, Copilot or Perplexity in MLA 9 or APA 7 and writes a short AI-use statement",
+      "Academic CV builder that typesets a CV in the browser and downloads it as PDF",
+      "Chrome extension brings the same four tools to any page — select text, right-click, check or rewrite without switching tabs",
+      "The detector scores your draft on its own servers with its own code and never sends the text to an AI company",
+      "The site says plainly that a score is evidence, not proof, and that no outside site can show your Turnitin result"
+    ],
+    "zh": [
+      "AI 检测器：逐句标出哪些句子读起来像 AI，并说明每处标记的原因，免费且不限次数、无需注册",
+      "AI Humanizer、AI Rewriter（八种语气）与语法检查器——每天免费三次，注册免费账户后五次",
+      "AI 引用生成器：按 MLA 9 或 APA 7 引用 ChatGPT、Claude、Gemini、Copilot 或 Perplexity，并写一段简短的 AI 使用声明",
+      "学术 CV 生成器：在浏览器里排版 CV 并下载为 PDF",
+      "Chrome 扩展把同样四个工具带到任何页面——选中文字、右键、检查或改写，不用切换标签页",
+      "检测器用自家代码在自家服务器给草稿打分，绝不把文本发给任何 AI 公司",
+      "站点明确写了「分数只是证据不是证明」，也没有任何站外网站能查到你的 Turnitin 结果"
+    ],
+    "ja": [
+      "AI検出器：どの文がAIっぽく見えるかと各フラグの理由を示す。無料・回数制限なし・登録不要",
+      "AIヒューマナイザー、AIリライター（8トーン）、文法チェッカー——無料で1日3回、無料アカウントなら5回",
+      "AI引用ジェネレーター：ChatGPT、Claude、Gemini、Copilot、PerplexityをMLA 9またはAPA 7で引用し、短いAI利用声明も作成",
+      "学術用CV作成ツール：ブラウザ内で組版しPDFでダウンロード",
+      "Chrome拡張で同じ4ツールをどのページでも——テキストを選択して右クリック、タブを切り替えずに確認・書き換え",
+      "検出器は自社コードで自社サーバー上で採点し、テキストをAI企業に送信しない",
+      "「スコアは証拠であって証明ではない」と明記し、外部サイトがTurnitinの結果を表示できないことも明言"
+    ],
+    "es": [
+      "AI Detector: muestra qué frases suenan a IA y explica el motivo de cada marca, gratis, sin límite diario y sin registro",
+      "AI Humanizer, AI Rewriter (ocho tonos) y Grammar Checker — tres ejecuciones al día gratis, cinco con cuenta gratuita",
+      "Generador de citas de IA: cita ChatGPT, Claude, Gemini, Copilot o Perplexity en MLA 9 o APA 7 y redacta una breve declaración de uso de IA",
+      "Creador de CV académico que compone el CV en el navegador y lo descarga en PDF",
+      "Extensión de Chrome: lleva las mismas cuatro herramientas a cualquier página — selecciona texto, clic derecho, comprueba o reescribe sin cambiar de pestaña",
+      "El detector puntúa tu borrador en sus propios servidores con su propio código y nunca envía el texto a una empresa de IA",
+      "El sitio dice claramente que una puntuación es evidencia, no prueba, y que ningún sitio externo puede mostrar tu resultado de Turnitin"
+    ],
+    "fr": [
+      "AI Detector : montre quelles phrases sonnent comme de l'IA et explique la raison de chaque signalement, gratuit, sans limite quotidienne et sans inscription",
+      "AI Humanizer, AI Rewriter (huit tons) et Grammar Checker — trois exécutions par jour gratuites, cinq avec un compte gratuit",
+      "Générateur de citations IA : cite ChatGPT, Claude, Gemini, Copilot ou Perplexity en MLA 9 ou APA 7 et rédige une brève déclaration d'usage de l'IA",
+      "Créateur de CV académique qui compose le CV dans le navigateur et le télécharge en PDF",
+      "Extension Chrome : apporte les mêmes quatre outils sur n'importe quelle page — sélectionnez le texte, clic droit, vérifiez ou réécrivez sans changer d'onglet",
+      "Le détecteur note votre brouillon sur ses propres serveurs avec son propre code et n'envoie jamais le texte à une entreprise d'IA",
+      "Le site dit clairement qu'un score est une preuve, pas une démonstration, et qu'aucun site externe ne peut afficher votre résultat Turnitin"
+    ]
+  },
+  "pricing": {
+    "free": {
+      "en": "The AI Detector is free with no daily limit and no signup; the Humanizer, Rewriter and Grammar Checker are free for 3 runs a day (5 with a free account)",
+      "zh": "AI 检测器免费且不限次、无需注册；Humanizer、Rewriter 与语法检查器每天免费 3 次（注册免费账户后 5 次）",
+      "ja": "AI検出器は無料・回数制限なし・登録不要。ヒューマナイザー、リライター、文法チェッカーは無料で1日3回（無料アカウントで5回）",
+      "es": "El AI Detector es gratis sin límite diario ni registro; Humanizer, Rewriter y Grammar Checker son gratis 3 veces al día (5 con cuenta gratuita)",
+      "fr": "L'AI Detector est gratuit sans limite quotidienne ni inscription ; Humanizer, Rewriter et Grammar Checker sont gratuits 3 fois par jour (5 avec un compte gratuit)"
+    },
+    "paid": {
+      "en": "Paid plans cover the AI-backed tools beyond the daily free runs; exact tiers are listed on the pricing page",
+      "zh": "付费方案覆盖每日免费次数之外的 AI 工具用量；具体档位见定价页",
+      "ja": "有料プランは無料回数以外のAI系ツールをカバー。具体的な段階は料金ページに記載",
+      "es": "Los planes de pago cubren las herramientas con IA más allá de las ejecuciones gratuitas diarias; los niveles exactos están en la página de precios",
+      "fr": "Les offres payantes couvrent les outils avec IA au-delà des exécutions gratuites quotidiennes ; les paliers exacts sont sur la page de tarifs"
+    },
+    "note": {
+      "en": "No ads on the site, which is also why the detector can be free",
+      "zh": "站点没有广告，这也是检测器能免费的原因",
+      "ja": "サイトに広告はなく、それが検出器を無料にできる理由でもある",
+      "es": "El sitio no tiene anuncios, y por eso el detector puede ser gratuito",
+      "fr": "Le site ne comporte pas de publicité, ce qui explique aussi pourquoi le détecteur peut être gratuit"
+    }
+  },
+  "useCases": {
+    "en": [
+      "Students checking whether a draft reads as AI-written before submitting",
+      "Writers tightening stiff or padded sentences",
+      "Anyone who needs a properly formatted AI-use citation and statement",
+      "Academics building a CV from publications, teaching and awards"
+    ],
+    "zh": [
+      "学生在提交前检查草稿是否读起来像 AI 写的",
+      "写作者想改掉生硬或注水的句子",
+      "需要规范格式的 AI 使用引用与声明的人",
+      "需要从论文、教学与获奖整理学术 CV 的研究者"
+    ],
+    "ja": [
+      "提出前に、下書きがAIらしく見えるか確認したい学生",
+      "硬い・冗長な文を整えたい書き手",
+      "適切な形式のAI利用引用と声明が必要な人",
+      "論文・教育・受賞歴から学術CVを作りたい研究者"
+    ],
+    "es": [
+      "Estudiantes que comprueban si un borrador suena a IA antes de entregarlo",
+      "Escritores que quieren pulir frases rígidas o rellenas",
+      "Quien necesita una cita y declaración de uso de IA bien formateadas",
+      "Académicos que arman su CV con publicaciones, docencia y premios"
+    ],
+    "fr": [
+      "Étudiants qui vérifient si un brouillon sonne comme de l'IA avant de rendre",
+      "Auteurs qui veulent resserrer des phrases rigides ou remplies",
+      "Ceux qui ont besoin d'une citation et d'une déclaration d'usage de l'IA bien formatées",
+      "Académiques qui construisent un CV avec publications, enseignement et prix"
+    ]
+  },
+  "pros": {
+    "en": [
+      "Honest about limits: the site says a score is evidence, not proof, and that no outside site can show your Turnitin result",
+      "Privacy is explained per tool: the detector runs on its own servers, the other tools send text to a named AI provider and the policy lists which one",
+      "No ads, and the free detector has no daily limit — a rare combination",
+      "Clear scope: it is a writing helper, not a plagiarism checker or a grade predictor"
+    ],
+    "zh": [
+      "对局限很诚实：站点写明分数只是证据不是证明，也没有任何站外网站能查到你的 Turnitin 结果",
+      "隐私按工具分别说明：检测器在自家服务器运行，其他工具会把文本发给明确点名的 AI 供应商，政策里也写了是哪一家",
+      "没有广告，免费检测器不限次——这种组合不常见",
+      "边界清楚：它是写作助手，不是查重工具，也不是分数预测器"
+    ],
+    "ja": [
+      "限界について正直：スコアは証拠であって証明ではなく、外部サイトがTurnitinの結果を表示できないと明記",
+      "プライバシーをツールごとに説明：検出器は自社サーバーで動作し、他のツールは名指しされたAIプロバイダーにテキストを送り、ポリシーにその相手が書かれている",
+      "広告なし、無料の検出器は回数制限なし——この組み合わせは珍しい",
+      "範囲が明確：剽窃チェッカーでも成績予測ツールでもなく、文章支援ツール"
+    ],
+    "es": [
+      "Honesto sobre los límites: el sitio dice que una puntuación es evidencia, no prueba, y que ningún sitio externo puede mostrar tu resultado de Turnitin",
+      "La privacidad se explica por herramienta: el detector corre en sus propios servidores, las otras envían texto a un proveedor de IA con nombre y la política dice cuál",
+      "Sin anuncios, y el detector gratuito no tiene límite diario — una combinación poco común",
+      "Alcance claro: es un asistente de escritura, no un detector de plagio ni un predictor de notas"
+    ],
+    "fr": [
+      "Honnête sur les limites : le site dit qu'un score est une preuve, pas une démonstration, et qu'aucun site externe ne peut afficher votre résultat Turnitin",
+      "La confidentialité est expliquée outil par outil : le détecteur tourne sur ses propres serveurs, les autres envoient le texte à un fournisseur d'IA nommé et la politique précise lequel",
+      "Sans publicité, et le détecteur gratuit n'a pas de limite quotidienne — une combinaison rare",
+      "Périmètre clair : c'est un assistant d'écriture, pas un détecteur de plagiat ni un prédicteur de notes"
+    ]
+  },
+  "cons": {
+    "en": [
+      "AI-detection tools are inherently probabilistic — the scores will not match a school's own detector",
+      "The Humanizer's purpose is to make text read less like AI, which some institutions view as a grey area",
+      "The Humanizer, Rewriter and Grammar Checker send your text to an AI provider (OpenAI by default), unlike the detector",
+      "Free runs for the AI-backed tools are limited (3–5 a day), so heavier use needs a paid plan",
+      "The Chrome extension covers the same four tools only — no broader document suite"
+    ],
+    "zh": [
+      "AI 检测类工具本身是概率性的——它的分数不会和学校自己的检测器一致",
+      "Humanizer 的用途是让文本读起来不那么像 AI，部分机构把这类用法视为灰色地带",
+      "Humanizer、Rewriter 和语法检查器会把你的文本发给 AI 供应商（默认 OpenAI），这一点和检测器不同",
+      "AI 类工具的免费次数有限（每天 3–5 次），用得多了需要付费",
+      "Chrome 扩展只覆盖同样四个工具，没有更完整的文档套件"
+    ],
+    "ja": [
+      "AI検出ツールは本質的に確率的で、学校の検出器と同じスコアにはならない",
+      "ヒューマナイザーの目的はテキストをAIっぽく見えなくすることであり、機関によってはグレーゾーンと見なされる",
+      "ヒューマナイザー、リライター、文法チェッカーは検出器と違い、テキストをAIプロバイダー（既定はOpenAI）に送信する",
+      "AI系ツールの無料回数は限られる（1日3〜5回）ため、多用するには有料プランが必要",
+      "Chrome拡張は同じ4ツールのみで、より広い文書スイートはない"
+    ],
+    "es": [
+      "Las herramientas de detección de IA son intrínsecamente probabilísticas — sus puntuaciones no coincidirán con el detector de tu centro",
+      "El propósito del Humanizer es que el texto suene menos a IA, algo que algunas instituciones ven como zona gris",
+      "Humanizer, Rewriter y Grammar Checker envían tu texto a un proveedor de IA (OpenAI por defecto), a diferencia del detector",
+      "Las ejecuciones gratuitas de las herramientas con IA son limitadas (3–5 al día), así que un uso intensivo requiere plan de pago",
+      "La extensión de Chrome solo cubre las mismas cuatro herramientas, sin una suite documental más amplia"
+    ],
+    "fr": [
+      "Les outils de détection d'IA sont intrinsèquement probabilistes — leurs scores ne correspondront pas au détecteur de votre établissement",
+      "Le but de l'Humanizer est de rendre le texte moins reconnaissable comme de l'IA, ce que certains établissements considèrent comme une zone grise",
+      "Humanizer, Rewriter et Grammar Checker envoient votre texte à un fournisseur d'IA (OpenAI par défaut), contrairement au détecteur",
+      "Les exécutions gratuites des outils avec IA sont limitées (3 à 5 par jour), donc un usage intensif demande une offre payante",
+      "L'extension Chrome ne couvre que les mêmes quatre outils, sans suite documentaire plus large"
+    ]
+  },
+  "latestUpdate": {
+    "en": "Verified 2026-12-26: AI Detector free with no daily limit; Humanizer, Rewriter and Grammar Checker at 3 runs/day free (5 with a free account); Chrome extension and academic CV builder available",
+    "zh": "2026-12-26 实测：AI 检测器免费不限次；Humanizer、Rewriter 与语法检查器每天免费 3 次（注册后 5 次）；Chrome 扩展与学术 CV 生成器可用",
+    "ja": "2026-12-26 確認：AI検出器は無料・回数制限なし。ヒューマナイザー、リライター、文法チェッカーは無料で1日3回（無料アカウントで5回）。Chrome拡張と学術CV作成ツールを提供",
+    "es": "Verificado el 26-12-2026: AI Detector gratis sin límite diario; Humanizer, Rewriter y Grammar Checker a 3 ejecuciones/día gratis (5 con cuenta gratuita); extensión de Chrome y creador de CV académico disponibles",
+    "fr": "Vérifié le 26-12-2026 : AI Detector gratuit sans limite quotidienne ; Humanizer, Rewriter et Grammar Checker à 3 exécutions/jour gratuites (5 avec un compte gratuit) ; extension Chrome et créateur de CV académique disponibles"
+  },
+  "verdict": {
+    "badge": "Worth Trying",
+    "headline": {
+      "en": "An honest AI-writing toolkit with a detector that admits what it cannot do",
+      "zh": "一个诚实的 AI 写作工具箱，检测器连自己做不到什么都写明了",
+      "ja": "自分の限界まで明言する検出器を備えた、誠実なAI文章ツール",
+      "es": "Un conjunto de herramientas de escritura honesto, con un detector que admite lo que no puede hacer",
+      "fr": "Une boîte à outils d'écriture honnête, avec un détecteur qui avoue ce qu'il ne peut pas faire"
+    },
+    "body": {
+      "en": "Coda One is a small, focused suite: a free AI detector, a humanizer, a rewriter, a grammar checker and an academic CV builder. What stands out is the candour — the site states that a score is evidence rather than proof, that no outside site can show your Turnitin result, and explains per tool where your text goes (the detector stays on its servers; the humanizer and rewriter go to a named AI provider). That transparency is rare in this category. The caveats are real: AI detection is probabilistic and will not match a school's own detector, and the humanizer's purpose sits in a grey area for some institutions. Listed because the tools are usable and the disclosures are clear — not because the category is settled.",
+      "zh": "Coda One 是一套小而专注的工具：免费的 AI 检测器、Humanizer、Rewriter、语法检查器和学术 CV 生成器。最突出的地方是坦率——站点写明分数只是证据而不是证明，没有任何站外网站能查到你的 Turnitin 结果，并且按工具分别说明了你的文本去了哪里（检测器留在自家服务器，Humanizer 和 Rewriter 会发给明确点名的 AI 供应商）。这种透明度在这个品类里很少见。但需要注意的地方也是真的：AI 检测本身是概率性的，不会和学校自己的检测器一致；而 Humanizer 的用途在部分机构眼里属于灰色地带。收录它是因为工具可用、披露清楚，而不是因为这个品类的边界已经定论。",
+      "ja": "Coda Oneは小さく焦点を絞ったツール群です：無料のAI検出器、ヒューマナイザー、リライター、文法チェッカー、学術CV作成ツール。際立つのは率直さ——スコアは証明ではなく証拠であり、外部サイトがTurnitinの結果を表示できないと明記し、ツールごとにテキストの行き先を説明しています（検出器は自社サーバー、ヒューマナイザーとリライターは名指しされたAIプロバイダーへ）。この透明性はこの分野では珍しい。ただし留意点も現実です：AI検出は確率的で学校の検出器と一致せず、ヒューマナイザーの用途は機関によってグレーゾーンと見なされます。ツールが使え、開示が明確だから掲載しています——この分野の評価が固まったからではありません。",
+      "es": "Coda One es un conjunto pequeño y enfocado: un detector de IA gratuito, un humanizador, un reescribidor, un corrector gramatical y un creador de CV académico. Lo que destaca es la franqueza — el sitio afirma que una puntuación es evidencia y no prueba, que ningún sitio externo puede mostrar tu resultado de Turnitin, y explica por herramienta a dónde va tu texto (el detector se queda en sus servidores; el humanizador y el reescribidor van a un proveedor de IA con nombre). Esa transparencia es rara en esta categoría. Los peros son reales: la detección de IA es probabilística y no coincidirá con el detector de tu centro, y el propósito del humanizador cae en zona gris para algunas instituciones. Listado porque las herramientas son usables y las divulgaciones son claras, no porque la categoría esté resuelta.",
+      "fr": "Coda One est une petite suite ciblée : un détecteur d'IA gratuit, un humaniseur, un réécriveur, un correcteur grammatical et un créateur de CV académique. Ce qui ressort, c'est la franchise — le site affirme qu'un score est une preuve et non une démonstration, qu'aucun site externe ne peut afficher votre résultat Turnitin, et explique outil par outil où va votre texte (le détecteur reste sur ses serveurs ; l'humaniseur et le réécriveur vont à un fournisseur d'IA nommé). Cette transparence est rare dans cette catégorie. Les réserves sont réelles : la détection d'IA est probabiliste et ne correspondra pas au détecteur de votre établissement, et le but de l'humaniseur est une zone grise pour certains établissements. Répertorié parce que les outils sont utilisables et les divulgations claires — pas parce que la catégorie est tranchée."
+    },
+    "bestFor": {
+      "en": [
+        "Students checking a draft before submitting",
+        "Writers tightening stiff wording",
+        "Anyone who needs a formatted AI-use citation"
+      ],
+      "zh": [
+        "提交前想检查草稿的学生",
+        "想把生硬措辞改顺的写作者",
+        "需要规范格式 AI 使用引用的人"
+      ],
+      "ja": [
+        "提出前に下書きを確認したい学生",
+        "硬い言い回しを整えたい書き手",
+        "形式の整ったAI利用引用が必要な人"
+      ],
+      "es": [
+        "Estudiantes que revisan un borrador antes de entregar",
+        "Escritores que pulen frases rígidas",
+        "Quien necesita una cita de uso de IA con formato"
+      ],
+      "fr": [
+        "Étudiants qui vérifient un brouillon avant de rendre",
+        "Auteurs qui resserrent des formulations rigides",
+        "Ceux qui ont besoin d'une citation d'usage de l'IA formatée"
+      ]
+    },
+    "considerAlternatives": {
+      "en": [
+        "You need a plagiarism checker or grade prediction",
+        "You want a full document or citation manager",
+        "Your institution forbids AI-text rewriting"
+      ],
+      "zh": [
+        "需要查重或分数预测",
+        "需要完整的文档或文献管理工具",
+        "所在机构禁止 AI 文本改写"
+      ],
+      "ja": [
+        "剽窃チェッカーや成績予測が必要",
+        "本格的な文書管理や文献管理ツールが欲しい",
+        "所属機関がAIテキストの書き換えを禁止している"
+      ],
+      "es": [
+        "Necesitas un detector de plagio o predicción de notas",
+        "Quieres un gestor documental o de citas completo",
+        "Tu institución prohíbe reescribir texto con IA"
+      ],
+      "fr": [
+        "Vous avez besoin d'un détecteur de plagiat ou de prédiction de notes",
+        "Vous voulez un gestionnaire documentaire ou de citations complet",
+        "Votre établissement interdit la réécriture de texte par IA"
+      ]
+    }
+  },
+  "meta": {
+    "lastVerified": "2026-12-26",
+    "verdictDate": "2026-12-26",
+    "pricingVerified": "2026-12-26",
+    "pricingUrl": "https://www.codaone.ai/pricing/"
+  },
+  "pricingInfo": {
+    "model": "freemium",
+    "url": "https://www.codaone.ai/pricing/"
+  }
+}

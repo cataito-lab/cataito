@@ -1,0 +1,28 @@
+{
+  "slug": "donezo-inbox",
+  "name": "Donezo Inbox",
+  "nameZh": "Donezo Inbox",
+  "description": "把 Gmail、Google Workspace 与 Outlook 的多个邮箱收进一个键盘优先的邮件客户端。内置 AI 助手可起草回复但不自行发送，另可为 AI Agent 分配独立收件地址。单个邮箱永久免费，Pro 49 美元/年。",
+  "descriptionEn": "A keyboard-first email client that brings every Gmail, Google Workspace and Outlook inbox into one window. A built-in assistant drafts replies without ever sending on its own, and AI agents can be given their own inbox addresses. One inbox is free forever; Pro is $49 a year.",
+  "descriptionJa": "Gmail、Google Workspace、Outlookの複数アカウントを1つのウィンドウにまとめるキーボード操作中心のメールクライアント。内蔵アシスタントは返信を下書きしますが勝手に送信はせず、AIエージェント専用の受信アドレスも作れます。1アカウントは永久無料、Proは年49ドル。",
+  "descriptionEs": "Cliente de correo pensado para el teclado que reúne todas tus cuentas de Gmail, Google Workspace y Outlook en una sola ventana. El asistente integrado redacta respuestas sin enviarlas nunca por su cuenta, y los agentes de IA pueden tener su propia dirección de buzón. Una bandeja es gratis para siempre; Pro cuesta 49 US$ al año.",
+  "descriptionFr": "Client de messagerie conçu pour le clavier qui réunit tous vos comptes Gmail, Google Workspace et Outlook dans une seule fenêtre. L'assistant intégré rédige des réponses sans jamais envoyer de lui-même, et les agents IA peuvent recevoir leur propre adresse de boîte. Une boîte est gratuite à vie ; Pro coûte 49 $ par an.",
+  "url": "https://donezoinbox.com",
+  "logo": "/logos/tools/donezo-inbox.png",
+  "category": "Agent",
+  "tags": [
+    "Freemium"
+  ],
+  "featured": false,
+  "developer": "KMF Ventures LLC",
+  "platforms": {
+    "web": true,
+    "windows": false,
+    "macos": false,
+    "ios": true,
+    "android": false,
+    "linux": false,
+    "browser_extension": false,
+    "api": false
+  }
+}
