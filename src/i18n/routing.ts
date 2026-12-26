@@ -23,11 +23,13 @@ export const defaultLocale = 'en';
 // 在本地化完成前先对这些语种全站 noindex，隔离风险。
 // 2026-09-21 解除：核查确认 195 工具 + 41 Skills + 55 MCP 的 ja/es/fr 描述均已本地化
 // （0 条与英文相同、0 条缺失），blog/tutorials 亦含五语言内容，恢复 index。
+// 2026-12-26 重新启用 ja/es/fr：疑似算法降权（规模化低质信号），语言收敛至 zh/en 参与收录，
+// ja/es/fr 页面保留可访问、仅撤收录信号，待真人流量与收录恢复后再评估是否放回。
 // 机制保留为安全阀：若未来新增语种本地化未达标，把语种加回此集合即可
 // （robots / hreflang / sitemap 三处联动过滤，空集合时全部放行，零副作用）。
 // 单一 source of truth：[locale]/layout.tsx（robots noindex）与 src/lib/seo.ts
 // （hreflang 过滤，避免给 noindex 页面发 hreflang 信号）都从这里取值。
-export const TEMP_NOINDEX_LOCALES: ReadonlySet<string> = new Set<string>();
+export const TEMP_NOINDEX_LOCALES: ReadonlySet<string> = new Set<string>(['ja', 'es', 'fr']);
 
 export const routing = defineRouting({
   locales,
