@@ -1,56 +1,61 @@
 {
   "pros": {
     "en": [
-      "Firecrawl MCP provides standardized MCP protocol access",
-      "Open source with 7,094 GitHub stars",
-      "Active development and community support"
+      "Official Firecrawl server: scrape, crawl, map, search and extract structured data from websites",
+      "Handles JavaScript-rendered pages that plain fetch tools return empty",
+      "Returns clean markdown, which agents consume far better than raw HTML",
+      "Batch scraping and full-site crawls for building knowledge bases"
     ],
     "zh": [
-      "Firecrawl MCP 提供标准化的 MCP 协议接入",
-      "开源，GitHub 7,094 星标",
-      "活跃开发和社区支持"
+      "Firecrawl 官方服务器：抓取、爬取、站点地图、搜索并提取结构化数据",
+      "能处理 JS 渲染页面，普通抓取工具拿到的是空壳",
+      "返回干净的 markdown，智能体消化远胜原始 HTML",
+      "支持批量抓取和整站爬取，适合建知识库"
     ],
     "ja": [
-      "Firecrawl MCP は標準化されたMCPプロトコルアクセスを提供",
-      "オープンソース、GitHub 7,094 スター",
-      "活発な開発とコミュニティサポート"
+      "Firecrawl公式サーバー。スクレイピング、クロール、サイトマップ、検索、構造化抽出",
+      "JS描画ページに対応し、通常取得では空になるページも取得可能",
+      "きれいなmarkdownを返し、生HTMLよりエージェントに適する",
+      "一括取得とサイト全体クロールで知識ベース構築に"
     ],
     "es": [
-      "Firecrawl MCP proporciona acceso estandarizado al protocolo MCP",
-      "Código abierto con 7,094 estrellas en GitHub",
-      "Desarrollo activo y soporte comunitario"
+      "Servidor oficial de Firecrawl: scrape, crawl, mapa, búsqueda y extracción estructurada",
+      "Maneja páginas con JavaScript que un fetch simple devuelve vacías",
+      "Devuelve markdown limpio, mucho mejor que HTML crudo para agentes",
+      "Lotes y rastreo completo para bases de conocimiento"
     ],
     "fr": [
-      "Firecrawl MCP fournit un accès standardisé au protocole MCP",
-      "Open source avec 7,094 étoiles GitHub",
-      "Développement actif et soutien communautaire"
+      "Serveur officiel Firecrawl : scrape, crawl, carte, recherche et extraction structurée",
+      "Gère les pages rendues en JavaScript, vides pour un fetch simple",
+      "Renvoie du markdown propre, bien meilleur que du HTML brut",
+      "Lots et crawl complet pour bases de connaissances"
     ]
   },
   "cons": {
     "en": [
-      "Requires MCP-compatible client (Claude, Cursor, etc.)",
-      "Setup complexity varies by client",
-      "Some features may depend on client capabilities"
+      "Requires a Firecrawl API key and consumes credits; large crawls cost real money",
+      "Respect site terms and robots rules — capability is not permission",
+      "Aggressive crawling can trigger rate limits or blocks on target sites"
     ],
     "zh": [
-      "需要 MCP 兼容客户端（Claude、Cursor 等）",
-      "设置复杂度因客户端而异",
-      "部分功能可能依赖于客户端能力"
+      "需要 Firecrawl API 密钥并消耗额度，大规模爬取要花真钱",
+      "要遵守目标站条款和 robots 规则，能抓不等于可以抓",
+      "激进爬取可能触发目标站限流或封锁"
     ],
     "ja": [
-      "MCP互換クライアント（Claude、Cursorなど）が必要",
-      "セットアップの複雑さはクライアントによって異なる",
-      "一部の機能はクライアントの機能に依存する場合がある"
+      "APIキーとクレジットが必要で、大規模クロールは有料",
+      "サイト規約とrobotsを尊重すること。可能≠許可",
+      "過激なクロールは制限や遮断を招く"
     ],
     "es": [
-      "Requiere un cliente compatible con MCP (Claude, Cursor, etc.)",
-      "La complejidad de configuración varía según el cliente",
-      "Algunas funciones pueden depender de las capacidades del cliente"
+      "Requiere clave API y consume créditos; rastrear mucho cuesta dinero",
+      "Respeta términos y robots: poder no es permiso",
+      "Rastrear agresivo puede provocar límites o bloqueos"
     ],
     "fr": [
-      "Nécessite un client compatible MCP (Claude, Cursor, etc.)",
-      "La complexité de configuration varie selon le client",
-      "Certaines fonctionnalités peuvent dépendre des capacités du client"
+      "Clé API et crédits requis ; les gros crawls coûtent de l'argent",
+      "Respectez conditions et robots : pouvoir n'est pas permission",
+      "Un crawl agressif peut déclencher limites ou blocages"
     ]
   },
   "pricing": {
@@ -63,42 +68,47 @@
     }
   },
   "verdict": {
-    "en": "Firecrawl MCP brings data capabilities to the MCP ecosystem. Its GitHub popularity reflects community trust, and the standardized protocol ensures broad compatibility across AI clients.",
-    "zh": "Firecrawl MCP 将 Data 能力带入 MCP 生态。其 GitHub 受欢迎程度反映了社区信任，标准化的协议确保了跨 AI 客户端的广泛兼容性。",
-    "ja": "Firecrawl MCP はData機能をMCPエコシステムにもたらします。GitHubでの人気はコミュニティの信頼を反映しており、標準化されたプロトコルによりAIクライアント間の広範な互換性を確保しています。",
-    "es": "Firecrawl MCP aporta capacidades de data al ecosistema MCP. Su popularidad en GitHub refleja la confianza de la comunidad, y el protocolo estandarizado garantiza una amplia compatibilidad entre clientes de IA.",
-    "fr": "Firecrawl MCP apporte des capacités data à l'écosystème MCP. Sa popularité GitHub reflète la confiance de la communauté, et le protocole standardisé garantit une large compatibilité entre les clients IA."
+    "en": "The practical choice when an agent needs real web content rather than search snippets — competitor pages, documentation sites, product catalogs. Start with single-page scrapes, watch credit usage, and only crawl whole sites when you will actually reuse the corpus.",
+    "zh": "当智能体需要真实网页内容而非搜索摘要时的务实选择——竞品页、文档站、产品目录。先从单页抓取开始，盯住额度消耗；只有确实会复用语料时才整站爬取。",
+    "ja": "検索スニペットではなく実際のWebコンテンツが必要なときの実用的な選択。単一ページ取得から始め、クレジット消費を見ながら使うのが安全です。",
+    "es": "La opción práctica cuando el agente necesita contenido web real, no fragmentos de búsqueda. Empieza por páginas sueltas y vigila los créditos.",
+    "fr": "Le choix pratique quand l'agent a besoin de vrai contenu web, pas d'extraits de recherche. Commencez page par page et surveillez les crédits."
   },
   "useCases": {
     "en": [
-      "Integrating data capabilities into AI agent workflows",
-      "Building custom AI-powered tools with Firecrawl MCP",
-      "Enhancing AI agent functionality with standardized MCP access"
+      "Turn a documentation site into agent-readable markdown",
+      "Extract structured product data from catalog pages",
+      "Research competitors' public pages systematically",
+      "Monitor a page for content changes over time"
     ],
     "zh": [
-      "将 Data 能力集成到 AI 智能体工作流",
-      "使用 Firecrawl MCP 构建自定义 AI 驱动工具",
-      "通过标准化 MCP 接入增强 AI 智能体功能"
+      "把文档站变成智能体可读的 markdown",
+      "从目录页提取结构化产品数据",
+      "系统调研竞品公开页面",
+      "持续监测某页面内容变化"
     ],
     "ja": [
-      "Data機能をAIエージェントワークフローに統合",
-      "Firecrawl MCPを使用したカスタムAI駆動ツールの構築",
-      "標準化されたMCPアクセスによるAIエージェント機能の強化"
+      "ドキュメントサイトをエージェント可読markdownへ",
+      "カタログページから構造化商品データを抽出",
+      "競合の公開ページを体系的に調査",
+      "ページ内容の変化を継続監視"
     ],
     "es": [
-      "Integrando capacidades de data en flujos de trabajo de agentes de IA",
-      "Construyendo herramientas personalizadas impulsadas por IA con Firecrawl MCP",
-      "Mejorando la funcionalidad de agentes de IA con acceso MCP estandarizado"
+      "Convertir un sitio de docs en markdown legible",
+      "Extraer datos estructurados de catálogos",
+      "Investigar páginas públicas de competidores",
+      "Vigilar cambios de contenido en una página"
     ],
     "fr": [
-      "Intégration des capacités data dans les flux de travail des agents IA",
-      "Construction d'outils personnalisés pilotés par l'IA avec Firecrawl MCP",
-      "Amélioration des fonctionnalités des agents IA avec un accès MCP standardisé"
+      "Transformer un site de docs en markdown lisible",
+      "Extraire des données structurées de catalogues",
+      "Étudier systématiquement les pages publiques concurrentes",
+      "Surveiller les changements d'une page"
     ]
   },
   "meta": {
-    "lastVerified": "2026-08-11",
-    "verdictDate": "2026-08-11",
+    "lastVerified": "2026-12-26",
+    "verdictDate": "2026-12-26",
     "pricingVerified": "2026-08-11"
   }
 }

@@ -1,56 +1,61 @@
 {
   "pros": {
     "en": [
-      "GitHub MCP Server provides standardized MCP protocol access",
-      "Open source with 31,872 GitHub stars",
-      "Active development and community support"
+      "Official server from GitHub, with a hosted remote endpoint — no local deployment needed",
+      "Covers repositories, issues, pull requests, Actions runs and code search in one connection",
+      "Toolsets can be enabled selectively, and a read-only mode limits the agent to safe operations",
+      "Permissions follow your GitHub authorization, so private repos stay scoped to your access"
     ],
     "zh": [
-      "GitHub MCP Server 提供标准化的 MCP 协议接入",
-      "开源，GitHub 31,872 星标",
-      "活跃开发和社区支持"
+      "GitHub 官方出品，提供托管远程端点，无需本地部署",
+      "一次接入覆盖仓库、Issue、Pull Request、Actions 运行与代码搜索",
+      "可按工具集选择性启用，并支持只读模式把智能体限制在安全操作内",
+      "权限跟随你的 GitHub 授权，私有仓库访问范围与你本人一致"
     ],
     "ja": [
-      "GitHub MCP Server は標準化されたMCPプロトコルアクセスを提供",
-      "オープンソース、GitHub 31,872 スター",
-      "活発な開発とコミュニティサポート"
+      "GitHub公式で、ホスト型リモートエンドポイントがありローカル展開不要",
+      "リポジトリ、Issue、Pull Request、Actions実行、コード検索を一括カバー",
+      "ツールセットを選択的に有効化でき、読み取り専用モードもある",
+      "権限はGitHub認可に従い、プライベートリポジトリも自分の範囲内"
     ],
     "es": [
-      "GitHub MCP Server proporciona acceso estandarizado al protocolo MCP",
-      "Código abierto con 31,872 estrellas en GitHub",
-      "Desarrollo activo y soporte comunitario"
+      "Servidor oficial de GitHub con endpoint remoto alojado, sin despliegue local",
+      "Cubre repositorios, issues, pull requests, ejecuciones de Actions y búsqueda de código",
+      "Toolsets seleccionables y modo de solo lectura para operaciones seguras",
+      "Los permisos siguen tu autorización de GitHub, con alcance limitado a tu acceso"
     ],
     "fr": [
-      "GitHub MCP Server fournit un accès standardisé au protocole MCP",
-      "Open source avec 31,872 étoiles GitHub",
-      "Développement actif et soutien communautaire"
+      "Serveur officiel de GitHub avec endpoint hébergé, sans déploiement local",
+      "Couvre dépôts, issues, pull requests, exécutions Actions et recherche de code",
+      "Toolsets sélectionnables et mode lecture seule pour des opérations sûres",
+      "Les permissions suivent votre autorisation GitHub, limitées à votre accès"
     ]
   },
   "cons": {
     "en": [
-      "Requires MCP-compatible client (Claude, Cursor, etc.)",
-      "Setup complexity varies by client",
-      "Some features may depend on client capabilities"
+      "Write tools can create branches, commits and PRs — review before merging, especially on production repos",
+      "Enabling every toolset floods the context window; trim to what the task needs",
+      "Hosted endpoint requires GitHub OAuth; some enterprise setups need the local Docker version"
     ],
     "zh": [
-      "需要 MCP 兼容客户端（Claude、Cursor 等）",
-      "设置复杂度因客户端而异",
-      "部分功能可能依赖于客户端能力"
+      "写工具能建分支、提交和开 PR，合并前务必人工审查，生产仓库尤其如此",
+      "全开工具集会塞满上下文窗口，应按任务裁剪",
+      "托管端点需要 GitHub OAuth；部分企业环境需用本地 Docker 版"
     ],
     "ja": [
-      "MCP互換クライアント（Claude、Cursorなど）が必要",
-      "セットアップの複雑さはクライアントによって異なる",
-      "一部の機能はクライアントの機能に依存する場合がある"
+      "書き込みツールはブランチやPRを作成できるため、マージ前の確認が必須",
+      "全ツールセット有効化はコンテキストを圧迫する",
+      "ホスト版はGitHub OAuthが必要で、企業環境ではDocker版が必要な場合も"
     ],
     "es": [
-      "Requiere un cliente compatible con MCP (Claude, Cursor, etc.)",
-      "La complejidad de configuración varía según el cliente",
-      "Algunas funciones pueden depender de las capacidades del cliente"
+      "Las herramientas de escritura crean ramas y PR: revisa antes de fusionar",
+      "Activar todos los toolsets satura el contexto; recorta según la tarea",
+      "El endpoint alojado requiere OAuth de GitHub; algunas empresas necesitan Docker local"
     ],
     "fr": [
-      "Nécessite un client compatible MCP (Claude, Cursor, etc.)",
-      "La complexité de configuration varie selon le client",
-      "Certaines fonctionnalités peuvent dépendre des capacités du client"
+      "Les outils d'écriture créent branches et PR : relisez avant de fusionner",
+      "Activer tous les toolsets sature le contexte ; limitez selon la tâche",
+      "L'endpoint hébergé exige OAuth GitHub ; certaines entreprises passeront par Docker"
     ]
   },
   "pricing": {
@@ -63,42 +68,47 @@
     }
   },
   "verdict": {
-    "en": "GitHub MCP Server brings developer capabilities to the MCP ecosystem. Its GitHub popularity reflects community trust, and the standardized protocol ensures broad compatibility across AI clients.",
-    "zh": "GitHub MCP Server 将 开发 能力带入 MCP 生态。其 GitHub 受欢迎程度反映了社区信任，标准化的协议确保了跨 AI 客户端的广泛兼容性。",
-    "ja": "GitHub MCP Server は開発機能をMCPエコシステムにもたらします。GitHubでの人気はコミュニティの信頼を反映しており、標準化されたプロトコルによりAIクライアント間の広範な互換性を確保しています。",
-    "es": "GitHub MCP Server aporta capacidades de developer al ecosistema MCP. Su popularidad en GitHub refleja la confianza de la comunidad, y el protocolo estandarizado garantiza una amplia compatibilidad entre clientes de IA.",
-    "fr": "GitHub MCP Server apporte des capacités developer à l'écosystème MCP. Sa popularité GitHub reflète la confiance de la communauté, et le protocole standardisé garantit une large compatibilité entre les clients IA."
+    "en": "The default choice for letting an agent work inside GitHub. Start with the hosted endpoint and read-only toolsets for triage and code search; enable write toolsets only for repos where you review every PR. It removes the copy-paste loop between chat and GitHub without giving the agent more access than you have.",
+    "zh": "让智能体在 GitHub 里干活的默认选择。建议先用托管端点加只读工具集做分诊和代码搜索；只在你会逐个审查 PR 的仓库上开启写工具。它消除了聊天与 GitHub 之间的复制粘贴，又不给智能体超出你本人的权限。",
+    "ja": "エージェントにGitHubで作業させる際の標準選択。まずはホスト版と読み取り専用ツールセットから始め、書き込みはPRをレビューするリポジトリでのみ有効化するのが安全です。",
+    "es": "La opción por defecto para que un agente trabaje en GitHub. Empieza con el endpoint alojado y toolsets de solo lectura; activa escritura solo en repos donde revises cada PR.",
+    "fr": "Le choix par défaut pour faire travailler un agent dans GitHub. Commencez par l'endpoint hébergé en lecture seule ; n'activez l'écriture que là où vous relisez chaque PR."
   },
   "useCases": {
     "en": [
-      "Integrating developer capabilities into AI agent workflows",
-      "Building custom AI-powered tools with GitHub MCP Server",
-      "Enhancing AI agent functionality with standardized MCP access"
+      "Triage issues and summarize PRs without leaving the chat",
+      "Investigate failing CI runs and locate the breaking commit",
+      "Search code across repositories to answer architecture questions",
+      "Draft branches and pull requests for human review"
     ],
     "zh": [
-      "将 开发 能力集成到 AI 智能体工作流",
-      "使用 GitHub MCP Server 构建自定义 AI 驱动工具",
-      "通过标准化 MCP 接入增强 AI 智能体功能"
+      "不离开对话即可分诊 Issue、总结 PR",
+      "排查 CI 失败运行并定位引入问题的提交",
+      "跨仓库搜索代码，回答架构类问题",
+      "起草分支和 Pull Request，交人工审查合并"
     ],
     "ja": [
-      "開発機能をAIエージェントワークフローに統合",
-      "GitHub MCP Serverを使用したカスタムAI駆動ツールの構築",
-      "標準化されたMCPアクセスによるAIエージェント機能の強化"
+      "チャットを離れずIssueの仕分けやPR要約",
+      "CI失敗の調査と原因コミットの特定",
+      "リポジトリ横断のコード検索",
+      "ブランチとPRの下書き作成"
     ],
     "es": [
-      "Integrando capacidades de developer en flujos de trabajo de agentes de IA",
-      "Construyendo herramientas personalizadas impulsadas por IA con GitHub MCP Server",
-      "Mejorando la funcionalidad de agentes de IA con acceso MCP estandarizado"
+      "Clasificar issues y resumir PR sin salir del chat",
+      "Investigar CI fallido y localizar el commit culpable",
+      "Buscar código entre repositorios",
+      "Preparar ramas y pull requests para revisión humana"
     ],
     "fr": [
-      "Intégration des capacités developer dans les flux de travail des agents IA",
-      "Construction d'outils personnalisés pilotés par l'IA avec GitHub MCP Server",
-      "Amélioration des fonctionnalités des agents IA avec un accès MCP standardisé"
+      "Trier les issues et résumer les PR sans quitter le chat",
+      "Diagnostiquer un CI en échec et trouver le commit fautif",
+      "Rechercher du code entre dépôts",
+      "Préparer branches et pull requests pour relecture"
     ]
   },
   "meta": {
-    "lastVerified": "2026-08-11",
-    "verdictDate": "2026-08-11",
+    "lastVerified": "2026-12-26",
+    "verdictDate": "2026-12-26",
     "pricingVerified": "2026-08-11"
   }
 }

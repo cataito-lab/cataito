@@ -1,56 +1,61 @@
 {
   "pros": {
     "en": [
-      "Stripe MCP provides standardized MCP protocol access",
-      "Open source with 1,715 GitHub stars",
-      "Active development and community support"
+      "Official Stripe server: payment links, products, prices, customers and invoices by conversation",
+      "Works with restricted API keys, so the agent only gets the permissions you grant",
+      "Test mode keys let you rehearse flows without touching real money",
+      "Answers balance and transaction questions without opening the dashboard"
     ],
     "zh": [
-      "Stripe MCP 提供标准化的 MCP 协议接入",
-      "开源，GitHub 1,715 星标",
-      "活跃开发和社区支持"
+      "Stripe 官方服务器，对话即可操作支付链接、产品、价格、客户和发票",
+      "支持受限 API 密钥，智能体只有你授予的权限",
+      "测试模式密钥可演练流程，不碰真钱",
+      "不用打开后台即可查询余额和交易"
     ],
     "ja": [
-      "Stripe MCP は標準化されたMCPプロトコルアクセスを提供",
-      "オープンソース、GitHub 1,715 スター",
-      "活発な開発とコミュニティサポート"
+      "Stripe公式サーバー。支払いリンク、商品、価格、顧客、請求書を会話で操作",
+      "制限付きAPIキー対応で、付与した権限のみ",
+      "テストモードキーで実資金に触れず練習可能",
+      "ダッシュボードを開かず残高や取引を確認"
     ],
     "es": [
-      "Stripe MCP proporciona acceso estandarizado al protocolo MCP",
-      "Código abierto con 1,715 estrellas en GitHub",
-      "Desarrollo activo y soporte comunitario"
+      "Servidor oficial de Stripe: enlaces de pago, productos, precios, clientes y facturas por conversación",
+      "Claves API restringidas: solo los permisos que concedas",
+      "Claves de prueba para ensayar sin dinero real",
+      "Consulta saldos y transacciones sin abrir el panel"
     ],
     "fr": [
-      "Stripe MCP fournit un accès standardisé au protocole MCP",
-      "Open source avec 1,715 étoiles GitHub",
-      "Développement actif et soutien communautaire"
+      "Serveur officiel Stripe : liens de paiement, produits, prix, clients et factures en conversation",
+      "Clés API restreintes : uniquement les permissions accordées",
+      "Clés de test pour répéter sans argent réel",
+      "Soldes et transactions sans ouvrir le tableau de bord"
     ]
   },
   "cons": {
     "en": [
-      "Requires MCP-compatible client (Claude, Cursor, etc.)",
-      "Setup complexity varies by client",
-      "Some features may depend on client capabilities"
+      "Live keys move real money — refunds and payment links need human confirmation",
+      "A restricted key still needs careful scoping; do not paste a full secret key",
+      "Reporting depth is limited compared with the dashboard and Sigma"
     ],
     "zh": [
-      "需要 MCP 兼容客户端（Claude、Cursor 等）",
-      "设置复杂度因客户端而异",
-      "部分功能可能依赖于客户端能力"
+      "正式密钥动的是真钱，退款和支付链接需要人工确认",
+      "受限密钥也要仔细划范围，不要粘贴完整密钥",
+      "报表深度不如后台和 Sigma"
     ],
     "ja": [
-      "MCP互換クライアント（Claude、Cursorなど）が必要",
-      "セットアップの複雑さはクライアントによって異なる",
-      "一部の機能はクライアントの機能に依存する場合がある"
+      "本番キーは実資金を動かすため、返金などは人間の確認が必要",
+      "制限付きキーでも範囲設定が重要で、完全な秘密キーは使わない",
+      "レポートの深さはダッシュボードやSigmaに劣る"
     ],
     "es": [
-      "Requiere un cliente compatible con MCP (Claude, Cursor, etc.)",
-      "La complejidad de configuración varía según el cliente",
-      "Algunas funciones pueden depender de las capacidades del cliente"
+      "Las claves reales mueven dinero real: confirma reembolsos y enlaces",
+      "La clave restringida exige buen alcance; no uses la clave secreta completa",
+      "Informes más limitados que el panel y Sigma"
     ],
     "fr": [
-      "Nécessite un client compatible MCP (Claude, Cursor, etc.)",
-      "La complexité de configuration varie selon le client",
-      "Certaines fonctionnalités peuvent dépendre des capacités du client"
+      "Les clés réelles déplacent de l'argent réel : confirmez remboursements et liens",
+      "La clé restreinte demande un bon périmètre ; jamais la clé secrète complète",
+      "Rapports plus limités que le tableau de bord et Sigma"
     ]
   },
   "pricing": {
@@ -63,42 +68,47 @@
     }
   },
   "verdict": {
-    "en": "Stripe MCP brings payments capabilities to the MCP ecosystem. Its GitHub popularity reflects community trust, and the standardized protocol ensures broad compatibility across AI clients.",
-    "zh": "Stripe MCP 将 Payments 能力带入 MCP 生态。其 GitHub 受欢迎程度反映了社区信任，标准化的协议确保了跨 AI 客户端的广泛兼容性。",
-    "ja": "Stripe MCP はPayments機能をMCPエコシステムにもたらします。GitHubでの人気はコミュニティの信頼を反映しており、標準化されたプロトコルによりAIクライアント間の広範な互換性を確保しています。",
-    "es": "Stripe MCP aporta capacidades de payments al ecosistema MCP. Su popularidad en GitHub refleja la confianza de la comunidad, y el protocolo estandarizado garantiza una amplia compatibilidad entre clientes de IA.",
-    "fr": "Stripe MCP apporte des capacités payments à l'écosystème MCP. Sa popularité GitHub reflète la confiance de la communauté, et le protocole standardisé garantit une large compatibilité entre les clients IA."
+    "en": "Useful for the long tail of Stripe chores — a payment link here, an invoice there — without dashboard archaeology. Set it up with a restricted key in test mode first, and keep a human approval step for anything that moves money in live mode.",
+    "zh": "适合处理 Stripe 的零散杂活——建个支付链接、开张发票，不用在后台翻找。先用受限密钥加测试模式搭好，正式模式下凡动钱的操作都保留人工确认。",
+    "ja": "支払いリンク作成や請求書発行など、Stripeの細々した作業に便利。まず制限付きキーとテストモードで構築し、本番の資金移動は人間確認を残すべきです。",
+    "es": "Útil para las tareas sueltas de Stripe sin excavar en el panel. Empieza con clave restringida en modo prueba y confirma a mano todo movimiento de dinero real.",
+    "fr": "Pratique pour les petites tâches Stripe sans fouiller le tableau de bord. Commencez en clé restreinte et mode test, et confirmez à la main tout mouvement d'argent réel."
   },
   "useCases": {
     "en": [
-      "Integrating payments capabilities into AI agent workflows",
-      "Building custom AI-powered tools with Stripe MCP",
-      "Enhancing AI agent functionality with standardized MCP access"
+      "Create a payment link for a one-off sale",
+      "Look up a customer and their recent payments",
+      "Issue an invoice and check its status",
+      "Verify a refund or dispute state quickly"
     ],
     "zh": [
-      "将 Payments 能力集成到 AI 智能体工作流",
-      "使用 Stripe MCP 构建自定义 AI 驱动工具",
-      "通过标准化 MCP 接入增强 AI 智能体功能"
+      "为一次性销售创建支付链接",
+      "查询客户及其近期付款",
+      "开具发票并查看状态",
+      "快速确认退款或争议状态"
     ],
     "ja": [
-      "Payments機能をAIエージェントワークフローに統合",
-      "Stripe MCPを使用したカスタムAI駆動ツールの構築",
-      "標準化されたMCPアクセスによるAIエージェント機能の強化"
+      "単発販売用の支払いリンク作成",
+      "顧客と最近の支払いの確認",
+      "請求書の発行と状態確認",
+      "返金や紛争状態の迅速な確認"
     ],
     "es": [
-      "Integrando capacidades de payments en flujos de trabajo de agentes de IA",
-      "Construyendo herramientas personalizadas impulsadas por IA con Stripe MCP",
-      "Mejorando la funcionalidad de agentes de IA con acceso MCP estandarizado"
+      "Crear un enlace de pago para una venta puntual",
+      "Consultar un cliente y sus pagos recientes",
+      "Emitir una factura y ver su estado",
+      "Verificar reembolsos o disputas"
     ],
     "fr": [
-      "Intégration des capacités payments dans les flux de travail des agents IA",
-      "Construction d'outils personnalisés pilotés par l'IA avec Stripe MCP",
-      "Amélioration des fonctionnalités des agents IA avec un accès MCP standardisé"
+      "Créer un lien de paiement ponctuel",
+      "Consulter un client et ses paiements récents",
+      "Émettre une facture et suivre son état",
+      "Vérifier remboursements ou litiges"
     ]
   },
   "meta": {
-    "lastVerified": "2026-08-11",
-    "verdictDate": "2026-08-11",
+    "lastVerified": "2026-12-26",
+    "verdictDate": "2026-12-26",
     "pricingVerified": "2026-08-11"
   }
 }

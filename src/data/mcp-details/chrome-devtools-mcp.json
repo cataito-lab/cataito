@@ -1,56 +1,61 @@
 {
   "pros": {
     "en": [
-      "Chrome DevTools MCP provides standardized MCP protocol access",
-      "Open source with 48,282 GitHub stars",
-      "Active development and community support"
+      "Official server from the Chrome DevTools team, driving a real Chrome via Puppeteer",
+      "Performance tracing with actionable insights, not just raw timings",
+      "Inspect network requests, console messages and page state as DevTools sees them",
+      "Screenshots and interaction in the same session as debugging"
     ],
     "zh": [
-      "Chrome DevTools MCP 提供标准化的 MCP 协议接入",
-      "开源，GitHub 48,282 星标",
-      "活跃开发和社区支持"
+      "Chrome DevTools 团队官方服务器，通过 Puppeteer 驱动真实 Chrome",
+      "性能追踪带可执行的优化洞察，不只是原始耗时",
+      "以 DevTools 的视角查看网络请求、控制台和页面状态",
+      "同一会话内完成截图、交互与调试"
     ],
     "ja": [
-      "Chrome DevTools MCP は標準化されたMCPプロトコルアクセスを提供",
-      "オープンソース、GitHub 48,282 スター",
-      "活発な開発とコミュニティサポート"
+      "Chrome DevToolsチーム公式で、Puppeteer経由で実Chromeを駆動",
+      "生の計測だけでなく実行可能な性能インサイト付きトレース",
+      "DevTools視点でネットワーク、コンソール、ページ状態を確認",
+      "同一セッションでスクリーンショット、操作、デバッグ"
     ],
     "es": [
-      "Chrome DevTools MCP proporciona acceso estandarizado al protocolo MCP",
-      "Código abierto con 48,282 estrellas en GitHub",
-      "Desarrollo activo y soporte comunitario"
+      "Servidor oficial del equipo Chrome DevTools, con Chrome real vía Puppeteer",
+      "Trazas de rendimiento con recomendaciones accionables",
+      "Red, consola y estado de página como los ve DevTools",
+      "Capturas e interacción en la misma sesión de depuración"
     ],
     "fr": [
-      "Chrome DevTools MCP fournit un accès standardisé au protocole MCP",
-      "Open source avec 48,282 étoiles GitHub",
-      "Développement actif et soutien communautaire"
+      "Serveur officiel de l'équipe Chrome DevTools, vrai Chrome via Puppeteer",
+      "Traces de performance avec recommandations actionnables",
+      "Réseau, console et état de page vus par DevTools",
+      "Captures et interaction dans la même session de débogage"
     ]
   },
   "cons": {
     "en": [
-      "Requires MCP-compatible client (Claude, Cursor, etc.)",
-      "Setup complexity varies by client",
-      "Some features may depend on client capabilities"
+      "Requires a local Chrome installation; it debugs your machine's browser, not a cloud fleet",
+      "Performance traces are large — ask for summaries before dumping raw trace data",
+      "Overlaps with Playwright MCP for pure automation; this one shines at debugging"
     ],
     "zh": [
-      "需要 MCP 兼容客户端（Claude、Cursor 等）",
-      "设置复杂度因客户端而异",
-      "部分功能可能依赖于客户端能力"
+      "需要本地安装 Chrome，调试的是你机器上的浏览器，不是云端集群",
+      "性能追踪数据量大，先要摘要再看原始数据",
+      "纯自动化与 Playwright MCP 重叠，它强在调试"
     ],
     "ja": [
-      "MCP互換クライアント（Claude、Cursorなど）が必要",
-      "セットアップの複雑さはクライアントによって異なる",
-      "一部の機能はクライアントの機能に依存する場合がある"
+      "ローカルChromeが必要で、対象は自分のマシンのブラウザ",
+      "性能トレースは大きいため、まず要約を求めるべき",
+      "自動化はPlaywright MCPと重なり、こちらはデバッグ向き"
     ],
     "es": [
-      "Requiere un cliente compatible con MCP (Claude, Cursor, etc.)",
-      "La complejidad de configuración varía según el cliente",
-      "Algunas funciones pueden depender de las capacidades del cliente"
+      "Requiere Chrome local; depura tu navegador, no una flota en la nube",
+      "Las trazas son grandes: pide resúmenes antes que datos crudos",
+      "Se solapa con Playwright MCP en automatización; brilla depurando"
     ],
     "fr": [
-      "Nécessite un client compatible MCP (Claude, Cursor, etc.)",
-      "La complexité de configuration varie selon le client",
-      "Certaines fonctionnalités peuvent dépendre des capacités du client"
+      "Chrome local requis ; il débogue votre navigateur, pas une flotte cloud",
+      "Les traces sont volumineuses : demandez des résumés d'abord",
+      "Recouvre Playwright MCP pour l'automatisation ; excelle en débogage"
     ]
   },
   "pricing": {
@@ -63,42 +68,47 @@
     }
   },
   "verdict": {
-    "en": "Chrome DevTools MCP brings browser capabilities to the MCP ecosystem. Its GitHub popularity reflects community trust, and the standardized protocol ensures broad compatibility across AI clients.",
-    "zh": "Chrome DevTools MCP 将 Browser 能力带入 MCP 生态。其 GitHub 受欢迎程度反映了社区信任，标准化的协议确保了跨 AI 客户端的广泛兼容性。",
-    "ja": "Chrome DevTools MCP はBrowser機能をMCPエコシステムにもたらします。GitHubでの人気はコミュニティの信頼を反映しており、標準化されたプロトコルによりAIクライアント間の広範な互換性を確保しています。",
-    "es": "Chrome DevTools MCP aporta capacidades de browser al ecosistema MCP. Su popularidad en GitHub refleja la confianza de la comunidad, y el protocolo estandarizado garantiza una amplia compatibilidad entre clientes de IA.",
-    "fr": "Chrome DevTools MCP apporte des capacités browser à l'écosystème MCP. Sa popularité GitHub reflète la confiance de la communauté, et le protocole standardisé garantit une large compatibilité entre les clients IA."
+    "en": "Pick this when the question is 'why is this page slow or broken' rather than 'click through this flow'. The DevTools-grade performance and network visibility is something generic browser automation cannot match, and it runs against the same Chrome you develop in.",
+    "zh": "当问题是「这页为什么慢或坏」而非「点完这个流程」时选它。DevTools 级的性能与网络可见性是通用浏览器自动化比不了的，而且跑的就是你开发用的那个 Chrome。",
+    "ja": "「このフローをクリックして」ではなく「なぜ遅い・壊れているか」を問うときに選ぶべきです。DevTools級の性能・ネットワーク可視性は汎用自動化では得られません。",
+    "es": "Elígelo cuando la pregunta es «por qué esta página va lenta o falla», no «haz clic en este flujo». Su visibilidad de rendimiento y red es de nivel DevTools.",
+    "fr": "Choisissez-le quand la question est « pourquoi cette page est lente ou cassée » plutôt que « cliquez ce parcours ». Sa visibilité performance et réseau est de niveau DevTools."
   },
   "useCases": {
     "en": [
-      "Integrating browser capabilities into AI agent workflows",
-      "Building custom AI-powered tools with Chrome DevTools MCP",
-      "Enhancing AI agent functionality with standardized MCP access"
+      "Profile a slow page and get concrete optimization hints",
+      "Find which network requests block rendering",
+      "Reproduce a console error with full context",
+      "Verify a performance fix with before/after traces"
     ],
     "zh": [
-      "将 Browser 能力集成到 AI 智能体工作流",
-      "使用 Chrome DevTools MCP 构建自定义 AI 驱动工具",
-      "通过标准化 MCP 接入增强 AI 智能体功能"
+      "剖析慢页面并拿到具体优化建议",
+      "找出阻塞渲染的网络请求",
+      "带完整上下文复现控制台错误",
+      "用前后追踪验证性能修复效果"
     ],
     "ja": [
-      "Browser機能をAIエージェントワークフローに統合",
-      "Chrome DevTools MCPを使用したカスタムAI駆動ツールの構築",
-      "標準化されたMCPアクセスによるAIエージェント機能の強化"
+      "遅いページを解析し具体的な最適化ヒントを取得",
+      "描画をブロックする通信の特定",
+      "文脈付きでコンソールエラーを再現",
+      "前後トレースで性能修正を検証"
     ],
     "es": [
-      "Integrando capacidades de browser en flujos de trabajo de agentes de IA",
-      "Construyendo herramientas personalizadas impulsadas por IA con Chrome DevTools MCP",
-      "Mejorando la funcionalidad de agentes de IA con acceso MCP estandarizado"
+      "Perfilar una página lenta con consejos concretos",
+      "Encontrar peticiones que bloquean el renderizado",
+      "Reproducir un error de consola con contexto",
+      "Verificar una mejora con trazas antes/después"
     ],
     "fr": [
-      "Intégration des capacités browser dans les flux de travail des agents IA",
-      "Construction d'outils personnalisés pilotés par l'IA avec Chrome DevTools MCP",
-      "Amélioration des fonctionnalités des agents IA avec un accès MCP standardisé"
+      "Profiler une page lente avec des conseils concrets",
+      "Trouver les requêtes qui bloquent le rendu",
+      "Reproduire une erreur console avec contexte",
+      "Vérifier un correctif avec traces avant/après"
     ]
   },
   "meta": {
-    "lastVerified": "2026-08-11",
-    "verdictDate": "2026-08-11",
+    "lastVerified": "2026-12-26",
+    "verdictDate": "2026-12-26",
     "pricingVerified": "2026-08-11"
   }
 }

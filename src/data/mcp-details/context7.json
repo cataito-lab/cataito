@@ -1,56 +1,61 @@
 {
   "pros": {
     "en": [
-      "Context7 provides standardized MCP protocol access",
-      "Open source with 60,089 GitHub stars",
-      "Active development and community support"
+      "By Upstash; fetches current, version-specific library documentation into the agent's context",
+      "Two-step flow: resolve the library, then pull the relevant docs and code examples",
+      "Directly attacks the most common coding-agent failure: APIs remembered from old versions",
+      "Works across a large catalog of libraries and frameworks"
     ],
     "zh": [
-      "Context7 提供标准化的 MCP 协议接入",
-      "开源，GitHub 60,089 星标",
-      "活跃开发和社区支持"
+      "Upstash 出品，把最新、带版本号的库文档拉进智能体上下文",
+      "两步流程：先定位库，再拉取相关文档和代码示例",
+      "直击编程智能体最常见的失败：记的是旧版本 API",
+      "覆盖大量库和框架目录"
     ],
     "ja": [
-      "Context7 は標準化されたMCPプロトコルアクセスを提供",
-      "オープンソース、GitHub 60,089 スター",
-      "活発な開発とコミュニティサポート"
+      "Upstash製で、最新かつバージョン指定のライブラリドキュメントを文脈に取り込む",
+      "ライブラリ特定→ドキュメント取得の2段階",
+      "旧バージョンAPIを覚えているという最頻の失敗に直接対処",
+      "多数のライブラリとフレームワークをカバー"
     ],
     "es": [
-      "Context7 proporciona acceso estandarizado al protocolo MCP",
-      "Código abierto con 60,089 estrellas en GitHub",
-      "Desarrollo activo y soporte comunitario"
+      "De Upstash: trae documentación actual y por versión al contexto del agente",
+      "Dos pasos: resolver la librería y traer docs y ejemplos",
+      "Ataca el fallo más común: APIs recordadas de versiones viejas",
+      "Cubre un catálogo amplio de librerías y frameworks"
     ],
     "fr": [
-      "Context7 fournit un accès standardisé au protocole MCP",
-      "Open source avec 60,089 étoiles GitHub",
-      "Développement actif et soutien communautaire"
+      "Par Upstash : documentation à jour et par version dans le contexte de l'agent",
+      "Deux étapes : résoudre la bibliothèque, puis tirer docs et exemples",
+      "Attaque l'échec le plus fréquent : des API de vieilles versions",
+      "Large catalogue de bibliothèques et frameworks"
     ]
   },
   "cons": {
     "en": [
-      "Requires MCP-compatible client (Claude, Cursor, etc.)",
-      "Setup complexity varies by client",
-      "Some features may depend on client capabilities"
+      "Documentation quality varies by library; niche packages may be thin or missing",
+      "Fetched docs consume context — ask for the specific topic, not the whole library",
+      "An API key raises rate limits; heavy team use may need a plan"
     ],
     "zh": [
-      "需要 MCP 兼容客户端（Claude、Cursor 等）",
-      "设置复杂度因客户端而异",
-      "部分功能可能依赖于客户端能力"
+      "各库文档质量不一，小众包可能内容薄或缺失",
+      "拉取的文档占上下文，应指定主题而非整库",
+      "API 密钥可提高限额，团队重度使用可能需要付费计划"
     ],
     "ja": [
-      "MCP互換クライアント（Claude、Cursorなど）が必要",
-      "セットアップの複雑さはクライアントによって異なる",
-      "一部の機能はクライアントの機能に依存する場合がある"
+      "ライブラリごとに品質差があり、ニッチなものは薄い場合も",
+      "取得ドキュメントは文脈を消費するため、テーマ指定が重要",
+      "APIキーで制限緩和、チーム利用では有料プランが必要な場合も"
     ],
     "es": [
-      "Requiere un cliente compatible con MCP (Claude, Cursor, etc.)",
-      "La complejidad de configuración varía según el cliente",
-      "Algunas funciones pueden depender de las capacidades del cliente"
+      "La calidad varía por librería; paquetes nicho pueden faltar",
+      "La documentación consume contexto: pide el tema concreto",
+      "La clave API sube límites; uso intenso en equipo puede requerir plan"
     ],
     "fr": [
-      "Nécessite un client compatible MCP (Claude, Cursor, etc.)",
-      "La complexité de configuration varie selon le client",
-      "Certaines fonctionnalités peuvent dépendre des capacités du client"
+      "Qualité variable selon la bibliothèque ; les paquets de niche peuvent manquer",
+      "La documentation consomme du contexte : demandez le sujet précis",
+      "La clé API relève les limites ; un usage d'équipe peut exiger un plan"
     ]
   },
   "pricing": {
@@ -63,42 +68,47 @@
     }
   },
   "verdict": {
-    "en": "Context7 brings developer capabilities to the MCP ecosystem. Its GitHub popularity reflects community trust, and the standardized protocol ensures broad compatibility across AI clients.",
-    "zh": "Context7 将 开发 能力带入 MCP 生态。其 GitHub 受欢迎程度反映了社区信任，标准化的协议确保了跨 AI 客户端的广泛兼容性。",
-    "ja": "Context7 は開発機能をMCPエコシステムにもたらします。GitHubでの人気はコミュニティの信頼を反映しており、標準化されたプロトコルによりAIクライアント間の広範な互換性を確保しています。",
-    "es": "Context7 aporta capacidades de developer al ecosistema MCP. Su popularidad en GitHub refleja la confianza de la comunidad, y el protocolo estandarizado garantiza una amplia compatibilidad entre clientes de IA.",
-    "fr": "Context7 apporte des capacités developer à l'écosystème MCP. Sa popularité GitHub reflète la confiance de la communauté, et le protocole standardisé garantit une large compatibilité entre les clients IA."
+    "en": "One of the highest-leverage additions to a coding agent: it replaces hallucinated or outdated API usage with the actual current docs. Make 'use context7' a habit in prompts for any library that moves fast, and scope requests to the feature you are building.",
+    "zh": "给编程智能体加杠杆最高的一件套：用真实最新文档替代幻觉或过时的 API 用法。对迭代快的库，养成提示词里加「use context7」的习惯，并把请求限定在你要做的功能上。",
+    "ja": "コーディングエージェントへの追加で最も効くものの一つ。変化の速いライブラリでは「use context7」を習慣にし、範囲を機能単位に絞るのがコツです。",
+    "es": "Una de las mejoras con más palanca para un agente de código: docs reales y actuales en vez de API alucinadas. Haz hábito el «use context7» en librerías que cambian rápido.",
+    "fr": "L'un des ajouts les plus rentables pour un agent de code : la vraie documentation à jour plutôt que des API hallucinées. Prenez l'habitude du « use context7 » sur les bibliothèques qui bougent vite."
   },
   "useCases": {
     "en": [
-      "Integrating developer capabilities into AI agent workflows",
-      "Building custom AI-powered tools with Context7",
-      "Enhancing AI agent functionality with standardized MCP access"
+      "Use a framework's current API instead of last year's",
+      "Check migration guides when upgrading a dependency",
+      "Get correct configuration examples for a new library",
+      "Verify a method signature before writing code against it"
     ],
     "zh": [
-      "将 开发 能力集成到 AI 智能体工作流",
-      "使用 Context7 构建自定义 AI 驱动工具",
-      "通过标准化 MCP 接入增强 AI 智能体功能"
+      "用框架当前 API，而不是去年的",
+      "升级依赖时查迁移指南",
+      "获取新库的正确配置示例",
+      "写代码前核对方法签名"
     ],
     "ja": [
-      "開発機能をAIエージェントワークフローに統合",
-      "Context7を使用したカスタムAI駆動ツールの構築",
-      "標準化されたMCPアクセスによるAIエージェント機能の強化"
+      "昨年のではなく現在のフレームワークAPIを使う",
+      "依存関係アップグレード時の移行ガイド確認",
+      "新ライブラリの正しい設定例の取得",
+      "コードを書く前にメソッド署名を確認"
     ],
     "es": [
-      "Integrando capacidades de developer en flujos de trabajo de agentes de IA",
-      "Construyendo herramientas personalizadas impulsadas por IA con Context7",
-      "Mejorando la funcionalidad de agentes de IA con acceso MCP estandarizado"
+      "Usar la API actual del framework, no la del año pasado",
+      "Consultar guías de migración al actualizar",
+      "Ejemplos de configuración correctos de una librería nueva",
+      "Verificar una firma antes de programar contra ella"
     ],
     "fr": [
-      "Intégration des capacités developer dans les flux de travail des agents IA",
-      "Construction d'outils personnalisés pilotés par l'IA avec Context7",
-      "Amélioration des fonctionnalités des agents IA avec un accès MCP standardisé"
+      "Utiliser l'API actuelle du framework, pas celle de l'an dernier",
+      "Consulter les guides de migration lors d'une mise à jour",
+      "Exemples de configuration corrects pour une nouvelle bibliothèque",
+      "Vérifier une signature avant de coder"
     ]
   },
   "meta": {
-    "lastVerified": "2026-08-11",
-    "verdictDate": "2026-08-11",
+    "lastVerified": "2026-12-26",
+    "verdictDate": "2026-12-26",
     "pricingVerified": "2026-08-11"
   }
 }
