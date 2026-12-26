@@ -1,0 +1,267 @@
+{
+  "features": {
+    "en": [
+      "Upload a recording or paste a link from Google Drive, OneDrive, YouTube, TikTok, Instagram, Twitch, Spotify or Apple Podcasts and get a timestamped transcript",
+      "AI notes shaped to the format — hooks for short-form, show notes for podcasts, decisions for meetings, study notes for classes",
+      "Ask the transcript anything: answers stay grounded in the transcript and cite the exact timestamp",
+      "Speaker labels (diarization) keep every voice on its own line, including interruptions and cross-talk",
+      "99 languages in and out; translate the transcript on export",
+      "Export to TXT, Markdown, DOCX, PDF, SRT, VTT and JSON with timestamps preserved",
+      "Pay as you go from $0.85 an hour, 60 free minutes, credits never expire, no subscription",
+      "Recordings are deleted after about 30 days by default; you can delete a transcript or your whole account",
+      "Explicit data map: speech-to-text via ElevenLabs, Deepgram or OpenAI; analysis via Anthropic or OpenAI; EU storage for EEA/UK/Swiss accounts"
+    ],
+    "zh": [
+      "上传录音，或粘贴来自 Google Drive、OneDrive、YouTube、TikTok、Instagram、Twitch、Spotify、Apple Podcasts 的链接，得到带时间戳的转写",
+      "按内容形态生成的 AI 笔记——短视频的钩子、播客的节目单、会议的决议、课堂的学习笔记",
+      "可以向转写内容提问：回答只依据转写，并给出精确的时间戳",
+      "说话人分离让每个声音独占一行，包括插话和交叉发言",
+      "99 种语言输入与输出；导出时可翻译转写",
+      "导出 TXT、Markdown、DOCX、PDF、SRT、VTT、JSON，时间戳全部保留",
+      "按小时付费，0.85 美元/小时起，60 分钟免费，积分永不过期，无订阅",
+      "录音默认约 30 天后删除；可以删除单条转写或整个账户",
+      "数据流向写明：语音转文字走 ElevenLabs、Deepgram 或 OpenAI；分析走 Anthropic 或 OpenAI；欧洲经济区/英国/瑞士账户默认存欧盟"
+    ],
+    "ja": [
+      "録音をアップロードするか、Google Drive、OneDrive、YouTube、TikTok、Instagram、Twitch、Spotify、Apple Podcasts のリンクを貼ると、タイムスタンプ付きの文字起こしが得られる",
+      "形式に合わせたAIノート——ショート動画のフック、ポッドキャストの番組メモ、会議の決定事項、授業の学習ノート",
+      "文字起こしに質問できる：回答は文字起こしに基づき、正確なタイムスタンプを引用する",
+      "話者分離で各声が1行に保たれ、割り込みや重複発話にも対応",
+      "99言語の入力と出力。書き出し時に文字起こしを翻訳可能",
+      "TXT、Markdown、DOCX、PDF、SRT、VTT、JSONに書き出し、タイムスタンプを保持",
+      "1時間0.85ドルからの従量課金、60分無料、クレジットは失効せず、サブスクなし",
+      "録音は既定で約30日後に削除。文字起こし1件またはアカウント全体を削除できる",
+      "データの流れを明示：音声認識はElevenLabs、Deepgram、OpenAI。分析はAnthropicまたはOpenAI。EEA・英国・スイスのアカウントは既定でEU保存"
+    ],
+    "es": [
+      "Sube una grabación o pega un enlace de Google Drive, OneDrive, YouTube, TikTok, Instagram, Twitch, Spotify o Apple Podcasts y obtén una transcripción con marcas de tiempo",
+      "Notas con IA según el formato: ganchos para formato corto, notas del programa para pódcasts, decisiones para reuniones, apuntes para clases",
+      "Pregunta a la transcripción lo que quieras: las respuestas se basan en el texto y citan la marca de tiempo exacta",
+      "Etiquetas de hablante (diarización) que mantienen cada voz en su línea, incluidas interrupciones y voces cruzadas",
+      "99 idiomas de entrada y salida; traduce la transcripción al exportar",
+      "Exporta a TXT, Markdown, DOCX, PDF, SRT, VTT y JSON conservando las marcas de tiempo",
+      "Pago por uso desde 0,85 US$ la hora, 60 minutos gratis, los créditos no caducan, sin suscripción",
+      "Las grabaciones se borran tras unos 30 días por defecto; puedes borrar una transcripción o toda tu cuenta",
+      "Mapa de datos explícito: voz a texto con ElevenLabs, Deepgram u OpenAI; análisis con Anthropic u OpenAI; almacenamiento en la UE para cuentas de EEE/Reino Unido/Suiza"
+    ],
+    "fr": [
+      "Téléversez un enregistrement ou collez un lien Google Drive, OneDrive, YouTube, TikTok, Instagram, Twitch, Spotify ou Apple Podcasts pour obtenir une transcription horodatée",
+      "Notes IA adaptées au format : accroches pour le format court, notes d'émission pour les podcasts, décisions pour les réunions, fiches pour les cours",
+      "Posez n'importe quelle question à la transcription : les réponses s'appuient sur le texte et citent l'horodatage exact",
+      "Étiquettes de locuteur (diarisation) qui gardent chaque voix sur sa ligne, interruptions et chevauchements compris",
+      "99 langues en entrée et en sortie ; traduisez la transcription à l'export",
+      "Exportez en TXT, Markdown, DOCX, PDF, SRT, VTT et JSON en conservant les horodatages",
+      "Paiement à l'usage dès 0,85 $ l'heure, 60 minutes gratuites, les crédits n'expirent jamais, sans abonnement",
+      "Les enregistrements sont supprimés après environ 30 jours par défaut ; vous pouvez supprimer une transcription ou tout votre compte",
+      "Carte des données explicite : reconnaissance vocale via ElevenLabs, Deepgram ou OpenAI ; analyse via Anthropic ou OpenAI ; stockage en UE pour les comptes EEE/Royaume-Uni/Suisse"
+    ]
+  },
+  "pricing": {
+    "free": {
+      "en": "60 minutes of transcription free to start, no card required",
+      "zh": "开始即送 60 分钟免费转写，无需绑卡",
+      "ja": "最初の60分の文字起こしが無料、カード登録不要",
+      "es": "60 minutos de transcripción gratis para empezar, sin tarjeta",
+      "fr": "60 minutes de transcription gratuites pour commencer, sans carte"
+    },
+    "paid": {
+      "en": "Pay as you go from $0.85 per hour, charged only when you use it — credits never expire, there is nothing to cancel. Buying any credit pack unlocks speaker labels and bulk upload permanently",
+      "zh": "按小时付费，0.85 美元/小时起，用多少付多少——积分永不过期，没有可取消的订阅。购买任意积分包即永久解锁说话人标签与批量上传",
+      "ja": "1時間0.85ドルからの従量課金で、使った分だけ。クレジットは失効せず、解約するものはありません。クレジットパックを1つ買えば話者ラベルと一括アップロードが永久に解放",
+      "es": "Pago por uso desde 0,85 US$ la hora, solo cuando lo usas — los créditos no caducan y no hay nada que cancelar. Comprar cualquier paquete desbloquea las etiquetas de hablante y la subida por lotes para siempre",
+      "fr": "Paiement à l'usage dès 0,85 $ l'heure, facturé seulement quand vous l'utilisez — les crédits n'expirent jamais et il n'y a rien à résilier. Tout paquet de crédits débloque définitivement les locuteurs et le téléversement par lot"
+    },
+    "note": {
+      "en": "No subscription and no monthly cap; unused credits are refundable within 30 days of purchase",
+      "zh": "没有订阅也没有月度上限；未使用的积分在购买后 30 天内可退",
+      "ja": "サブスクも月間上限もなし。未使用クレジットは購入後30日以内に返金可能",
+      "es": "Sin suscripción ni límite mensual; los créditos no usados son reembolsables en los 30 días posteriores a la compra",
+      "fr": "Sans abonnement ni plafond mensuel ; les crédits inutilisés sont remboursables dans les 30 jours suivant l'achat"
+    }
+  },
+  "useCases": {
+    "en": [
+      "Podcasters turning a backlog of episodes into show notes and quotes",
+      "Journalists and researchers searching hours of interviews for the exact moment",
+      "Students transcribing lectures into study notes",
+      "Teams keeping searchable minutes of meetings without paying a monthly fee"
+    ],
+    "zh": [
+      "播客把积压的节目批量转成节目单和引语",
+      "记者与研究者从数小时访谈里定位到确切时刻",
+      "学生把课堂录音转成学习笔记",
+      "团队留存可检索的会议记录，又不想付月度订阅"
+    ],
+    "ja": [
+      "ポッドキャストのエピソードを番組メモや引用に変えたい人",
+      "数時間のインタビューから正確な箇所を探したい記者や研究者",
+      "講義を録音して学習ノートにしたい学生",
+      "月額を払わずに検索可能な議事録を残したいチーム"
+    ],
+    "es": [
+      "Podcasters que convierten un archivo de episodios en notas y citas",
+      "Periodistas e investigadores que buscan el momento exacto en horas de entrevistas",
+      "Estudiantes que pasan sus clases a apuntes",
+      "Equipos que guardan actas buscables sin pagar una cuota mensual"
+    ],
+    "fr": [
+      "Podcasteurs qui transforment un stock d'épisodes en notes et citations",
+      "Journalistes et chercheurs qui cherchent le moment exact dans des heures d'entretiens",
+      "Étudiants qui transforment leurs cours en fiches",
+      "Équipes qui gardent des comptes rendus consultables sans abonnement mensuel"
+    ]
+  },
+  "pros": {
+    "en": [
+      "Pay-as-you-go with credits that never expire — no subscription to cancel",
+      "The data flow is spelled out provider by provider, including which speech-to-text and analysis providers are used and where data is stored",
+      "Explicit privacy posture: no training on your audio, recordings deleted after about 30 days, self-service deletion",
+      "Real free tier (60 minutes) and per-format AI notes rather than one generic summary"
+    ],
+    "zh": [
+      "按小时付费且积分永不过期——没有需要取消的订阅",
+      "数据流向逐家写明，包括用哪家语音识别与分析服务商、数据存在哪里",
+      "隐私立场明确：不用你的音频训练、录音约 30 天后删除、支持自助删除",
+      "免费档是真的（60 分钟），AI 笔记按内容形态生成而不是一段通用摘要"
+    ],
+    "ja": [
+      "クレジットが失効しない従量課金——解約するサブスクがない",
+      "データの流れを提供者ごとに明記し、どの音声認識・分析プロバイダーを使い、データをどこに保存するかまで書かれている",
+      "プライバシーの姿勢が明確：音声を訓練に使わず、録音は約30日後に削除、セルフサービスで削除可能",
+      "無料枠が実質的（60分）で、汎用の要約ではなく形式に合わせたAIノート"
+    ],
+    "es": [
+      "Pago por uso con créditos que no caducan — sin suscripción que cancelar",
+      "El flujo de datos se detalla proveedor por proveedor, incluidos los de voz a texto y análisis y dónde se almacena",
+      "Postura de privacidad explícita: sin entrenar con tu audio, grabaciones borradas tras unos 30 días y borrado por cuenta propia",
+      "Plan gratuito real (60 minutos) y notas con IA según el formato, no un resumen genérico"
+    ],
+    "fr": [
+      "Paiement à l'usage avec des crédits qui n'expirent jamais — aucun abonnement à résilier",
+      "Le flux de données est détaillé fournisseur par fournisseur, y compris ceux de reconnaissance vocale et d'analyse et le lieu de stockage",
+      "Position de confidentialité explicite : pas d'entraînement sur votre audio, enregistrements supprimés après environ 30 jours, suppression en libre-service",
+      "Offre gratuite réelle (60 minutes) et notes IA adaptées au format plutôt qu'un résumé générique"
+    ]
+  },
+  "cons": {
+    "en": [
+      "An account is required even for the free minutes",
+      "No SOC 2 or HIPAA claim — if you need a certification or a signed agreement, ask before uploading",
+      "Transcript text and account details are stored in the US even for some EU accounts (only the recordings default to EU storage)",
+      "No API or mobile app; it is a web tool"
+    ],
+    "zh": [
+      "即使免费额度也需要注册账号",
+      "不提供 SOC 2 或 HIPAA 合规声明——需要认证或签署协议的话，上传前先问",
+      "即使部分欧洲账户，转写文本与账户信息也存在美国（只有录音默认存欧盟）",
+      "没有 API，也没有移动端应用，只有网页版"
+    ],
+    "ja": [
+      "無料分でもアカウントが必要",
+      "SOC 2やHIPAAの準拠を主張していない——認証や署名が必要なら、アップロード前に問い合わせる",
+      "一部の欧州アカウントでも文字起こしテキストとアカウント情報は米国に保存（録音のみ既定でEU）",
+      "APIもモバイルアプリもなく、ウェブツールのみ"
+    ],
+    "es": [
+      "Se requiere cuenta incluso para los minutos gratuitos",
+      "No declara SOC 2 ni HIPAA — si necesitas certificación o un acuerdo firmado, pregunta antes de subir",
+      "El texto de la transcripción y los datos de cuenta se guardan en EE. UU. incluso en algunas cuentas europeas (solo las grabaciones van por defecto a la UE)",
+      "Sin API ni app móvil; es una herramienta web"
+    ],
+    "fr": [
+      "Un compte est requis même pour les minutes gratuites",
+      "Aucune certification SOC 2 ou HIPAA — si vous avez besoin d'une certification ou d'un accord signé, demandez avant de téléverser",
+      "Le texte transcrit et les données de compte sont stockés aux États-Unis même pour certains comptes européens (seuls les enregistrements vont en UE par défaut)",
+      "Pas d'API ni d'app mobile ; c'est un outil web"
+    ]
+  },
+  "latestUpdate": {
+    "en": "Verified 2026-12-26: 60 free minutes, pay-as-you-go from $0.85/hour, credits never expire; data-flow page lists ElevenLabs/Deepgram/OpenAI for speech-to-text and Anthropic/OpenAI for analysis",
+    "zh": "2026-12-26 实测：60 分钟免费，按小时付费 0.85 美元/小时起，积分永不过期；数据流向页列出语音识别用 ElevenLabs/Deepgram/OpenAI，分析用 Anthropic/OpenAI",
+    "ja": "2026-12-26 確認：無料60分、1時間0.85ドルからの従量課金、クレジット失効なし。データフローページで音声認識はElevenLabs/Deepgram/OpenAI、分析はAnthropic/OpenAIと明記",
+    "es": "Verificado el 26-12-2026: 60 minutos gratis, pago por uso desde 0,85 US$/hora, los créditos no caducan; la página de flujo de datos indica ElevenLabs/Deepgram/OpenAI para voz a texto y Anthropic/OpenAI para análisis",
+    "fr": "Vérifié le 26-12-2026 : 60 minutes gratuites, paiement à l'usage dès 0,85 $/h, crédits sans expiration ; la page de flux de données indique ElevenLabs/Deepgram/OpenAI pour la reconnaissance vocale et Anthropic/OpenAI pour l'analyse"
+  },
+  "verdict": {
+    "badge": "Recommended",
+    "headline": {
+      "en": "Transcription that charges for what you actually use",
+      "zh": "按实际用量收费的语音转文字",
+      "ja": "実際に使った分だけ課金する文字起こし",
+      "es": "Transcripción que cobra solo por lo que usas",
+      "fr": "Une transcription qui facture seulement ce que vous utilisez"
+    },
+    "body": {
+      "en": "Pepys takes the subscription out of transcription and replaces it with credits that never expire, plus a privacy page that names every provider in the chain — speech-to-text goes to ElevenLabs, Deepgram or OpenAI, analysis to Anthropic or OpenAI, and the policy states plainly that your audio is not used for training. The per-format AI notes (hooks for short-form, show notes for podcasts, decisions for meetings) are more useful than a generic summary, and the transcript chat cites exact timestamps rather than paraphrasing. What keeps it from the top: it requires an account even for the free minutes, makes no SOC 2 or HIPAA claim, and stores transcript text in the US even for some EU accounts. Recommended for anyone with a backlog of recordings who dislikes monthly bills.",
+      "zh": "Pepys 把订阅从语音转文字里拿掉了，换成永不过期的积分，还配了一页写清每一家服务商的隐私说明——语音识别走 ElevenLabs、Deepgram 或 OpenAI，分析走 Anthropic 或 OpenAI，并明确写了不用你的音频做训练。按内容形态生成的 AI 笔记（短视频钩子、播客节目单、会议决议）比通用摘要实用，转写问答也会给出精确时间戳而不是泛泛转述。还没到顶的原因：免费额度也要注册账号、不提供 SOC 2 或 HIPAA 声明、部分欧洲账户的转写文本仍存在美国。如果你有一堆积压录音又不想付月费，这是推荐选项。",
+      "ja": "Pepysは文字起こしからサブスクを外し、失効しないクレジットに置き換えました。プライバシーページはチェーンの全プロバイダーを名指し——音声認識はElevenLabs、Deepgram、OpenAI、分析はAnthropicまたはOpenAI、そして音声を訓練に使わないと明記。形式別のAIノート（ショート動画のフック、ポッドキャストの番組メモ、会議の決定）は汎用の要約より実用的で、文字起こしへの質問は正確なタイムスタンプを引用します。頂点に届かない理由は、無料分でもアカウントが必要、SOC 2やHIPAAの主張がない、一部の欧州アカウントでも文字起こしテキストが米国に保存されること。録音が溜まっていて月額を嫌う人におすすめです。",
+      "es": "Pepys quita la suscripción de la transcripción y la cambia por créditos que no caducan, y añade una página de privacidad que nombra a cada proveedor de la cadena — voz a texto con ElevenLabs, Deepgram u OpenAI; análisis con Anthropic u OpenAI — y dice claramente que tu audio no se usa para entrenar. Las notas con IA por formato (ganchos, notas de programa, decisiones) son más útiles que un resumen genérico, y el chat cita marcas de tiempo exactas en lugar de parafrasear. Lo que lo deja fuera del podio: pide cuenta incluso para los minutos gratis, no declara SOC 2 ni HIPAA, y guarda el texto de la transcripción en EE. UU. incluso en algunas cuentas europeas. Recomendado para quien tiene un archivo de grabaciones y no quiere facturas mensuales.",
+      "fr": "Pepys retire l'abonnement de la transcription et le remplace par des crédits qui n'expirent jamais, avec une page de confidentialité qui nomme chaque fournisseur de la chaîne — reconnaissance vocale via ElevenLabs, Deepgram ou OpenAI, analyse via Anthropic ou OpenAI — et indique clairement que votre audio ne sert pas à l'entraînement. Les notes IA par format (accroches, notes d'émission, décisions) sont plus utiles qu'un résumé générique, et le chat cite des horodatages exacts plutôt que de paraphraser. Ce qui l'empêche d'être au sommet : un compte est requis même pour les minutes gratuites, aucune certification SOC 2 ou HIPAA, et le texte transcrit reste stocké aux États-Unis même pour certains comptes européens. Recommandé pour qui a un stock d'enregistrements et refuse les factures mensuelles."
+    },
+    "bestFor": {
+      "en": [
+        "Podcasters and creators with a recording backlog",
+        "Journalists and researchers working from interviews",
+        "Anyone who wants transcription without a subscription"
+      ],
+      "zh": [
+        "有积压录音的播客与创作者",
+        "依赖访谈材料的记者与研究者",
+        "不想订阅、只想按量付费的转写需求"
+      ],
+      "ja": [
+        "録音が溜まっているポッドキャスターやクリエイター",
+        "インタビューを扱う記者や研究者",
+        "サブスクなしで文字起こしをしたい人"
+      ],
+      "es": [
+        "Podcasters y creadores con un archivo de grabaciones",
+        "Periodistas e investigadores que trabajan con entrevistas",
+        "Quien quiere transcripción sin suscripción"
+      ],
+      "fr": [
+        "Podcasteurs et créateurs avec un stock d'enregistrements",
+        "Journalistes et chercheurs travaillant sur des entretiens",
+        "Ceux qui veulent de la transcription sans abonnement"
+      ]
+    },
+    "considerAlternatives": {
+      "en": [
+        "You need HIPAA or SOC 2 compliance (→ a certified provider)",
+        "You want an API or mobile app",
+        "You need real-time transcription in meetings (→ Trippi or a meeting tool)"
+      ],
+      "zh": [
+        "需要 HIPAA 或 SOC 2 合规（→ 有认证的服务商）",
+        "需要 API 或移动端应用",
+        "需要会议实时转写（→ Trippi 或其他会议工具）"
+      ],
+      "ja": [
+        "HIPAAやSOC 2の準拠が必要（→ 認証取得済みの事業者）",
+        "APIやモバイルアプリが必要",
+        "会議でのリアルタイム文字起こしが必要（→ Trippiや会議ツール）"
+      ],
+      "es": [
+        "Necesitas cumplimiento HIPAA o SOC 2 (→ un proveedor certificado)",
+        "Quieres una API o una app móvil",
+        "Necesitas transcripción en tiempo real en reuniones (→ Trippi u otra herramienta)"
+      ],
+      "fr": [
+        "Vous avez besoin d'une conformité HIPAA ou SOC 2 (→ un fournisseur certifié)",
+        "Vous voulez une API ou une app mobile",
+        "Vous avez besoin de transcription en direct en réunion (→ Trippi ou un outil de réunion)"
+      ]
+    }
+  },
+  "meta": {
+    "lastVerified": "2026-12-26",
+    "verdictDate": "2026-12-26",
+    "pricingVerified": "2026-12-26",
+    "pricingUrl": "https://pepys.co/security"
+  },
+  "pricingInfo": {
+    "model": "freemium",
+    "fromPrice": "$0.85",
+    "url": "https://pepys.co/security"
+  }
+}

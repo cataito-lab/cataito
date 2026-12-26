@@ -1,0 +1,277 @@
+{
+  "features": {
+    "en": [
+      "Describe the business in chat and Uvilno picks a concept, palette, type pairing and signature moment, then builds page by page in a live preview you can scroll, resize and click through",
+      "Refine by chat with short instructions like “darker hero” or “add Google login”, then publish a saved version",
+      "Built-in managed database, visitor sign-in (Google, Discord, GitHub, email) and Stripe Checkout in test mode",
+      "Multi-file source stays organized across saved versions: pages, styles and shared state remain editable",
+      "Connect GitHub once, import a supported frontend, refine it by chat and push source changes after unlocking the project",
+      "Wire links companion web, mobile and desktop projects to the same records and user pool",
+      "Accessibility is built into the pipeline: semantic landmarks, visible focus, keyboard navigation, a skip link and labeled forms",
+      "Checked before you see it — HTML structure, linked assets and selected brand settings are validated before saving",
+      "Unlock the organized project source and move it to any compatible host, or publish a hosted version inside Uvilno"
+    ],
+    "zh": [
+      "在聊天里描述业务，Uvilno 先定概念、配色、字体搭配和一个标志性时刻，再在可滚动、可缩放、可点击的实时预览里逐页搭建",
+      "用「hero 再暗一点」「加 Google 登录」这样的短指令继续改，然后发布一个已保存的版本",
+      "内置托管数据库、访客登录（Google、Discord、GitHub、邮箱）与 Stripe 测试版 Checkout",
+      "多文件源码按版本保持有序：页面、样式与共享状态都还能编辑",
+      "连接一次 GitHub，导入支持的前端，用聊天修改，解锁项目后推送源码变更",
+      "Wire 把网页、移动端与桌面端项目连到同一份数据和同一个用户池",
+      "可访问性内建在流程里：语义化地标、可见焦点、键盘导航、跳转链接和带标签的表单",
+      "保存前会校验——HTML 结构、链接资源与所选品牌设置都会检查",
+      "解锁整理好的项目源码后可迁移到任何兼容主机，也可以直接在 Uvilno 内发布托管版本"
+    ],
+    "ja": [
+      "チャットで事業内容を説明すると、コンセプト・配色・フォントの組み合わせ・印象的な演出を決め、スクロール・リサイズ・クリックできるライブプレビューでページごとに構築します",
+      "「ヒーローをもっと暗く」「Googleログインを追加」のような短い指示で修正し、保存済みのバージョンを公開",
+      "マネージドデータベース、訪問者ログイン（Google、Discord、GitHub、メール）、Stripeのテスト版Checkoutを内蔵",
+      "マルチファイルのソースは保存バージョンをまたいで整理され、ページ・スタイル・共有状態を編集可能",
+      "GitHubを一度接続し、対応するフロントエンドを取り込んでチャットで修正、プロジェクトを解放後にソースをプッシュ",
+      "Wireはウェブ・モバイル・デスクトップのプロジェクトを同じレコードとユーザープールに接続",
+      "アクセシビリティはパイプラインに内蔵：セマンティックなランドマーク、可視フォーカス、キーボード操作、スキップリンク、ラベル付きフォーム",
+      "表示前にチェック：HTML構造、リンク先アセット、選択したブランド設定を検証",
+      "整理されたプロジェクトソースを解放して互換ホストへ移すか、Uvilno内でホスト版を公開"
+    ],
+    "es": [
+      "Describe el negocio en el chat y Uvilno elige concepto, paleta, pareja tipográfica y un momento distintivo, y luego construye página a página en una vista previa en vivo que puedes recorrer, redimensionar y clicar",
+      "Refina por chat con instrucciones cortas como «hero más oscuro» o «añade inicio con Google», y publica una versión guardada",
+      "Base de datos gestionada, inicio de sesión de visitantes (Google, Discord, GitHub, email) y Stripe Checkout en modo de prueba integrados",
+      "El código fuente multiarchivo se mantiene ordenado entre versiones: páginas, estilos y estado compartido siguen editables",
+      "Conecta GitHub una vez, importa un frontend compatible, refínalo por chat y empuja los cambios tras desbloquear el proyecto",
+      "Wire enlaza proyectos web, móvil y escritorio a los mismos registros y al mismo grupo de usuarios",
+      "La accesibilidad viene en el pipeline: landmarks semánticos, foco visible, navegación por teclado, enlace de salto y formularios etiquetados",
+      "Se comprueba antes de que lo veas: estructura HTML, activos enlazados y ajustes de marca seleccionados",
+      "Desbloquea el código del proyecto y muévelo a cualquier host compatible, o publica una versión alojada dentro de Uvilno"
+    ],
+    "fr": [
+      "Décrivez l'activité dans le chat : Uvilno choisit un concept, une palette, une paire typographique et un moment signature, puis construit page par page dans un aperçu en direct que vous pouvez faire défiler, redimensionner et cliquer",
+      "Affinez par chat avec des consignes courtes comme « hero plus sombre » ou « ajoute la connexion Google », puis publiez une version enregistrée",
+      "Base de données managée, connexion des visiteurs (Google, Discord, GitHub, e-mail) et Stripe Checkout en mode test intégrés",
+      "Le code source multi-fichiers reste organisé entre les versions : pages, styles et état partagé restent modifiables",
+      "Connectez GitHub une fois, importez un frontend compatible, affinez par chat et poussez les changements après avoir débloqué le projet",
+      "Wire relie les projets web, mobile et bureau aux mêmes enregistrements et au même groupe d'utilisateurs",
+      "L'accessibilité est intégrée au pipeline : repères sémantiques, focus visible, navigation clavier, lien d'évitement et formulaires étiquetés",
+      "Vérifié avant que vous le voyiez : structure HTML, actifs liés et réglages de marque sélectionnés",
+      "Débloquez le code organisé du projet et déplacez-le vers un hôte compatible, ou publiez une version hébergée dans Uvilno"
+    ]
+  },
+  "pricing": {
+    "free": {
+      "en": "Free to start, no card: 3 saved projects, preview on desktop and mobile, and a 7-day shareable preview link",
+      "zh": "免费起步，无需绑卡：3 个已保存项目、桌面与手机预览、7 天可分享的预览链接",
+      "ja": "無料で開始、カード不要：保存プロジェクト3件、デスクトップとモバイルのプレビュー、7日間の共有プレビューリンク",
+      "es": "Gratis para empezar, sin tarjeta: 3 proyectos guardados, vista previa en escritorio y móvil y enlace compartible de 7 días",
+      "fr": "Gratuit pour commencer, sans carte : 3 projets enregistrés, aperçu bureau et mobile, lien de partage valable 7 jours"
+    },
+    "paid": {
+      "en": "Plus $10/month (2 source unlocks, 2 hosted sites), Pro $20/month (20 unlocks, 5 hosted sites), Ultra $60/month (unlimited unlocks, 15 hosted sites). Plans renew until canceled",
+      "zh": "Plus 10 美元/月（2 次源码解锁、2 个托管站点），Pro 20 美元/月（20 次解锁、5 个托管站点），Ultra 60 美元/月（无限解锁、15 个托管站点）。到期自动续费，可随时取消",
+      "ja": "Plus 月10ドル（ソース解放2回、ホスト2サイト）、Pro 月20ドル（20回、5サイト）、Ultra 月60ドル（無制限、15サイト）。解約するまで自動更新",
+      "es": "Plus 10 US$/mes (2 desbloqueos de código, 2 sitios alojados), Pro 20 US$/mes (20, 5 sitios), Ultra 60 US$/mes (ilimitados, 15 sitios). Renuevan hasta cancelar",
+      "fr": "Plus 10 $/mois (2 déblocages de code, 2 sites hébergés), Pro 20 $/mois (20, 5 sites), Ultra 60 $/mois (illimités, 15 sites). Renouvellement jusqu'à résiliation"
+    },
+    "note": {
+      "en": "New monthly purchases are currently paused — you can still start on Free",
+      "zh": "新的月度购买目前暂停——仍可从免费版开始使用",
+      "ja": "月額の新規購入は現在停止中——無料版からは開始できます",
+      "es": "Las nuevas compras mensuales están pausadas por ahora; aún puedes empezar con el plan gratuito",
+      "fr": "Les nouveaux achats mensuels sont actuellement suspendus — vous pouvez toujours commencer en gratuit"
+    }
+  },
+  "useCases": {
+    "en": [
+      "Founders validating an idea with a real site in an afternoon rather than a wireframe",
+      "Agencies building client sites and taking the source out afterwards",
+      "Developers who want AI to scaffold a Next-style app with auth and Stripe already wired",
+      "Designers who prefer editing the generated code by hand once the direction is right"
+    ],
+    "zh": [
+      "创始人想用一个真实网站而不是线框图来验证想法",
+      "给客户做站、事后又想把源码拿走的代理商",
+      "想让 AI 先搭好带登录与 Stripe 的 Next 风格应用的开发者",
+      "方向定好之后更愿意手改生成代码的设计师"
+    ],
+    "ja": [
+      "ワイヤーフレームではなく実サイトでアイデアを検証したい創業者",
+      "クライアント向けサイトを作り、後でソースを持ち出したい代理店",
+      "認証とStripeを組み込み済みのNext風アプリをAIに下地作りさせたい開発者",
+      "方向性が決まったら生成コードを手で編集したいデザイナー"
+    ],
+    "es": [
+      "Fundadores que validan una idea con un sitio real en lugar de un wireframe",
+      "Agencias que construyen sitios para clientes y luego se llevan el código",
+      "Desarrolladores que quieren que la IA arme una app estilo Next con auth y Stripe ya conectados",
+      "Diseñadores que prefieren editar el código generado a mano una vez fijada la dirección"
+    ],
+    "fr": [
+      "Fondateurs qui valident une idée avec un vrai site plutôt qu'une maquette",
+      "Agences qui construisent des sites clients et récupèrent ensuite le code",
+      "Développeurs qui veulent que l'IA échafaude une app de style Next avec auth et Stripe déjà branchés",
+      "Designers qui préfèrent éditer le code généré à la main une fois la direction fixée"
+    ]
+  },
+  "pros": {
+    "en": [
+      "Source export is a first-class option — you are not locked into hosting with Uvilno",
+      "Accessibility is built into the generation pipeline rather than bolted on afterwards",
+      "Privacy policy is dated and names its processors (Supabase, Hetzner, Cloudflare, Brevo/Resend) and the AI context handling",
+      "Free tier is usable for real experimentation with no card"
+    ],
+    "zh": [
+      "源码导出是一等选项——不会被锁在 Uvilno 的托管里",
+      "可访问性是生成流程内建的，而不是事后补的",
+      "隐私政策有日期，并写明受托处理者（Supabase、Hetzner、Cloudflare、Brevo/Resend）以及 AI 上下文如何处理",
+      "免费档能真正用来试验，且不用绑卡"
+    ],
+    "ja": [
+      "ソースのエクスポートが標準機能——Uvilnoのホスティングに縛られない",
+      "アクセシビリティは後付けではなく生成パイプラインに内蔵",
+      "プライバシーポリシーに日付があり、処理委託先（Supabase、Hetzner、Cloudflare、Brevo/Resend）とAIコンテキストの扱いを明記",
+      "無料枠でカードなしに実用的な試作ができる"
+    ],
+    "es": [
+      "La exportación del código es una opción de primera clase: no quedas atrapado en el alojamiento de Uvilno",
+      "La accesibilidad viene integrada en el pipeline de generación, no añadida después",
+      "La política de privacidad está fechada y nombra a sus encargados (Supabase, Hetzner, Cloudflare, Brevo/Resend) y el tratamiento del contexto de IA",
+      "El plan gratuito sirve para experimentar de verdad sin tarjeta"
+    ],
+    "fr": [
+      "L'export du code source est une option de premier ordre — vous n'êtes pas enfermé dans l'hébergement Uvilno",
+      "L'accessibilité est intégrée au pipeline de génération plutôt qu'ajoutée après coup",
+      "La politique de confidentialité est datée et nomme ses sous-traitants (Supabase, Hetzner, Cloudflare, Brevo/Resend) et le traitement du contexte IA",
+      "L'offre gratuite permet de vraies expérimentations sans carte"
+    ]
+  },
+  "cons": {
+    "en": [
+      "New monthly purchases are currently paused, so paid tiers may not be available right now",
+      "Plans renew automatically until canceled; there is no one-off purchase",
+      "Plus and Pro carry a five-hour AI limit; Ultra removes it",
+      "Managed records, accounts and services need a separate migration if you leave for your own host",
+      "Stripe Checkout is still a test-mode workflow with signed fulfillment — verify callbacks before going live",
+      "The interface is English only for now"
+    ],
+    "zh": [
+      "新的月度购买目前暂停，付费档可能暂时无法购买",
+      "方案到期自动续费，没有一次性购买",
+      "Plus 和 Pro 有五小时 AI 使用上限，Ultra 取消该限制",
+      "如果迁到自己的主机，托管记录、账户与服务需要单独迁移",
+      "Stripe Checkout 仍是测试模式工作流并带签名履约——上线前要验证回调",
+      "界面目前只有英文"
+    ],
+    "ja": [
+      "月額の新規購入は現在停止中のため、有料プランが今は買えない可能性がある",
+      "プランは解約するまで自動更新、買い切りはない",
+      "PlusとProには5時間のAI利用上限があり、Ultraでは解除される",
+      "自前のホストへ移す場合、マネージドのレコード・アカウント・サービスは別途移行が必要",
+      "Stripe Checkoutは署名付きフルフィルメント付きのテストモードのままで、公開前にコールバックを検証する必要がある",
+      "インターフェースは現時点で英語のみ"
+    ],
+    "es": [
+      "Las nuevas compras mensuales están pausadas, así que los planes de pago pueden no estar disponibles ahora",
+      "Los planes se renuevan automáticamente hasta que se cancelan; no hay compra única",
+      "Plus y Pro tienen un límite de IA de cinco horas; Ultra lo elimina",
+      "Los registros, cuentas y servicios gestionados requieren una migración aparte si te vas a tu propio host",
+      "Stripe Checkout sigue siendo un flujo en modo de prueba con cumplimiento firmado: verifica los callbacks antes de publicar",
+      "La interfaz es solo en inglés por ahora"
+    ],
+    "fr": [
+      "Les nouveaux achats mensuels sont suspendus, donc les offres payantes peuvent ne pas être disponibles actuellement",
+      "Les offres se renouvellent automatiquement jusqu'à résiliation ; aucun achat unique",
+      "Plus et Pro ont une limite d'IA de cinq heures ; Ultra la supprime",
+      "Les enregistrements, comptes et services managés exigent une migration séparée si vous partez sur votre propre hébergeur",
+      "Stripe Checkout reste un flux en mode test avec traitement signé : vérifiez les callbacks avant la mise en production",
+      "L'interface est uniquement en anglais pour l'instant"
+    ]
+  },
+  "latestUpdate": {
+    "en": "Verified 2026-12-26: Free / Plus $10 / Pro $20 / Ultra $60 per month; new monthly purchases paused; privacy policy dated 14 November 2026",
+    "zh": "2026-12-26 实测：Free / Plus 10 美元 / Pro 20 美元 / Ultra 60 美元每月；新的月度购买已暂停；隐私政策更新于 2026-11-14",
+    "ja": "2026-12-26 確認：Free / Plus 10ドル / Pro 20ドル / Ultra 60ドル（月額）。新規月額購入は停止中。プライバシーポリシーは2026年11月14日付",
+    "es": "Verificado el 26-12-2026: Free / Plus 10 / Pro 20 / Ultra 60 US$ al mes; nuevas compras mensuales pausadas; política de privacidad fechada el 14 de noviembre de 2026",
+    "fr": "Vérifié le 26-12-2026 : Free / Plus 10 / Pro 20 / Ultra 60 $ par mois ; nouveaux achats mensuels suspendus ; politique de confidentialité datée du 14 novembre 2026"
+  },
+  "verdict": {
+    "badge": "Worth Trying",
+    "headline": {
+      "en": "An AI site builder that lets you take the code with you",
+      "zh": "一个允许你把代码带走的 AI 建站工具",
+      "ja": "コードを持ち出せるAIサイトビルダー",
+      "es": "Un generador de sitios con IA que te deja llevarte el código",
+      "fr": "Un générateur de sites IA qui vous laisse emporter le code"
+    },
+    "body": {
+      "en": "Most AI site builders treat the generated site as the product and the source as a hostage. Uvilno takes the opposite position: unlock the organized multi-file source and host it wherever you like, or publish inside Uvilno if that is easier. The generation itself is above the usual bar — it writes a design brief before code, builds accessibility in (semantic landmarks, keyboard navigation, labeled forms) and validates structure and linked assets before saving. Built-in auth, managed data and Stripe test Checkout mean a working prototype without wiring a backend. What holds the rating back: new monthly purchases are currently paused, Plus and Pro carry a five-hour AI limit, and leaving for your own host means migrating managed data separately. Worth trying for a fast, well-structured starting point you actually own.",
+      "zh": "多数 AI 建站工具把生成的网站当作产品、把源码当作人质。Uvilno 的立场相反：解锁整理好的多文件源码后可以托管到任何地方，嫌麻烦也可以直接在 Uvilno 内发布。生成质量高于一般水准——写代码之前先写设计简报，可访问性内建（语义地标、键盘导航、带标签表单），保存前校验 HTML 结构与链接资源。内置登录、托管数据与 Stripe 测试版 Checkout，意味着不用接后端就能跑起原型。压住评级的地方是：新的月度购买目前暂停、Plus 与 Pro 有五小时 AI 上限、迁到自己的主机需要单独迁移托管数据。如果你想要一个又快又真正归自己所有的起点，值得一试。",
+      "ja": "多くのAIサイトビルダーは生成したサイトを製品とし、ソースを人質にします。Uvilnoは逆で、整理されたマルチファイルのソースを解放して任意のホストに置けるか、面倒ならUvilno内で公開できます。生成の質は通常より上——コードの前にデザインブリーフを書き、アクセシビリティを内蔵し（セマンティックなランドマーク、キーボード操作、ラベル付きフォーム）、保存前にHTML構造とリンク先を検証します。認証、マネージドデータ、Stripeテスト版Checkoutが入っているので、バックエンドを組まずに動くプロトタイプが作れます。評価を抑える要因は、月額の新規購入が停止中、PlusとProに5時間のAI上限、自前ホストへ移る際にマネージドデータの別途移行が必要なこと。速くて構造の整った、自分が所有する出発点が欲しい人に試す価値あり。",
+      "es": "La mayoría de los generadores de sitios con IA tratan el sitio generado como el producto y el código como rehén. Uvilno adopta la posición contraria: desbloqueas el código multiarchivo ordenado y lo alojas donde quieras, o publicas dentro de Uvilno si te resulta más fácil. La generación está por encima de la media: escribe un brief de diseño antes del código, integra la accesibilidad (landmarks semánticos, navegación por teclado, formularios etiquetados) y valida estructura y activos antes de guardar. Con auth, datos gestionados y Stripe Checkout en modo de prueba, tienes un prototipo funcional sin montar backend. Lo que frena la nota: las nuevas compras mensuales están pausadas, Plus y Pro tienen un límite de cinco horas de IA, e irte a tu propio host implica migrar los datos gestionados aparte. Vale la pena si quieres un punto de partida rápido y bien estructurado que sea realmente tuyo.",
+      "fr": "La plupart des générateurs de sites IA traitent le site généré comme le produit et le code comme un otage. Uvilno prend la position inverse : débloquez le code multi-fichiers organisé et hébergez-le où vous voulez, ou publiez dans Uvilno si c'est plus simple. La génération est au-dessus de la moyenne : un brief de design avant le code, l'accessibilité intégrée (repères sémantiques, navigation clavier, formulaires étiquetés) et une validation de la structure et des actifs avant l'enregistrement. Auth, données managées et Stripe Checkout en mode test signifient un prototype fonctionnel sans backend. Ce qui limite la note : les nouveaux achats mensuels sont suspendus, Plus et Pro ont une limite d'IA de cinq heures, et partir sur votre propre hébergeur impose de migrer les données managées séparément. À essayer si vous voulez un point de départ rapide et bien structuré qui vous appartient vraiment."
+    },
+    "bestFor": {
+      "en": [
+        "Founders who need a real site to validate an idea",
+        "Agencies that want the source afterwards",
+        "Developers who want AI scaffolding with auth and Stripe"
+      ],
+      "zh": [
+        "需要用真实网站验证想法的创始人",
+        "想把源码一起带走的代理商",
+        "想让 AI 先搭好带登录与 Stripe 骨架的开发者"
+      ],
+      "ja": [
+        "アイデア検証に実サイトが必要な創業者",
+        "後でソースを持ち出したい代理店",
+        "認証とStripe付きの下地をAIに作らせたい開発者"
+      ],
+      "es": [
+        "Fundadores que necesitan un sitio real para validar una idea",
+        "Agencias que quieren el código después",
+        "Desarrolladores que quieren andamiaje con auth y Stripe"
+      ],
+      "fr": [
+        "Fondateurs qui ont besoin d'un vrai site pour valider une idée",
+        "Agences qui veulent le code ensuite",
+        "Développeurs qui veulent un échafaudage avec auth et Stripe"
+      ]
+    },
+    "considerAlternatives": {
+      "en": [
+        "You need a paid plan today (→ another builder, purchases are paused here)",
+        "You want a no-code editor without source export",
+        "You need non-English UI"
+      ],
+      "zh": [
+        "现在就要买付费档（→ 换别的建站工具，这里购买已暂停）",
+        "想要无需导出源码的纯可视化编辑器",
+        "需要非英文界面"
+      ],
+      "ja": [
+        "今すぐ有料プランが必要（→ ここは購入停止中なので別のビルダーへ）",
+        "ソース書き出しのないノーコードエディタが欲しい",
+        "英語以外のUIが必要"
+      ],
+      "es": [
+        "Necesitas un plan de pago hoy (→ otro generador; aquí las compras están pausadas)",
+        "Quieres un editor sin código y sin exportación",
+        "Necesitas interfaz en otro idioma"
+      ],
+      "fr": [
+        "Vous avez besoin d'une offre payante tout de suite (→ un autre générateur ; ici les achats sont suspendus)",
+        "Vous voulez un éditeur sans code et sans export",
+        "Vous avez besoin d'une interface non anglaise"
+      ]
+    }
+  },
+  "meta": {
+    "lastVerified": "2026-12-26",
+    "verdictDate": "2026-12-26",
+    "pricingVerified": "2026-12-26",
+    "pricingUrl": "https://uvilno.com/privacy"
+  },
+  "pricingInfo": {
+    "model": "freemium",
+    "fromPrice": "$10",
+    "url": "https://uvilno.com/privacy"
+  }
+}

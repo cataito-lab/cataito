@@ -1,0 +1,267 @@
+{
+  "features": {
+    "en": [
+      "One account unlocks 100+ models across image, video and audio studios, all sharing a single credit wallet",
+      "Image Studio: Nano Banana 3, GPT Image 2.6, SeeDream 5.5, Flux 2 Max, Qwen Image — pick the best model per brief",
+      "Video Studio: Kling 4.0, Veo 3.1, Seedance 2.5, HappyWan, Hailuo and Kling Motion Control for transferring real movement onto AI characters",
+      "Audio Studio: Suno for songs and lyrics, ElevenLabs for voiceover, sound effects",
+      "Director: describe a campaign in plain language, approve a plan with upfront credit totals, and get images and video in one chat thread — with an LLM picker for the planning brain (Claude, GPT, Grok, Kimi)",
+      "Compare models side by side on the same prompt and reuse prompts across providers without retyping",
+      "Edit, upscale (Topaz) and explore community work in the same workspace",
+      "Pay-as-you-go credit packs that never expire, plus monthly plans"
+    ],
+    "zh": [
+      "一个账户解锁 100+ 模型，覆盖图像、视频、音频三个工作室，共用一个积分钱包",
+      "图像工作室：Nano Banana 3、GPT Image 2.6、SeeDream 5.5、Flux 2 Max、Qwen Image——按需求挑最合适的模型",
+      "视频工作室：Kling 4.0、Veo 3.1、Seedance 2.5、HappyWan、Hailuo，以及把真实动作迁移到 AI 角色的 Kling Motion Control",
+      "音频工作室：Suno 做歌与歌词、ElevenLabs 配音、音效",
+      "Director：用大白话描述一个活动，先看到带积分总数的计划再批准，然后在一个对话线程里拿到图像和视频——规划用的大模型可自选（Claude、GPT、Grok、Kimi）",
+      "同一提示词可在模型间并排对比，跨供应商复用提示词，不用重打",
+      "同一个工作区里还能编辑、超分（Topaz）和浏览社区作品",
+      "按量购买积分包且永不过期，另有月度方案"
+    ],
+    "ja": [
+      "1つのアカウントで画像・動画・音声の3スタジオにまたがる100以上のモデルを解放、クレジット財布を共有",
+      "Image Studio：Nano Banana 3、GPT Image 2.6、SeeDream 5.5、Flux 2 Max、Qwen Image——用途ごとに最適なモデルを選ぶ",
+      "Video Studio：Kling 4.0、Veo 3.1、Seedance 2.5、HappyWan、Hailuo、そして実在の動きをAIキャラに移すKling Motion Control",
+      "Audio Studio：Sunoで曲と歌詞、ElevenLabsでナレーション、効果音",
+      "Director：企画を自然言語で説明し、クレジット総額付きの計画を承認すると、1つのスレッドで画像と動画が届く——企画を担うLLMは選択可（Claude、GPT、Grok、Kimi）",
+      "同じプロンプトをモデル間で並べて比較し、再入力せずに横断的に再利用",
+      "編集、超解像（Topaz）、コミュニティ作品の閲覧も同じワークスペースで",
+      "失効しない従量課金クレジットパックと月額プラン"
+    ],
+    "es": [
+      "Una cuenta desbloquea más de 100 modelos en estudios de imagen, vídeo y audio que comparten una sola cartera de créditos",
+      "Image Studio: Nano Banana 3, GPT Image 2.6, SeeDream 5.5, Flux 2 Max, Qwen Image — elige el mejor modelo por encargo",
+      "Video Studio: Kling 4.0, Veo 3.1, Seedance 2.5, HappyWan, Hailuo y Kling Motion Control para transferir movimiento real a personajes de IA",
+      "Audio Studio: Suno para canciones y letras, ElevenLabs para locución, efectos de sonido",
+      "Director: describe una campaña en lenguaje natural, aprueba un plan con el total de créditos por adelantado y recibe imágenes y vídeo en un mismo hilo, con selector de LLM para la planificación (Claude, GPT, Grok, Kimi)",
+      "Compara modelos lado a lado con el mismo prompt y reutilízalo entre proveedores sin volver a escribirlo",
+      "Edita, mejora la resolución (Topaz) y explora trabajos de la comunidad en el mismo espacio",
+      "Paquetes de créditos de pago por uso que no caducan, más planes mensuales"
+    ],
+    "fr": [
+      "Un seul compte débloque plus de 100 modèles dans les studios image, vidéo et audio, qui partagent un même portefeuille de crédits",
+      "Image Studio : Nano Banana 3, GPT Image 2.6, SeeDream 5.5, Flux 2 Max, Qwen Image — choisissez le meilleur modèle selon le brief",
+      "Video Studio : Kling 4.0, Veo 3.1, Seedance 2.5, HappyWan, Hailuo et Kling Motion Control pour transférer un mouvement réel sur des personnages IA",
+      "Audio Studio : Suno pour chansons et paroles, ElevenLabs pour la voix off, effets sonores",
+      "Director : décrivez une campagne en langage naturel, approuvez un plan avec le total de crédits à l'avance et recevez images et vidéos dans un seul fil, avec un sélecteur de LLM pour la planification (Claude, GPT, Grok, Kimi)",
+      "Comparez les modèles côte à côte sur le même prompt et réutilisez-le entre fournisseurs sans le retaper",
+      "Éditez, améliorez la résolution (Topaz) et explorez les travaux de la communauté dans le même espace",
+      "Packs de crédits à l'usage sans expiration, plus des offres mensuelles"
+    ]
+  },
+  "pricing": {
+    "free": {
+      "en": "Freemium: 15 daily credits, no card required — covers three Nano Banana 3 stills at 1K or one Kling Motion Control clip",
+      "zh": "免费版：每天 15 积分，无需绑卡——够做三张 Nano Banana 3 的 1K 图或一段 Kling Motion Control 片段",
+      "ja": "無料版：1日15クレジット、カード不要——Nano Banana 3の1K画像3枚かKling Motion Controlのクリップ1本分",
+      "es": "Gratis: 15 créditos al día, sin tarjeta — alcanza para tres imágenes de Nano Banana 3 en 1K o un clip de Kling Motion Control",
+      "fr": "Gratuit : 15 crédits par jour, sans carte — de quoi faire trois images Nano Banana 3 en 1K ou un clip Kling Motion Control"
+    },
+    "paid": {
+      "en": "Ultimate is 8,000 credits from $65/month; pay-as-you-go packs are also available and pack credits never expire. Each generation's credit cost is published per model",
+      "zh": "Ultimate 每月 8,000 积分，65 美元/月起；也可以买按量积分包，积分永不过期。每个模型的单次生成积分消耗都在页面公开",
+      "ja": "Ultimateは月8,000クレジットで月65ドルから。従量課金パックもあり、パックのクレジットは失効しません。モデルごとの生成コストは公開されています",
+      "es": "Ultimate son 8.000 créditos desde 65 US$/mes; también hay paquetes de pago por uso y los créditos del paquete no caducan. El coste en créditos de cada generación está publicado por modelo",
+      "fr": "Ultimate, c'est 8 000 crédits à partir de 65 $/mois ; des packs à l'usage existent aussi et leurs crédits n'expirent jamais. Le coût en crédits de chaque génération est publié par modèle"
+    },
+    "note": {
+      "en": "Credit costs vary by model, resolution and duration — check the pricing page before committing to video",
+      "zh": "积分消耗因模型、分辨率和时长而异——投入视频前先看定价页",
+      "ja": "クレジット消費はモデル・解像度・長さで変わる——動画に着手する前に料金ページを確認",
+      "es": "El coste en créditos varía según modelo, resolución y duración — revisa la página de precios antes de comprometerte con vídeo",
+      "fr": "Le coût en crédits varie selon le modèle, la résolution et la durée — consultez la page des tarifs avant de vous lancer dans la vidéo"
+    }
+  },
+  "useCases": {
+    "en": [
+      "Marketers producing product photos and ad creatives at scale",
+      "Filmmakers storyboarding scenes and generating B-roll",
+      "Musicians prototyping songs and voiceovers",
+      "Anyone who wants to test several competing models without signing up to each"
+    ],
+    "zh": [
+      "营销人员批量产出产品图与广告素材",
+      "电影人给场景做分镜、生成 B-roll",
+      "音乐人试作曲子与配音",
+      "想测试多个竞品模型又不想逐个注册的人"
+    ],
+    "ja": [
+      "製品写真や広告素材を量産するマーケター",
+      "シーンの絵コンテとBロールを作る映像制作者",
+      "曲とナレーションを試作する音楽家",
+      "競合モデルを試したいが個別に登録したくない人"
+    ],
+    "es": [
+      "Marketers que producen fotos de producto y creatividades a escala",
+      "Cineastas que hacen storyboards y generan B-roll",
+      "Músicos que prototipan canciones y locuciones",
+      "Quien quiere probar varios modelos sin registrarse en cada uno"
+    ],
+    "fr": [
+      "Marketeurs qui produisent photos produit et créations publicitaires à l'échelle",
+      "Cinéastes qui font des storyboards et génèrent des B-roll",
+      "Musiciens qui prototypent chansons et voix off",
+      "Ceux qui veulent tester plusieurs modèles sans s'inscrire à chacun"
+    ]
+  },
+  "pros": {
+    "en": [
+      "100+ models behind one account and one credit wallet — no dozen separate signups",
+      "Credit cost is published per model, so you can estimate spend before generating",
+      "Director lets an LLM plan a whole campaign with upfront credit totals you approve",
+      "Freemium gives 15 daily credits with no card; pack credits never expire"
+    ],
+    "zh": [
+      "100+ 模型共用一个账户和一个积分钱包——不用注册十几个服务",
+      "积分消耗按模型公开，生成前就能估算花费",
+      "Director 让大模型先给出带积分总数的计划，你批准后再执行",
+      "免费版每天 15 积分且不绑卡；积分包永不过期"
+    ],
+    "ja": [
+      "100以上のモデルを1アカウント・1財布で——十数個の登録は不要",
+      "クレジット消費がモデルごとに公開されており、生成前に費用を見積もれる",
+      "DirectorはLLMにクレジット総額付きの企画を立てさせ、承認後に実行",
+      "無料版は1日15クレジットでカード不要、パックのクレジットは失効なし"
+    ],
+    "es": [
+      "Más de 100 modelos con una cuenta y una cartera de créditos: sin una docena de registros",
+      "El coste en créditos se publica por modelo, así que puedes estimar el gasto antes de generar",
+      "Director deja que un LLM planifique una campaña con el total de créditos por adelantado y tú lo apruebas",
+      "El plan gratuito da 15 créditos al día sin tarjeta; los créditos del paquete no caducan"
+    ],
+    "fr": [
+      "Plus de 100 modèles derrière un seul compte et un seul portefeuille — pas une douzaine d'inscriptions",
+      "Le coût en crédits est publié par modèle, vous pouvez estimer la dépense avant de générer",
+      "Director laisse un LLM planifier toute une campagne avec le total de crédits à l'avance, que vous approuvez",
+      "L'offre gratuite donne 15 crédits par jour sans carte ; les crédits des packs n'expirent jamais"
+    ]
+  },
+  "cons": {
+    "en": [
+      "The privacy policy discloses a device fingerprint and sharing of hashed contact data with advertising platforms for measurement",
+      "Credit costs vary widely by model, resolution and duration — video can burn credits fast (Kling 4.0 is quoted at 141 credits for a 5s 720p take)",
+      "Director is behind a feature flag; studios and workflows remain available on every account",
+      "The 15 daily free credits are enough for stills but not for serious video work",
+      "No desktop or mobile app; everything runs in the browser"
+    ],
+    "zh": [
+      "隐私政策披露了设备指纹，以及把哈希后的联系人数据与广告平台共享用于效果衡量",
+      "积分消耗因模型、分辨率和时长差异很大——视频烧积分快（Kling 4.0 一段 5 秒 720p 报价 141 积分）",
+      "Director 目前挂在功能开关后面；工作室与工作流对所有账户开放",
+      "每天 15 个免费积分够做静图，但不够认真做视频",
+      "没有桌面或移动端应用，全部在浏览器里运行"
+    ],
+    "ja": [
+      "プライバシーポリシーでデバイスフィンガープリントと、広告プラットフォームへのハッシュ化連絡先データの共有（効果測定用）を開示",
+      "クレジット消費はモデル・解像度・長さで大きく変わり、動画は消費が速い（Kling 4.0は5秒720pで141クレジット）",
+      "Directorは機能フラグの後ろにある。スタジオとワークフローは全アカウントで利用可能",
+      "1日15クレジットの無料分は静止画には十分だが、本格的な動画には足りない",
+      "デスクトップ版・モバイル版はなく、すべてブラウザで動作"
+    ],
+    "es": [
+      "La política de privacidad revela una huella de dispositivo y el intercambio de datos de contacto cifrados con plataformas publicitarias para medición",
+      "El coste en créditos varía mucho por modelo, resolución y duración: el vídeo gasta rápido (Kling 4.0 se cotiza en 141 créditos por 5s a 720p)",
+      "Director está detrás de un feature flag; los estudios y flujos siguen disponibles en toda cuenta",
+      "Los 15 créditos diarios gratis alcanzan para imágenes fijas pero no para vídeo serio",
+      "Sin app de escritorio ni móvil; todo funciona en el navegador"
+    ],
+    "fr": [
+      "La politique de confidentialité révèle une empreinte d'appareil et le partage de données de contact hachées avec des plateformes publicitaires pour la mesure",
+      "Le coût en crédits varie fortement selon modèle, résolution et durée : la vidéo consomme vite (Kling 4.0 est annoncé à 141 crédits pour 5s en 720p)",
+      "Director est derrière un feature flag ; les studios et workflows restent disponibles sur tout compte",
+      "Les 15 crédits quotidiens gratuits suffisent pour des images fixes mais pas pour de la vraie vidéo",
+      "Pas d'app de bureau ni mobile ; tout se passe dans le navigateur"
+    ]
+  },
+  "latestUpdate": {
+    "en": "Verified 2026-12-26: 15 daily free credits; Ultimate 8,000 credits from $65/month; Director with an LLM picker (Claude, GPT, Grok, Kimi); privacy policy dated 13 September 2026",
+    "zh": "2026-12-26 实测：每天 15 免费积分；Ultimate 每月 8,000 积分，65 美元/月起；Director 支持自选规划用大模型（Claude、GPT、Grok、Kimi）；隐私政策更新于 2026-09-13",
+    "ja": "2026-12-26 確認：無料1日15クレジット、Ultimateは月8,000クレジットで月65ドルから、Directorは企画用LLMを選択可（Claude、GPT、Grok、Kimi）。プライバシーポリシーは2026年9月13日付",
+    "es": "Verificado el 26-12-2026: 15 créditos diarios gratis; Ultimate 8.000 créditos desde 65 US$/mes; Director con selector de LLM (Claude, GPT, Grok, Kimi); política de privacidad fechada el 13 de septiembre de 2026",
+    "fr": "Vérifié le 26-12-2026 : 15 crédits gratuits par jour ; Ultimate 8 000 crédits à partir de 65 $/mois ; Director avec sélecteur de LLM (Claude, GPT, Grok, Kimi) ; politique de confidentialité datée du 13 septembre 2026"
+  },
+  "verdict": {
+    "badge": "Worth Trying",
+    "headline": {
+      "en": "A dozen model subscriptions collapsed into one wallet",
+      "zh": "把十几个模型订阅压缩成一个积分钱包",
+      "ja": "十数個のモデル契約を1つの財布に",
+      "es": "Una docena de suscripciones de modelos reducidas a una cartera",
+      "fr": "Une douzaine d'abonnements de modèles ramenés à un seul portefeuille"
+    },
+    "body": {
+      "en": "Picturesque is a convenience play: instead of paying for Kling, Veo, Flux, Suno and ElevenLabs separately, one account and one credit wallet cover all of them, and the same prompt can be run across competing models side by side. That is genuinely useful for anyone comparing outputs, and the credit cost is published per model so you can estimate spend before committing. Director goes a step further by letting an LLM plan a whole campaign with upfront credit totals you approve first. Two things to know before you commit: video can burn credits quickly (a typical 5-second Kling take is quoted at 141 credits against 15 free daily), and the privacy policy discloses a device fingerprint plus sharing of hashed contact data with ad platforms for measurement. Worth trying for the breadth and the transparency on credits — not because it replaces any single best-in-class model.",
+      "zh": "Picturesque 的卖点是便利：不用分别给 Kling、Veo、Flux、Suno、ElevenLabs 付费，一个账户加一个积分钱包就能覆盖它们，同一提示词还能在竞品模型间并排跑。对任何要对比输出结果的人来说都很有用，而且积分消耗按模型公开，生成前就能估算花费。Director 更进一步，让大模型先给出带积分总数的计划，你批准后才执行。投入前要知道两件事：视频烧积分快（一段 5 秒的 Kling 片段报价 141 积分，而免费额度每天只有 15 个），以及隐私政策披露了设备指纹和向广告平台共享哈希后的联系人数据用于效果衡量。值得一试是因为覆盖面和积分透明度——而不是因为它能替代任何一个单项最强的模型。",
+      "ja": "Picturesqueの売りは便利さ：Kling、Veo、Flux、Suno、ElevenLabsを個別に契約せず、1アカウントと1つのクレジット財布でカバーでき、同じプロンプトを競合モデルで並べて実行できます。出力を比べたい人には実用的で、クレジット消費がモデルごとに公開されているので着手前に費用を見積もれます。Directorはさらに一歩進み、LLMにクレジット総額付きの企画を立てさせ、承認後に実行します。着手前に知っておくべきことは2つ：動画はクレジット消費が速く（Klingの5秒720pで141クレジット、無料枠は1日15）、プライバシーポリシーはデバイスフィンガープリントと広告プラットフォームへのハッシュ化連絡先データ共有（効果測定用）を開示しています。幅の広さとクレジットの透明性ゆえに試す価値があります——最強の単一モデルを置き換えるからではありません。",
+      "es": "Picturesque es una jugada de comodidad: en vez de pagar Kling, Veo, Flux, Suno y ElevenLabs por separado, una cuenta y una cartera de créditos cubren todos, y el mismo prompt se puede correr en modelos competidores lado a lado. Es realmente útil para quien compara salidas, y el coste en créditos se publica por modelo para estimar el gasto antes de comprometerse. Director va un paso más allá: un LLM planifica una campaña con el total de créditos por adelantado y tú lo apruebas. Dos cosas antes de comprometerte: el vídeo gasta créditos rápido (un clip típico de Kling de 5s se cotiza en 141 créditos frente a 15 diarios gratis), y la política de privacidad revela una huella de dispositivo y el intercambio de datos de contacto cifrados con plataformas publicitarias para medición. Vale la pena por la amplitud y la transparencia en créditos, no porque sustituya a ningún modelo líder.",
+      "fr": "Picturesque joue la commodité : au lieu de payer Kling, Veo, Flux, Suno et ElevenLabs séparément, un seul compte et un seul portefeuille de crédits les couvrent tous, et le même prompt peut être lancé côte à côte sur des modèles concurrents. C'est vraiment utile pour qui compare des sorties, et le coût en crédits est publié par modèle pour estimer la dépense avant de s'engager. Director va plus loin : un LLM planifie une campagne avec le total de crédits à l'avance, que vous approuvez. Deux choses à savoir avant de vous engager : la vidéo consomme vite (un clip Kling typique de 5s est annoncé à 141 crédits contre 15 gratuits par jour), et la politique de confidentialité révèle une empreinte d'appareil plus le partage de données de contact hachées avec des plateformes publicitaires pour la mesure. À essayer pour l'étendue et la transparence sur les crédits — pas parce que ça remplace un modèle leader."
+    },
+    "bestFor": {
+      "en": [
+        "Marketers producing images and ad creatives at scale",
+        "Creators who want to compare several models side by side",
+        "Anyone tired of paying for a dozen model subscriptions"
+      ],
+      "zh": [
+        "批量做图与广告素材的营销人员",
+        "想把多个模型并排对比的创作者",
+        "受够了给十几个模型分别付费的人"
+      ],
+      "ja": [
+        "画像と広告素材を量産するマーケター",
+        "複数モデルを並べて比較したいクリエイター",
+        "十数個のモデル契約にうんざりしている人"
+      ],
+      "es": [
+        "Marketers que producen imágenes y creatividades a escala",
+        "Creadores que quieren comparar modelos lado a lado",
+        "Quien está cansado de pagar una docena de suscripciones"
+      ],
+      "fr": [
+        "Marketeurs qui produisent images et créations à l'échelle",
+        "Créateurs qui veulent comparer plusieurs modèles côte à côte",
+        "Ceux qui en ont assez de payer une douzaine d'abonnements"
+      ]
+    },
+    "considerAlternatives": {
+      "en": [
+        "You need one specific model's top quality (→ subscribe to that provider directly)",
+        "You want unlimited video on a budget (→ check credit costs per model first)",
+        "You are strict about ad-platform data sharing"
+      ],
+      "zh": [
+        "需要某一个模型的最强质量（→ 直接订阅那家）",
+        "预算有限又想做大量视频（→ 先算清各模型的积分消耗）",
+        "对向广告平台共享数据很敏感"
+      ],
+      "ja": [
+        "特定モデルの最高品質が必要（→ その提供者を直接契約）",
+        "予算内で大量に動画を作りたい（→ まずモデルごとのクレジット消費を確認）",
+        "広告プラットフォームへのデータ共有に厳しい"
+      ],
+      "es": [
+        "Necesitas la máxima calidad de un modelo concreto (→ suscríbete a ese proveedor)",
+        "Quieres vídeo ilimitado con presupuesto ajustado (→ mira antes el coste en créditos por modelo)",
+        "Te preocupa el intercambio de datos con plataformas publicitarias"
+      ],
+      "fr": [
+        "Vous avez besoin de la qualité maximale d'un modèle précis (→ abonnez-vous à ce fournisseur)",
+        "Vous voulez de la vidéo illimitée avec un budget serré (→ vérifiez d'abord le coût en crédits par modèle)",
+        "Vous êtes strict sur le partage de données avec les plateformes publicitaires"
+      ]
+    }
+  },
+  "meta": {
+    "lastVerified": "2026-12-26",
+    "verdictDate": "2026-12-26",
+    "pricingVerified": "2026-12-26",
+    "pricingUrl": "https://aipicturesque.com/privacy"
+  },
+  "pricingInfo": {
+    "model": "freemium",
+    "fromPrice": "$65",
+    "url": "https://aipicturesque.com/privacy"
+  }
+}

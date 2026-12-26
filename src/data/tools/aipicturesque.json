@@ -1,0 +1,28 @@
+{
+  "slug": "aipicturesque",
+  "name": "Picturesque AI",
+  "nameZh": "Picturesque AI",
+  "description": "把 100 多个模型放进一个创作工作台：图像（Nano Banana、GPT Image、Flux、SeeDream）、视频（Kling、Veo、Seedance）、音频（Suno、ElevenLabs）共用一个积分钱包，另有 Director 让 AI 直接规划整条创意流程。免费版每天 15 积分，付费从 65 美元/月起。",
+  "descriptionEn": "One creative studio for 100+ models — image (Nano Banana, GPT Image, Flux, SeeDream), video (Kling, Veo, Seedance) and audio (Suno, ElevenLabs) — sharing a single credit wallet, plus a Director that plans a whole creative brief with an LLM. Freemium gives 15 daily credits; paid plans from $65/month.",
+  "descriptionJa": "100以上のモデルを1つの制作スタジオに集約：画像（Nano Banana、GPT Image、Flux、SeeDream）、動画（Kling、Veo、Seedance）、音声（Suno、ElevenLabs）が同じクレジット財布を共有し、DirectorがLLMで企画全体を組み立てます。無料版は1日15クレジット、有料プランは月65ドルから。",
+  "descriptionEs": "Un estudio creativo para más de 100 modelos — imagen (Nano Banana, GPT Image, Flux, SeeDream), vídeo (Kling, Veo, Seedance) y audio (Suno, ElevenLabs) — que comparten una sola cartera de créditos, más un Director que planifica el brief creativo con un LLM. El plan gratuito da 15 créditos al día; los de pago desde 65 US$/mes.",
+  "descriptionFr": "Un studio créatif pour plus de 100 modèles — image (Nano Banana, GPT Image, Flux, SeeDream), vidéo (Kling, Veo, Seedance) et audio (Suno, ElevenLabs) — qui partagent un même portefeuille de crédits, plus un Director qui planifie le brief créatif avec un LLM. L'offre gratuite donne 15 crédits par jour ; payant à partir de 65 $/mois.",
+  "url": "https://aipicturesque.com",
+  "logo": "/logos/tools/aipicturesque.png",
+  "category": "Image",
+  "tags": [
+    "Freemium"
+  ],
+  "featured": false,
+  "developer": "Generative Softworks LLC",
+  "platforms": {
+    "web": true,
+    "windows": false,
+    "macos": false,
+    "ios": false,
+    "android": false,
+    "linux": false,
+    "browser_extension": false,
+    "api": false
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "uvilno",
+  "name": "Uvilno",
+  "nameZh": "Uvilno",
+  "description": "用一句话描述就生成网站或应用：AI 先在预览里逐页搭好，再用聊天修改，内置数据库、登录与 Stripe，可发布托管版本或导出源码。免费版可用，付费从 10 美元/月起。",
+  "descriptionEn": "Describe a website or app in a sentence and it gets built: the AI drafts page by page in a live preview, then you refine by chat, with built-in database, sign-in and Stripe. Publish a hosted version or export the source. Free to start, paid plans from $10/month.",
+  "descriptionJa": "ウェブサイトやアプリを一文で説明すると、AIがライブプレビューでページごとに構築し、チャットで修正できます。データベース、ログイン、Stripeを内蔵し、ホスト版を公開するかソースをエクスポートできます。無料で開始でき、有料プランは月10ドルから。",
+  "descriptionEs": "Describe un sitio o una app en una frase y se construye: la IA lo arma página a página en una vista previa en vivo y luego lo refinas por chat, con base de datos, inicio de sesión y Stripe integrados. Publica una versión alojada o exporta el código. Gratis para empezar, planes de pago desde 10 US$/mes.",
+  "descriptionFr": "Décrivez un site ou une application en une phrase et il se construit : l'IA le monte page par page dans un aperçu en direct, puis vous l'affinez par chat, avec base de données, connexion et Stripe intégrés. Publiez une version hébergée ou exportez le code source. Gratuit pour commencer, offres payantes à partir de 10 $/mois.",
+  "url": "https://uvilno.com",
+  "logo": "/logos/tools/uvilno.png",
+  "category": "Website Builder",
+  "tags": [
+    "Freemium"
+  ],
+  "featured": false,
+  "developer": "Uvilno",
+  "platforms": {
+    "web": true,
+    "windows": false,
+    "macos": false,
+    "ios": false,
+    "android": false,
+    "linux": false,
+    "browser_extension": false,
+    "api": false
+  }
+}

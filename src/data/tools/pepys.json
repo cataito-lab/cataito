@@ -1,0 +1,28 @@
+{
+  "slug": "pepys",
+  "name": "Pepys",
+  "nameZh": "Pepys",
+  "description": "AI 语音转文字工具：上传录音或粘贴链接即可得到带时间戳的转写，支持 99 种语言、说话人分离，还能向转写内容提问。按小时付费，60 分钟免费，积分永不过期。",
+  "descriptionEn": "AI transcription for interviews, meetings and podcast episodes: upload a recording or paste a link and get a timestamped transcript with speaker labels and 99 languages, then ask the transcript questions. Pay per hour, 60 minutes free, credits never expire.",
+  "descriptionJa": "インタビュー・会議・ポッドキャスト向けのAI文字起こし。録音をアップロードするかリンクを貼ると、タイムスタンプ付きの文字起こしが得られ、話者ラベルと99言語に対応し、文字起こしに質問もできます。時間課金で60分無料、クレジットは失効しません。",
+  "descriptionEs": "Transcripción con IA para entrevistas, reuniones y episodios de pódcast: sube una grabación o pega un enlace y obtén una transcripción con marcas de tiempo, etiquetas de hablante y 99 idiomas, y luego pregunta al texto. Pago por hora, 60 minutos gratis, los créditos no caducan.",
+  "descriptionFr": "Transcription par IA pour entretiens, réunions et épisodes de podcast : téléversez un enregistrement ou collez un lien pour obtenir une transcription horodatée avec locuteurs et 99 langues, puis posez des questions au texte. Paiement à l'heure, 60 minutes gratuites, les crédits n'expirent jamais.",
+  "url": "https://pepys.co",
+  "logo": "/logos/tools/pepys.png",
+  "category": "Audio",
+  "tags": [
+    "Freemium"
+  ],
+  "featured": false,
+  "developer": "KMF Ventures LLC",
+  "platforms": {
+    "web": true,
+    "windows": false,
+    "macos": false,
+    "ios": false,
+    "android": false,
+    "linux": false,
+    "browser_extension": false,
+    "api": false
+  }
+}

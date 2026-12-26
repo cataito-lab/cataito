@@ -2,7 +2,7 @@
 
 [![Listed on Cataito](https://img.shields.io/badge/Listed%20on-Cataito-6366f1?style=for-the-badge&labelColor=1e1b4b)](https://cataito.com)
 
-A multilingual AI ecosystem portal featuring **202 AI tools** across 16 categories, 41 AI agent skills, 55 MCP servers — available in 5 languages (English, Chinese, Japanese, Spanish, French).
+A multilingual AI ecosystem portal featuring **205 AI tools** across 16 categories, 41 AI agent skills, 55 MCP servers — available in 5 languages (English, Chinese, Japanese, Spanish, French).
 
 👉 [cataito.com](https://cataito.com)
 
@@ -11,7 +11,7 @@ A multilingual AI ecosystem portal featuring **202 AI tools** across 16 categori
 
 # Cataito - AI 生态门户
 
-一个面向全球用户的 AI 生态门户，收录 202 款 AI 工具、41 个 AI 技能、55 个 MCP 服务器，支持 5 种语言（中/英/日/西/法）。
+一个面向全球用户的 AI 生态门户，收录 205 款 AI 工具、41 个 AI 技能、55 个 MCP 服务器，支持 5 种语言（中/英/日/西/法）。
 
 👉 [cataito.com](https://cataito.com)
 
@@ -22,7 +22,7 @@ A multilingual AI ecosystem portal featuring **202 AI tools** across 16 categori
 
 # Cataito - AI エコシステムポータル
 
-202 の AI ツール、41 の AI スキル、55 の MCP サーバーを備えた多言語 AI エコシステムポータル。5 言語対応（英語、中国語、日本語、スペイン語、フランス語）。
+205 の AI ツール、41 の AI スキル、55 の MCP サーバーを備えた多言語 AI エコシステムポータル。5 言語対応（英語、中国語、日本語、スペイン語、フランス語）。
 
 👉 [cataito.com](https://cataito.com)
 
