@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-26T10:58:29.497Z",
+  "updatedAt": "2026-12-26T16:42:21.315Z",
   "summary": {
-    "total": 294,
-    "ok": 291,
+    "total": 301,
+    "ok": 295,
     "dead": 3,
     "unreachable": 0
   },
@@ -457,10 +457,10 @@
     },
     "baichuan-ai": {
       "kind": "tool",
-      "status": "ok",
+      "status": "suspect",
       "deadStreak": 0,
-      "unreachableStreak": 0,
-      "lastClass": "OK",
+      "unreachableStreak": 1,
+      "lastClass": "UNREACHABLE",
       "lastChecked": "2026-12-26"
     },
     "sensechat": {
@@ -898,7 +898,7 @@
     "flowise": {
       "kind": "tool",
       "status": "dead",
-      "deadStreak": 19,
+      "deadStreak": 20,
       "unreachableStreak": 0,
       "lastClass": "DEAD",
       "lastChecked": "2026-12-26"
@@ -1057,10 +1057,10 @@
     },
     "metaso": {
       "kind": "tool",
-      "status": "ok",
+      "status": "suspect",
       "deadStreak": 0,
-      "unreachableStreak": 0,
-      "lastClass": "OK",
+      "unreachableStreak": 1,
+      "lastClass": "UNREACHABLE",
       "lastChecked": "2026-12-26"
     },
     "felo": {
@@ -1458,7 +1458,7 @@
     "reasonix": {
       "kind": "tool",
       "status": "dead",
-      "deadStreak": 87,
+      "deadStreak": 88,
       "unreachableStreak": 0,
       "lastClass": "DEAD",
       "lastChecked": "2026-12-26"
@@ -1545,10 +1545,10 @@
     },
     "qm": {
       "kind": "tool",
-      "status": "ok",
+      "status": "suspect",
       "deadStreak": 0,
-      "unreachableStreak": 0,
-      "lastClass": "OK",
+      "unreachableStreak": 1,
+      "lastClass": "UNREACHABLE",
       "lastChecked": "2026-12-26"
     },
     "polar": {
@@ -2274,7 +2274,7 @@
     "smithery": {
       "kind": "mcp",
       "status": "dead",
-      "deadStreak": 15,
+      "deadStreak": 16,
       "unreachableStreak": 0,
       "lastClass": "DEAD",
       "lastChecked": "2026-12-26"
@@ -2352,6 +2352,62 @@
       "lastChecked": "2026-12-26"
     },
     "dumate": {
+      "kind": "tool",
+      "status": "ok",
+      "deadStreak": 0,
+      "unreachableStreak": 0,
+      "lastClass": "OK",
+      "lastChecked": "2026-12-26"
+    },
+    "opc-agent": {
+      "kind": "tool",
+      "status": "ok",
+      "deadStreak": 0,
+      "unreachableStreak": 0,
+      "lastClass": "OK",
+      "lastChecked": "2026-12-26"
+    },
+    "pepys": {
+      "kind": "tool",
+      "status": "ok",
+      "deadStreak": 0,
+      "unreachableStreak": 0,
+      "lastClass": "OK",
+      "lastChecked": "2026-12-26"
+    },
+    "coda-one": {
+      "kind": "tool",
+      "status": "ok",
+      "deadStreak": 0,
+      "unreachableStreak": 0,
+      "lastClass": "OK",
+      "lastChecked": "2026-12-26"
+    },
+    "donezo-inbox": {
+      "kind": "tool",
+      "status": "ok",
+      "deadStreak": 0,
+      "unreachableStreak": 0,
+      "lastClass": "OK",
+      "lastChecked": "2026-12-26"
+    },
+    "uvilno": {
+      "kind": "tool",
+      "status": "ok",
+      "deadStreak": 0,
+      "unreachableStreak": 0,
+      "lastClass": "OK",
+      "lastChecked": "2026-12-26"
+    },
+    "aipicturesque": {
+      "kind": "tool",
+      "status": "ok",
+      "deadStreak": 0,
+      "unreachableStreak": 0,
+      "lastClass": "OK",
+      "lastChecked": "2026-12-26"
+    },
+    "matlack": {
       "kind": "tool",
       "status": "ok",
       "deadStreak": 0,
