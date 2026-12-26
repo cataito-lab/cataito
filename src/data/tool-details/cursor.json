@@ -187,11 +187,11 @@
     ]
   },
   "latestUpdate": {
-    "en": "Measured on cursor.com/pricing, 2026-10-16: individual tiers are now Free $0 / Plus $8 / Premium $30 / Super $100 / Ultra $200, Teams from $30/user/mo, and usage multiples are stated against Plus (4x / 15x / 50x). The Pro $20, Pro+ $60 and $40/seat figures previously recorded here are gone from the page, as is the Pro+ tier itself. The same pricing table lays Cursor alongside Grok and X entitlements (Grok Chat / Imagine / Grok Build / Grok Bot, Premium checkmark, X Money cashback), the footer lists 'SpaceXAI Subscription Terms', and xAI's Grok 4.7 announcement says the model was available in Cursor that same day. All that establishes is a merged presentation and billing: Cursor's ownership relationship with SpaceXAI is not stated officially, so the developer field is left unchanged.",
-    "zh": "2026-10-16 实测 cursor.com/pricing：个人档已改为 Free $0 / Plus $8 / Premium $30 / Super $100 / Ultra $200，团队版 $30+/人/月，用量倍数改以 Plus 为基准（4x / 15x / 50x）；本站旧写的 Pro $20、Pro+ $60、人均 $40 以及 3 倍/20 倍口径均已不在官方页面，Pro+ 档整体消失。同一张定价表把 Cursor 与 Grok、X 的权益并列（Grok Chat / Imagine / Grok Build / Grok Bot、Premium 认证标志、X Money 返现），页脚列有「SpaceXAI Subscription Terms」，xAI 的 Grok 4.7 公告也写明当日即可在 Cursor 使用。目前只能确认展示与订阅已合并，Cursor 与 SpaceXAI 之间的股权关系官方未说明，因此 developer 字段不改。",
-    "ja": "2026-10-16 に cursor.com/pricing を実測：個人プランは Free $0／Plus $8／Premium $30／Super $100／Ultra $200、チームは $30/人/月〜に変更され、使用量倍数は Plus 基準（4倍／15倍／50倍）で表記。当サイトが以前書いた Pro $20・Pro+ $60・1人 $40 や 3倍/20倍 は公式ページに存在せず、Pro+ プラン自体も消えた。同じ価格表は Cursor と Grok・X の特典（Grok Chat / Imagine / Grok Build / Grok Bot、Premium 認証バッジ、X Money キャッシュバック）を並列表示し、フッターに「SpaceXAI Subscription Terms」、xAI の Grok 4.7 発表は同日 Cursor で利用可能と明記。確認できたのは表示と請求の統合だけで、Cursor と SpaceXAI の資本関係は公式言及がないため developer 欄は変更しない。",
-    "es": "Medido en cursor.com/pricing el 2026-10-16: los planes individuales pasan a Free 0 $ / Plus 8 $ / Premium 30 $ / Super 100 $ / Ultra 200 $, Teams desde 30 $/usuario/mes, y los múltiplos de uso se expresan sobre Plus (4x / 15x / 50x). Las cifras Pro 20 $, Pro+ 60 $ y 40 $/puesto que figuraban aquí ya no están en la página, y el nivel Pro+ desaparece. La misma tabla presenta Cursor junto a las ventajas de Grok y de X (Grok Chat / Imagine / Grok Build / Grok Bot, insignia Premium, cashback de X Money), el pie incluye 'SpaceXAI Subscription Terms' y el anuncio de Grok 4.7 de xAI indica que el modelo estuvo disponible en Cursor ese mismo día. Solo queda confirmada la presentación y facturación conjuntas: la relación accionarial entre Cursor y SpaceXAI no la explica la fuente oficial, así que el campo developer no se modifica.",
-    "fr": "Mesuré sur cursor.com/pricing le 2026-10-16 : les offres individuelles deviennent Free 0 $ / Plus 8 $ / Premium 30 $ / Super 100 $ / Ultra 200 $, Teams dès 30 $/utilisateur/mois, et les multiples d'usage s'expriment par rapport à Plus (4× / 15× / 50×). Les valeurs Pro 20 $, Pro+ 60 $ et 40 $/siège notées ici ont disparu de la page, l'offre Pro+ elle aussi. Le même tarif place Cursor aux côtés des avantages Grok et X (Grok Chat / Imagine / Grok Build / Grok Bot, badge Premium, cashback X Money), le pied de page cite « SpaceXAI Subscription Terms » et l'annonce de Grok 4.7 par xAI indique que le modèle était disponible dans Cursor ce même jour. Seule la présentation et la facturation communes sont établies : la relation capitalistique de Cursor avec SpaceXAI n'est pas explicitée par la source officielle, le champ developer reste donc inchangé."
+    "en": "Pricing re-checked on 2026-12-26: cursor.com/pricing now resolves to grok.com and lists the same Grok tiers (Plus $8, Premium $30, Super $100, Ultra $200)",
+    "zh": "2026-12-26 核价：cursor.com/pricing 现已跳转到 grok.com，列出同一套 Grok 档位（Plus $8、Premium $30、Super $100、Ultra $200）",
+    "ja": "2026-12-26 核价：cursor.com/pricingはgrok.comに転送され、同じGrokプラン（Plus 8ドル、Premium 30ドル、Super 100ドル、Ultra 200ドル）を表示",
+    "es": "Precio reverificado el 26-12-2026: cursor.com/pricing ahora redirige a grok.com y lista los mismos niveles de Grok (Plus 8 US$, Premium 30 US$, Super 100 US$, Ultra 200 US$)",
+    "fr": "Tarifs revérifiés le 26-12-2026 : cursor.com/pricing redirige désormais vers grok.com et liste les mêmes offres Grok (Plus 8 $, Premium 30 $, Super 100 $, Ultra 200 $)"
   },
   "verdict": {
     "badge": "Highly Recommended",
@@ -270,9 +270,9 @@
     }
   },
   "meta": {
-    "lastVerified": "2026-10-16",
-    "verdictDate": "2026-07-27",
-    "pricingVerified": "2026-10-16",
+    "lastVerified": "2026-12-26",
+    "verdictDate": "2026-12-26",
+    "pricingVerified": "2026-12-26",
     "pricingUrl": "https://cursor.com/pricing"
   },
   "pricingInfo": {

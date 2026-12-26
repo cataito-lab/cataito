@@ -42,26 +42,26 @@
     ]
   },
   "pricing": {
-    "free": {
-      "en": "Open-source framework free",
-      "zh": "开源框架免费",
-      "ja": "オープンソースフレームワークは無料",
-      "es": "Framework de código abierto gratuito",
-      "fr": "Framework open source gratuit"
+    "developer": {
+      "en": "LangSmith Developer $0 per seat — up to 5,000 base traces a month, then pay as you go, 1 seat",
+      "zh": "LangSmith Developer $0/席——每月最多 5,000 条基础 trace，超出按量付费，1 个席位",
+      "ja": "LangSmith Developer は1席0ドル——月5,000ベーストレースまで、以降は従量課金、1席",
+      "es": "LangSmith Developer 0 US$/plaza — hasta 5.000 trazas base al mes, luego pago por uso, 1 plaza",
+      "fr": "LangSmith Developer 0 $/siège — jusqu'à 5 000 traces de base par mois, puis paiement à l'usage, 1 siège"
     },
-    "langsmith": {
-      "en": "LangSmith free tier + paid plans",
-      "zh": "LangSmith 免费版 + 付费方案",
-      "ja": "LangSmith 無料枠＋有料プラン",
-      "es": "LangSmith con plan gratuito + planes de pago",
-      "fr": "LangSmith avec offre gratuite + offres payantes"
+    "plus": {
+      "en": "LangSmith Plus $39 per seat per month — up to 10,000 base traces a month, unlimited seats, Agent Server and Engine",
+      "zh": "LangSmith Plus $39/席/月——每月最多 10,000 条基础 trace、无限席位、含 Agent Server 与 Engine",
+      "ja": "LangSmith Plus は1席あたり月39ドル——月10,000ベーストレースまで、席数無制限、Agent ServerとEngine付き",
+      "es": "LangSmith Plus 39 US$/plaza/mes — hasta 10.000 trazas base al mes, plazas ilimitadas, Agent Server y Engine",
+      "fr": "LangSmith Plus 39 $/siège/mois — jusqu'à 10 000 traces de base par mois, sièges illimités, Agent Server et Engine"
     },
     "enterprise": {
-      "en": "LangGraph Platform custom pricing",
-      "zh": "LangGraph Platform 定制价格",
-      "ja": "LangGraph Platform はカスタム料金",
-      "es": "Precio personalizado de LangGraph Platform",
-      "fr": "Tarif personnalisé LangGraph Platform"
+      "en": "Enterprise — custom pricing with self-hosted and hybrid deployment, custom SSO/ABAC/RBAC and support SLA; Engine is metered at $1.00 per LSU",
+      "zh": "Enterprise——定制价格，含自托管与混合部署、自定义 SSO/ABAC/RBAC 与 SLA；Engine 按每 LSU $1.00 计费",
+      "ja": "Enterprise——カスタム料金。セルフホストとハイブリッド導入、カスタムSSO/ABAC/RBAC、SLA付き。Engineは1 LSUあたり1.00ドル",
+      "es": "Enterprise — precio personalizado con despliegue autoalojado e híbrido, SSO/ABAC/RBAC a medida y SLA; Engine se cobra a 1,00 US$ por LSU",
+      "fr": "Enterprise — tarif personnalisé avec déploiement auto-hébergé et hybride, SSO/ABAC/RBAC sur mesure et SLA ; Engine est facturé 1,00 $ par LSU"
     }
   },
   "useCases": {
@@ -166,11 +166,11 @@
     ]
   },
   "latestUpdate": {
-    "en": "July 2026: LangChain and LangGraph reach 1.0 with a refined core agent loop and middleware architecture",
-    "zh": "2026年7月：LangChain 与 LangGraph 发布 1.0，精炼核心智能体循环并引入中间件架构",
-    "ja": "2026年7月：LangChain と LangGraph が 1.0 に到達。コアなエージェントループを洗練し、ミドルウェアアーキテクチャを導入",
-    "es": "Julio de 2026: LangChain y LangGraph alcanzan la 1.0 con un bucle de agente central refinado y una arquitectura de middleware",
-    "fr": "Juillet 2026 : LangChain et LangGraph atteignent la 1.0 avec une boucle d'agent centrale affinée et une architecture middleware"
+    "en": "Pricing re-checked on 2026-12-26: LangSmith Developer $0/seat, Plus $39/seat/month, Engine metered at $1.00 per LSU",
+    "zh": "2026-12-26 核价：LangSmith Developer $0/席、Plus $39/席/月、Engine 每 LSU $1.00",
+    "ja": "2026-12-26 核价：LangSmith Developerは1席0ドル、Plusは1席あたり月39ドル、Engineは1 LSUあたり1.00ドル",
+    "es": "Precio reverificado el 26-12-2026: LangSmith Developer 0 US$/plaza, Plus 39 US$/plaza/mes, Engine 1,00 US$ por LSU",
+    "fr": "Tarifs revérifiés le 26-12-2026 : LangSmith Developer 0 $/siège, Plus 39 $/siège/mois, Engine 1,00 $ par LSU"
   },
   "verdict": {
     "badge": "Recommended",
@@ -249,9 +249,9 @@
     }
   },
   "meta": {
-    "lastVerified": "2026-07-27",
-    "verdictDate": "2026-07-27",
-    "pricingVerified": "2026-07-27",
+    "lastVerified": "2026-12-26",
+    "verdictDate": "2026-12-26",
+    "pricingVerified": "2026-12-26",
     "pricingUrl": "https://www.langchain.com/pricing"
   },
   "pricingInfo": {

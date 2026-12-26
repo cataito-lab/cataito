@@ -43,39 +43,46 @@
   },
   "pricing": {
     "free": {
-      "en": "Free tier (limited Grok access)",
-      "zh": "免费档（有限 Grok 访问）",
-      "ja": "無料プラン（Grok の利用制限あり）",
-      "es": "Plan gratuito (acceso limitado a Grok)",
-      "fr": "Offre gratuite (accès limité à Grok)"
+      "en": "Free $0 — limited Chat requests and limited Grok Build agent requests, X posting and following",
+      "zh": "免费 $0——Chat 与 Grok Build Agent 请求受限，可用 X 发帖与关注",
+      "ja": "無料 $0——チャットとGrok Buildエージェントのリクエストが制限付き、Xでの投稿とフォローが可能",
+      "es": "Gratis 0 US$ — peticiones de chat y de agente Grok Build limitadas; publicar y seguir en X",
+      "fr": "Gratuit 0 $ — requêtes de chat et de l'agent Grok Build limitées ; publication et suivi sur X"
     },
-    "supergrok": {
-      "en": "$30/month (SuperGrok, higher limits)",
-      "zh": "$30/月（SuperGrok、更高额度）",
-      "ja": "月額30ドル（SuperGrok、上限アップ）",
-      "es": "30 $/mes (SuperGrok, límites más altos)",
-      "fr": "30 $/mois (SuperGrok, limites plus élevées)"
+    "plus": {
+      "en": "Plus $8/month — shared AI usage pool, Grok Chat, Grok Build and Grok API access",
+      "zh": "Plus $8/月——共享 AI 用量池，可用 Grok Chat、Grok Build 与 Grok API",
+      "ja": "Plus は月額8ドル——共有のAI利用枠、Grok Chat、Grok Build、Grok APIアクセス",
+      "es": "Plus 8 US$/mes — grupo compartido de uso de IA, Grok Chat, Grok Build y acceso a la API de Grok",
+      "fr": "Plus 8 $/mois — pool d'usage IA partagé, Grok Chat, Grok Build et accès à l'API Grok"
     },
-    "premium-plus": {
-      "en": "Bundled with X Premium+",
-      "zh": "随 X Premium+ 套餐捆绑",
-      "ja": "X Premium+ にバンドル",
-      "es": "Incluido con X Premium+",
-      "fr": "Inclus avec X Premium+"
+    "premium": {
+      "en": "Premium $30/month — 4x Plus usage, Grok Bot, latest Grok models, image and video generation, code and app hosting, AI code review",
+      "zh": "Premium $30/月——用量为 Plus 的 4 倍、Grok Bot、最新 Grok 模型、图像与视频生成、代码与应用托管、AI 代码审查",
+      "ja": "Premium は月額30ドル——Plusの4倍の利用枠、Grok Bot、最新Grokモデル、画像と動画の生成、コードとアプリのホスティング、AIコードレビュー",
+      "es": "Premium 30 US$/mes — 4 veces el uso de Plus, Grok Bot, los modelos Grok más nuevos, generación de imagen y vídeo, alojamiento de código y apps, revisión de código con IA",
+      "fr": "Premium 30 $/mois — 4 fois l'usage de Plus, Grok Bot, les derniers modèles Grok, génération d'images et de vidéos, hébergement de code et d'apps, revue de code par IA"
     },
-    "api": {
-      "en": "From $1.25/M input tokens (Grok 4.5)",
-      "zh": "API 低至 $1.25/百万输入 tokens（Grok 4.5）",
-      "ja": "100万入力トークンあたり $1.25〜（Grok 4.5）",
-      "es": "Desde 1,25 $/M tokens de entrada (Grok 4.5)",
-      "fr": "À partir de 1,25 $/M tokens en entrée (Grok 4.5)"
+    "super": {
+      "en": "Super $100/month — 15x Plus usage",
+      "zh": "Super $100/月——用量为 Plus 的 15 倍",
+      "ja": "Super は月額100ドル——Plusの15倍の利用枠",
+      "es": "Super 100 US$/mes — 15 veces el uso de Plus",
+      "fr": "Super 100 $/mois — 15 fois l'usage de Plus"
+    },
+    "ultra": {
+      "en": "Ultra $200/month — 50x Plus usage",
+      "zh": "Ultra $200/月——用量为 Plus 的 50 倍",
+      "ja": "Ultra は月額200ドル——Plusの50倍の利用枠",
+      "es": "Ultra 200 US$/mes — 50 veces el uso de Plus",
+      "fr": "Ultra 200 $/mois — 15 fois l'usage de Plus"
     },
     "enterprise": {
-      "en": "Custom enterprise pricing",
-      "zh": "企业定制价格",
-      "ja": "エンタープライズ向けカスタム料金",
-      "es": "Precio empresarial personalizado",
-      "fr": "Tarif entreprise personnalisé"
+      "en": "Enterprise — custom rate limits, SSO and SCIM, data residency and volume pricing",
+      "zh": "Enterprise——定制速率上限、SSO 与 SCIM、数据驻留与批量价格",
+      "ja": "Enterprise——カスタムのレート上限、SSOとSCIM、データレジデンシー、ボリューム価格",
+      "es": "Enterprise — límites de tasa personalizados, SSO y SCIM, residencia de datos y precios por volumen",
+      "fr": "Enterprise — limites de débit personnalisées, SSO et SCIM, résidence des données et tarifs volumiques"
     }
   },
   "useCases": {
@@ -180,11 +187,11 @@
     ]
   },
   "latestUpdate": {
-    "en": "Ownership and branding both changed in 2026: SpaceX announced its acquisition of xAI on 2026-02-02 (Reuters called it the biggest M&A deal to date), the unit was renamed SpaceXAI in July, and the x.ai newsroom now presents itself as SpaceXSI as of October. On the model side Grok 4.7 arrived via an official announcement dated 2026-09-21, billed as the strongest model for coding and knowledge work, after Grok 4.6 landed on 2026-08-12 with a focus on long-running agents. The product is still called Grok.",
-    "zh": "归属与品牌在 2026 年两度变动：SpaceX 于 2026-02-02 宣布收购 xAI（Reuters 称其为迄今规模最大的并购交易），2026-07 更名 SpaceXAI，2026-10 官网新闻页已显示为 SpaceXSI。模型侧推进到 Grok 4.7（官方 2026-09-21 公告，称为当前编码与知识工作最强的模型），Grok 4.6 于 2026-08-12 发布、主打长时运行智能体。产品名仍是 Grok。",
-    "ja": "2026年に所有とブランドが二度動いた。SpaceX が 2026-02-02 に xAI の買収を発表（Reuters は過去最大級の M&A と伝えた）。7月に SpaceXAI へ、10月には公式ニュースページが SpaceXSI 表記に。モデル側は Grok 4.6（2026-08-12、長時間エージェント重視）を経て、公式発表 2026-09-21 で Grok 4.7 がコーディングと知識業務で最強化と告知。製品名は引き続き Grok。",
-    "es": "Propiedad y marca cambiaron dos veces en 2026: SpaceX anunció el 2026-02-02 la compra de xAI (Reuters la calificó como la mayor operación de M&A hasta la fecha), la unidad pasó a llamarse SpaceXAI en julio y la sala de noticias de x.ai se muestra ya como SpaceXSI en octubre. En modelos, Grok 4.7 se anunció el 2026-09-21 como el más capaz para programación y trabajo de conocimiento, después de Grok 4.6 (2026-08-12), centrado en agentes de larga ejecución. El producto sigue llamándose Grok.",
-    "fr": "Propriété et marque ont changé deux fois en 2026 : SpaceX a annoncé le rachat de xAI le 2026-02-02 (Reuters y voit la plus grosse opération de M&A à ce jour), l'entité a été renommée SpaceXAI en juillet, et la salle de presse de x.ai s'affiche désormais en SpaceXSI en octobre. Côté modèles, Grok 4.7 a été annoncé le 2026-09-21 comme le plus fort pour le code et le travail de connaissance, après Grok 4.6 (2026-08-12) axé sur les agents longue durée. Le produit s'appelle toujours Grok."
+    "en": "Pricing re-checked on 2026-12-26: Free $0, Plus $8, Premium $30, Super $100, Ultra $200/month (replacing the earlier SuperGrok-only listing)",
+    "zh": "2026-12-26 核价：免费 $0、Plus $8、Premium $30、Super $100、Ultra $200/月（取代原先只写 SuperGrok 的档位）",
+    "ja": "2026-12-26 核价：無料0ドル、Plusは8ドル、Premiumは30ドル、Superは100ドル、Ultraは月200ドル（従来のSuperGrokのみの記載を置き換え）",
+    "es": "Precio reverificado el 26-12-2026: Gratis 0 US$, Plus 8 US$, Premium 30 US$, Super 100 US$, Ultra 200 US$/mes (sustituye a la anterior ficha solo de SuperGrok)",
+    "fr": "Tarifs revérifiés le 26-12-2026 : Gratuit 0 $, Plus 8 $, Premium 30 $, Super 100 $, Ultra 200 $/mois (remplace la fiche SuperGrok uniquement)"
   },
   "verdict": {
     "badge": "Recommended",
@@ -258,9 +265,10 @@
     }
   },
   "meta": {
-    "lastVerified": "2026-10-15",
-    "verdictDate": "2026-07-27",
-    "pricingVerified": "2026-07-27"
+    "lastVerified": "2026-12-26",
+    "verdictDate": "2026-12-26",
+    "pricingVerified": "2026-12-26",
+    "pricingUrl": "https://grok.com/pricing"
   },
   "pricingInfo": {
     "model": "freemium",

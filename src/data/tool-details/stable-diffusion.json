@@ -43,25 +43,32 @@
   },
   "pricing": {
     "free": {
-      "en": "Completely free open-source",
-      "zh": "完全免费开源",
-      "ja": "完全無料のオープンソース",
-      "es": "Código abierto totalmente gratuito",
-      "fr": "Open source entièrement gratuit"
+      "en": "Open-source models are free to self-host; Stability's Brand Studio has a Trial plan free up to the first 1,000 credits",
+      "zh": "开源模型可免费自行部署；Stability 的 Brand Studio 提供 Trial 试用档，前 1,000 积分免费",
+      "ja": "オープンソースモデルは自前運用が無料。StabilityのBrand StudioはTrialプランで最初の1,000クレジットまで無料",
+      "es": "Los modelos abiertos se pueden autoalojar gratis; Brand Studio de Stability tiene un plan Trial gratis hasta los primeros 1.000 créditos",
+      "fr": "Les modèles ouverts s'auto-hébergent gratuitement ; Brand Studio de Stability propose une offre Trial gratuite jusqu'aux 1 000 premiers crédits"
     },
-    "cloud": {
-      "en": "Cloud services pay-as-you-go",
-      "zh": "云服务按量计费",
-      "ja": "クラウドサービスは従量課金",
-      "es": "Servicios en la nube de pago por uso",
-      "fr": "Services cloud en paiement à l'usage"
+    "creator": {
+      "en": "Creator $19/month — 2,000 credits a month (no rollover), end-to-end generation and editing, precision inpainting",
+      "zh": "Creator $19/月——每月 2,000 积分（不结转）、端到端生成与编辑、精准修复",
+      "ja": "Creator は月額19ドル——月2,000クレジット（繰り越しなし）、生成と編集の一貫ツール、精密インペインティング",
+      "es": "Creator 19 US$/mes — 2.000 créditos al mes (sin acumulación), generación y edición de extremo a extremo, inpainting de precisión",
+      "fr": "Creator 19 $/mois — 2 000 crédits par mois (non reportables), génération et édition de bout en bout, inpainting de précision"
     },
-    "hardware": {
-      "en": "Requires local GPU hardware",
-      "zh": "需本地 GPU 硬件",
-      "ja": "ローカル GPU ハードウェアが必要",
-      "es": "Requiere hardware GPU local",
-      "fr": "Nécessite un GPU local"
+    "core": {
+      "en": "Core $50/month — 5,000 credits a month, curated model routing across providers, precision tools, customer support",
+      "zh": "Core $50/月——每月 5,000 积分、跨提供商的模型路由、精准工具、客户支持",
+      "ja": "Core は月額50ドル——月5,000クレジット、プロバイダをまたぐモデルルーティング、精密ツール、カスタマーサポート",
+      "es": "Core 50 US$/mes — 5.000 créditos al mes, enrutamiento de modelos entre proveedores, herramientas de precisión y soporte al cliente",
+      "fr": "Core 50 $/mois — 5 000 crédits par mois, routage de modèles entre fournisseurs, outils de précision et support client"
+    },
+    "enterprise": {
+      "en": "Enterprise — custom pricing with Brand Central and on-brand content at scale",
+      "zh": "Enterprise——定制价格，含 Brand Central 与大规模品牌一致内容生产",
+      "ja": "Enterprise——カスタム料金。Brand Centralと大規模なブランド準拠コンテンツ制作付き",
+      "es": "Enterprise — precio personalizado con Brand Central y contenido de marca a escala",
+      "fr": "Enterprise — tarif personnalisé avec Brand Central et contenu à la marque à grande échelle"
     }
   },
   "useCases": {
@@ -166,11 +173,11 @@
     ]
   },
   "latestUpdate": {
-    "en": "July 2026: Stable Diffusion 4 released with improved image quality and video support",
-    "zh": "2026年7月：Stable Diffusion 4 发布，图像质量和视频支持大幅提升",
-    "ja": "2026年7月：Stable Diffusion 4 を発表。画質が向上し、動画に対応",
-    "es": "Julio de 2026: se lanza Stable Diffusion 4 con mejor calidad de imagen y compatibilidad con vídeo",
-    "fr": "Juillet 2026 : lancement de Stable Diffusion 4 avec une meilleure qualité d'image et la prise en charge de la vidéo"
+    "en": "Pricing re-checked on 2026-12-26: Brand Studio is Trial (free to 1,000 credits), Creator $19/month, Core $50/month; open-source models remain free to self-host",
+    "zh": "2026-12-26 核价：Brand Studio 为 Trial（前 1,000 积分免费）、Creator $19/月、Core $50/月；开源模型仍可免费自部署",
+    "ja": "2026-12-26 核价：Brand StudioはTrial（1,000クレジットまで無料）、Creatorは月19ドル、Coreは月50ドル。オープンソースモデルの自前運用は無料のまま",
+    "es": "Precio reverificado el 26-12-2026: Brand Studio Trial (gratis hasta 1.000 créditos), Creator 19 US$/mes, Core 50 US$/mes; los modelos abiertos siguen siendo gratis de autoalojar",
+    "fr": "Tarifs revérifiés le 26-12-2026 : Brand Studio Trial (gratuit jusqu'à 1 000 crédits), Creator 19 $/mois, Core 50 $/mois ; les modèles ouverts restent auto-hébergeables gratuitement"
   },
   "verdict": {
     "badge": "Highly Recommended",
@@ -249,9 +256,9 @@
     }
   },
   "meta": {
-    "lastVerified": "2026-07-27",
-    "verdictDate": "2026-07-27",
-    "pricingVerified": "2026-07-27",
+    "lastVerified": "2026-12-26",
+    "verdictDate": "2026-12-26",
+    "pricingVerified": "2026-12-26",
     "pricingUrl": "https://stability.ai/brand-studio-plans"
   },
   "pricingInfo": {
