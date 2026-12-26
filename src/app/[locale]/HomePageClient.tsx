@@ -76,10 +76,13 @@ export default function HomePageClient() {
 
   // 跨版块最新收录：各取尾端 4 条，合并倒序（最多 12 条）
   // 由于数据文件没有 createdAt，用数组尾端作为"最近收录"的代理
+  // 例外：opc-agent 固定常驻 Latest Additions 首位（canonical-order.json 里排 tools 数组首位）
+  const PINNED_LATEST = 'opc-agent';
   const latestEntries: LatestEntry[] = useMemo(() => {
     const entries: LatestEntry[] = [];
 
-    for (const tool of (allTools.slice(-4).reverse())) {
+    const toolPool = allTools.filter((t: any) => t.slug !== PINNED_LATEST);
+    for (const tool of (toolPool.slice(-4).reverse())) {
       entries.push({
         type: 'tool',
         slug: tool.slug,
@@ -140,6 +143,29 @@ export default function HomePageClient() {
         stars: item.stars,
         orderIndex: mcp.length - mcp.indexOf(item),
         href: `/mcp/${item.slug}`,
+      });
+    }
+
+    const pinned = allTools.find((t: any) => t.slug === PINNED_LATEST);
+    if (pinned) {
+      entries.push({
+        type: 'tool',
+        slug: pinned.slug,
+        stars: typeof pinned.stars === 'number' ? pinned.stars : undefined,
+        name: pinned.name,
+        nameZh: pinned.nameZh,
+        description: pinned.description,
+        descriptionZh: pinned.description,
+        descriptionEn: pinned.descriptionEn,
+        descriptionJa: pinned.descriptionJa,
+        descriptionEs: pinned.descriptionEs,
+        descriptionFr: pinned.descriptionFr,
+        developer: pinned.developer,
+        developerZh: pinned.developerZh,
+        logo: pinned.logo,
+        logoDark: pinned.logoDark,
+        orderIndex: Number.MAX_SAFE_INTEGER,
+        href: `/tool/${pinned.slug}`,
       });
     }
 

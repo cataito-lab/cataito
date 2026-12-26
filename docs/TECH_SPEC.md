@@ -24,6 +24,16 @@
 | 文案键 | `messages.*.json` 的 `submit` 段重构为邮件版（title/description/metaTitle/metaDescription/howTitle/items/emailLabel/subjectLabel/subjectValue/button/copySubject/copied/note/categoriesTitle/responseTitle/responseItems）；`newsletter` 段已整体移除 |
 | 分类参考 | 直接复用 `src/lib/categories.ts` 的 `CATEGORIES` + `categoryToSlug`，链接到 `/category/<slug>` |
 
+## 首页 Latest Additions 排序（2026-12-26）
+
+| 项 | 说明 |
+|---|---|
+| 候选来源 | tools / skills / mcp 各取数组**尾端 4 条**（数据无 createdAt，尾端即“最近收录”） |
+| 排序键 | `orderIndex = length - indexOf`，倒序；因候选取自尾端，实际效果是“越靠近末尾排越后” |
+| 常驻位 | `PINNED_LATEST = 'opc-agent'`：先从常规候选中剔除，再以 `Number.MAX_SAFE_INTEGER` 单独插入，固定占第一位 |
+| 改 pin | 只改 `HomePageClient.tsx` 的 `PINNED_LATEST` 常量；**不要**用调整 `canonical-order.json` 位置的方式实现（无效且污染全站列表顺序） |
+| 展示上限 | `latestEntries.slice(0, 12)` |
+
 ## 目录结构要点
 
 ```
