@@ -1,6 +1,6 @@
 # TECH_SPEC — 技术规格
 
-> Cataito 技术架构与约定。运维/部署见 `docs/OPERATIONS.md`。最后更新：2026-11-10
+> Cataito 技术架构与约定。运维/部署见 `docs/OPERATIONS.md`。最后更新：2026-12-26
 
 ## 技术栈
 
@@ -15,12 +15,21 @@
 
 ⚠️ Next 16 与旧版差异大：写框架相关代码前先查 `node_modules/next/dist/docs/`，不凭记忆。
 
+## 提交入口与订阅（2026-12-26 变更）
+
+| 项 | 现状 |
+|---|---|
+| 资源提交 | `/[locale]/submit` 纯 mailto：`hello@cataito.com`，建议主题取自 `messages.*.submit.subjectValue`（五语） |
+| 已下线 | FormSubmit 表单提交、Turnstile/蜜罐（`form-guard.tsx` 保留，当前无调用方）、首页与详情页 Newsletter 版块 |
+| 文案键 | `messages.*.json` 的 `submit` 段重构为邮件版（title/description/metaTitle/metaDescription/howTitle/items/emailLabel/subjectLabel/subjectValue/button/copySubject/copied/note/categoriesTitle/responseTitle/responseItems）；`newsletter` 段已整体移除 |
+| 分类参考 | 直接复用 `src/lib/categories.ts` 的 `CATEGORIES` + `categoryToSlug`，链接到 `/category/<slug>` |
+
 ## 目录结构要点
 
 ```
 src/app/[locale]/     全部页面路由（tools/tool/skills/mcp/ranking/...；blog/tutorials 已于 2026-11-10 下架归档）
                       每个动态段都有 generateStaticParams；列表页 revalidate=3600
-src/components/       28+ 组件；ToolCard 内含 getLocalizedDescription / PLATFORM_META 复用辅助
+src/components/       组件目录；ToolCard 内含 getLocalizedDescription / PLATFORM_META 复用辅助
 src/data/             每条一文件（2026-09-06 拆分）：tools/tool-details、skills/skill-details、
                       mcp/mcp-details 各成对目录 + ranking.json / tool-health.json /
                       canonical-order.json / aggregated.ts（blogPosts/tutorials 已于 2026-11-10 下架归档）

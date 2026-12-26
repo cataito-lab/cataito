@@ -84,23 +84,31 @@
   },
   "submit": {
     "title": "提交 AI 资源",
-    "description": "发现优秀的 AI 工具、模型或资源？分享给全球社区！",
+    "description": "发现了优秀的 AI 工具、模型或资源？发一封邮件给我们就行。",
     "metaTitle": "提交 AI 工具 | Cataito",
-    "metaDescription": "向 Cataito 目录提交你的 AI 工具、Agent Skill 或 MCP 服务器，审核通过后收录展示。",
-    "toolName": "资源名称",
-    "toolUrl": "官网链接",
-    "toolDescription": "简要描述",
-    "toolCategory": "分类",
-    "submitBtn": "提交",
-    "submitting": "提交中...",
-    "success": "感谢提交！我们已收到你的信息，将进行审核。",
-    "successDetail": "我们会尽快审核你的提交，审核通过后将添加到目录中。",
-    "selectCategory": "选择分类",
-    "yourEmail": "您的邮箱",
-    "optional": "选填",
-    "descriptionPlaceholder": "简要描述这个资源...",
-    "emailPlaceholder": "您的邮箱（可选，方便我们回复您）",
-    "submitError": "提交失败，请稍后重试。"
+    "metaDescription": "把你的 AI 工具、Agent Skill 或 MCP 服务器用邮件发到 Cataito，审核通过后收录展示。",
+    "howTitle": "邮件里请写明",
+    "items": [
+      "资源名称——按它应该显示在目录里的样子写",
+      "官网链接——用官方主页，不要商店页或文章链接",
+      "一两句话说清它做什么、给谁用",
+      "分类——可从下方列表中选，也可以交给我们判断",
+      "你的姓名和邮箱，方便我们回复"
+    ],
+    "emailLabel": "收件地址",
+    "subjectLabel": "建议主题",
+    "subjectValue": "AI 资源提交",
+    "button": "写邮件",
+    "copySubject": "复制主题",
+    "copied": "已复制",
+    "note": "每一份提交都会人工审核，通常几个工作日内回复。收录完全免费，不接受付费位置。",
+    "categoriesTitle": "分类参考",
+    "responseTitle": "之后会发生什么",
+    "responseItems": [
+      "我们会核查网站是否可访问、描述是否属实、分类是否合适",
+      "通过后会写完整条目，含功能、定价与评价",
+      "没通过我们通常会说明原因——有时只是还没排到"
+    ]
   },
   "footer": {
     "navigation": "导航",
@@ -423,16 +431,6 @@
     "contactTitle": "联系我们",
     "contactText": "发现错误、想推荐工具，或只是想打个招呼？每一封来信我们都会阅读。",
     "contactSubmit": "提交资源"
-  },
-  "newsletter": {
-    "title": "订阅 AI 资讯",
-    "description": "获取最新 AI 工具推荐、行业动态和深度分析，每周精选直达邮箱。",
-    "placeholder": "输入你的邮箱",
-    "button": "订阅",
-    "success": "订阅成功！感谢你的关注。",
-    "error": "订阅失败，请稍后重试。",
-    "invalidEmail": "请输入有效的邮箱地址",
-    "privacy": "我们尊重你的隐私，随时可以取消订阅。"
   },
   "mcp": {
     "metaTitle": "MCP 服务器专区 — Model Context Protocol",

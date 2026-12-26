@@ -9,7 +9,6 @@ import Breadcrumb from '@/components/Breadcrumb';
 import ToolTldr from '@/components/ToolTldr';
 import { Tool, PLATFORM_META, getLocalizedDescription } from '@/components/ToolCard';
 import { TwitterIcon, LinkedinIcon, FacebookIcon } from '@/components/SocialIcons';
-import Newsletter from '@/components/Newsletter';
 import AdUnit from '@/components/AdUnit';
 import LogoTile from '@/components/LogoTile';
 import { categoryToSlug } from '@/lib/categories';
@@ -656,10 +655,6 @@ export default function ToolDetailClient({ tool, locale, details: detailsProp, s
 {/* Related Tutorials */}
 </article>
 
-        {/* Newsletter */}
-        <div className="mt-8">
-          <Newsletter />
-        </div>
       </main>
       <Footer />
     </>

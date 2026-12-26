@@ -1,0 +1,277 @@
+{
+  "features": {
+    "en": [
+      "Multi-agent orchestration: one-on-one chats plus group threads where you assign tasks to specific agents and hand off results between them",
+      "Every installed agent appears as a contact — 13+ built-in entries including Claude Code, Codex, Cursor, OpenCode, Hermes, Kimi Code CLI, Qoder, Qwen Code and Antigravity CLI",
+      "Two connection paths: vendor SDKs (Claude Agent SDK, Codex SDK, WorkBuddy) and each agent's own CLI or ACP protocol; the list is a hard-coded whitelist, not free discovery",
+      "Visible execution trace: thinking, searches and file writes collapse into a one-line summary that expands into ordered steps, with per-turn duration shown",
+      "Permission gate: the approval centre handles anything out of scope; notifications remind but never approve on your behalf",
+      "Cross-agent knowledge base: search history by session, workspace, project or everything, with source cards that jump back to the original conversation",
+      "Four-layer memory — session, user, project and global scopes — so agents remember context without leaking it between conversations",
+      "Local-only data: no telemetry, no analytics, no install ID; it only reads each agent's own login state and never uploads credentials",
+      "Workspace panel: file tree, browser preview and terminal beside the chat; HTML preview renders in a strict CSP sandbox with zero network requests",
+      "Run resumption: reconnects resume by sequence number without losing already-produced output"
+    ],
+    "zh": [
+      "多 Agent 编排：单聊之外可拉群，按人分派任务，让结果在 Agent 之间接力，不用手动复制粘贴",
+      "每个已安装的 Agent 都是通讯录里的一个联系人——内置 13 个以上，含 Claude Code、Codex、Cursor、OpenCode、Hermes、Kimi Code CLI、Qoder、Qwen Code、Antigravity CLI 等",
+      "两条接入通道：厂商 SDK（Claude Agent SDK、Codex SDK、WorkBuddy）与各 Agent 自有 CLI / ACP 协议；名单是写死的白名单，不做自由发现",
+      "执行轨迹看得见：思考、搜索、写文件折叠成一行摘要，点开是按事件顺序排列的步骤，整轮耗时写在明处",
+      "权限门：越权操作必须人工放行，全局审批中心统一处理；通知只提醒，不代替你批准",
+      "跨 Agent 知识库：按会话 / 工作区 / 项目 / 全部范围检索历史，来源卡可跳回原对话",
+      "四层记忆——会话、用户、项目、全局各自独立作用域，Agent 记得住上下文，也不会串话",
+      "数据只在本机：不埋点、不统计、没有安装 ID；只读各 Agent 自己的登录态，不代登录、不上传凭据",
+      "工作区面板：文件树、浏览器预览与终端和对话同屏；HTML 预览在严格 CSP 沙箱里渲染，零网络请求",
+      "运行续传：断线重连按序号续上，不丢已经产出的内容"
+    ],
+    "ja": [
+      "マルチエージェント編成：1対1チャットに加えグループを作り、担当を割り振ってエージェント間で結果を引き継げます",
+      "インストール済みの各エージェントが連絡先として並ぶ——Claude Code、Codex、Cursor、OpenCode、Hermes、Kimi Code CLI、Qoder、Qwen Code、Antigravity CLI など13以上の内蔵エージェント",
+      "接続経路は2系統：ベンダーSDK（Claude Agent SDK、Codex SDK、WorkBuddy）と各エージェント独自のCLI／ACPプロトコル。リストはハードコードされたホワイトリストで、自動検出はしません",
+      "実行トレースが見える：思考・検索・ファイル書き込みは1行の要約に折り畳まれ、開くと時系列のステップに展開、1ターンの所要時間も明示",
+      "権限ゲート：範囲外の操作は必ず人が承認。承認センターで一元管理し、通知は知らせるだけで代行承認しません",
+      "エージェント横断ナレッジベース：セッション／ワークスペース／プロジェクト／全体で履歴を検索し、出典カードから元の会話へ戻れます",
+      "4層メモリ——セッション・ユーザー・プロジェクト・全体をそれぞれ独立したスコープにし、文脈を保ちつつ混線を防ぎます",
+      "データはすべてローカル：計測も解析もインストールIDもなし。各エージェントのログイン状態を読むだけで、認証情報は送信しません",
+      "ワークスペースパネル：ファイルツリー、ブラウザプレビュー、ターミナルをチャットと同画面に。HTMLプレビューは厳格なCSPサンドボックスでネットワーク要求ゼロ",
+      "実行の継続：再接続はシーケンス番号で続きから再開し、既に出た内容を失いません"
+    ],
+    "es": [
+      "Orquestación multiagente: chats individuales más grupos donde asignas tareas a agentes concretos y les pasas el resultado",
+      "Cada agente instalado aparece como un contacto — más de 13 entradas integradas, entre ellas Claude Code, Codex, Cursor, OpenCode, Hermes, Kimi Code CLI, Qoder, Qwen Code y Antigravity CLI",
+      "Dos vías de conexión: SDK del fabricante (Claude Agent SDK, Codex SDK, WorkBuddy) y la CLI o el protocolo ACP propio de cada agente; la lista es una allowlist fija, no descubrimiento libre",
+      "Traza de ejecución visible: el pensamiento, las búsquedas y las escrituras se pliegan en un resumen de una línea que se expande en pasos ordenados, con la duración de cada turno a la vista",
+      "Puerta de permisos: el centro de aprobaciones gestiona todo lo que sale de rango; las notificaciones avisan pero nunca aprueban por ti",
+      "Base de conocimiento entre agentes: busca el historial por sesión, espacio de trabajo, proyecto o todo, con tarjetas de origen que vuelven a la conversación original",
+      "Memoria en cuatro capas —sesión, usuario, proyecto y global— para que los agentes recuerden el contexto sin mezclarlo entre conversaciones",
+      "Datos solo locales: sin telemetría, sin analítica, sin ID de instalación; solo lee el inicio de sesión de cada agente y nunca sube credenciales",
+      "Panel de espacio de trabajo: árbol de archivos, vista previa del navegador y terminal junto al chat; la vista HTML se renderiza en un sandbox CSP estricto sin peticiones de red",
+      "Reanudación de ejecución: al reconectar continúa por número de secuencia sin perder lo ya producido"
+    ],
+    "fr": [
+      "Orchestration multi-agents : discussions individuelles et groupes où vous attribuez des tâches à des agents précis et leur passez le résultat",
+      "Chaque agent installé devient un contact — plus de 13 entrées intégrées, dont Claude Code, Codex, Cursor, OpenCode, Hermes, Kimi Code CLI, Qoder, Qwen Code et Antigravity CLI",
+      "Deux voies de connexion : les SDK de l'éditeur (Claude Agent SDK, Codex SDK, WorkBuddy) et la CLI ou le protocole ACP propre à chaque agent ; la liste est une allowlist figée, pas une découverte libre",
+      "Trace d'exécution visible : réflexion, recherches et écritures de fichiers se replient en un résumé d'une ligne qui se déplie en étapes ordonnées, avec la durée de chaque tour affichée",
+      "Porte de permissions : le centre d'approbation gère tout ce qui sort du cadre ; les notifications préviennent mais n'approuvent jamais à votre place",
+      "Base de connaissances inter-agents : cherchez l'historique par session, espace de travail, projet ou tout, avec des cartes source qui ramènent à la conversation d'origine",
+      "Mémoire en quatre couches —session, utilisateur, projet et global— pour que les agents retiennent le contexte sans le mélanger entre conversations",
+      "Données uniquement locales : pas de télémétrie, pas d'analytique, aucun identifiant d'installation ; lecture seule des sessions existantes de chaque agent, aucun envoi d'identifiants",
+      "Panneau d'espace de travail : arborescence, aperçu navigateur et terminal à côté du chat ; l'aperçu HTML est rendu dans un sandbox CSP strict, sans requête réseau",
+      "Reprise d'exécution : la reconnexion reprend par numéro de séquence sans perdre ce qui a déjà été produit"
+    ]
+  },
+  "pricing": {
+    "free": {
+      "en": "Free and open source under MIT. The app costs nothing — you keep paying only for the subscriptions or API credits of the agents you already use",
+      "zh": "MIT 协议免费开源。应用本身分文不取——你只需为自己已经在用的那些 Agent 的订阅或 API 额度付费",
+      "ja": "MIT ライセンスの無料オープンソース。アプリ自体は無料で、費用は普段使っているエージェントのサブスクやAPI分だけ",
+      "es": "Gratuito y de código abierto bajo licencia MIT. La aplicación no cuesta nada: solo sigues pagando las suscripciones o créditos de API de los agentes que ya usas",
+      "fr": "Gratuit et open source sous licence MIT. L'application ne coûte rien : vous continuez à payer uniquement les abonnements ou crédits d'API des agents que vous utilisez déjà"
+    },
+    "paid": {
+      "en": "No paid tier and no vendor subscription — there is nothing to buy. Note the installers are not code-signed, so Windows SmartScreen shows an unknown-publisher prompt",
+      "zh": "没有付费档，也没有厂商订阅——没有任何可买的东西。注意安装包未做代码签名，Windows SmartScreen 会提示「未知发布者」",
+      "ja": "有料プランもベンダーサブスクもなし——買うものがありません。なおインストーラーはコード署名されていないため、Windows SmartScreen が「不明な発行元」と表示します",
+      "es": "No hay plan de pago ni suscripción del fabricante: no hay nada que comprar. Los instaladores no están firmados, así que Windows SmartScreen muestra un aviso de editor desconocido",
+      "fr": "Aucune offre payante ni abonnement éditeur — il n'y a rien à acheter. Les installeurs ne sont pas signés, Windows SmartScreen affiche donc un avertissement d'éditeur inconnu"
+    }
+  },
+  "useCases": {
+    "en": [
+      "Running several coding agents side by side and handing work between them instead of copy-pasting results by hand",
+      "Assembling a small team of specialised agents — one for code, one for research, one for review — in a single group thread",
+      "Keeping a searchable history of what every agent did across sessions and projects",
+      "Working with agents that need human sign-off on anything outside their scope, without leaving the chat window"
+    ],
+    "zh": [
+      "同时开几个编码 Agent 并行干活，让结果在它们之间接力，而不是手动复制粘贴",
+      "把几个专精不同的 Agent——写代码的、做调研的、做评审的——拉进一个群组队",
+      "把每个 Agent 在各会话、各项目里做过的事留成可检索的历史",
+      "需要越权操作必须人工签字的 Agent 工作流，全程不用离开聊天窗口"
+    ],
+    "ja": [
+      "複数のコーディングエージェントを並行して動かし、手で結果をコピペせずに作業を引き継ぐ",
+      "コード用・調査用・レビュー用など得意分野の違うエージェントを1つのグループに集めてチーム編成する",
+      "各エージェントが各セッション・各プロジェクトで何をしたかを検索可能な履歴として残す",
+      "範囲外の操作に人の承認が必要なエージェントを、チャット画面を離れずに使う"
+    ],
+    "es": [
+      "Tener varios agentes de código en paralelo y pasarles el trabajo en vez de copiar y pegar resultados a mano",
+      "Montar un equipo de agentes especializados —uno de código, uno de investigación, uno de revisión— en un mismo grupo",
+      "Conservar un historial buscable de lo que hizo cada agente en cada sesión y proyecto",
+      "Usar agentes que exigen firma humana para todo lo que sale de su ámbito sin salir de la ventana de chat"
+    ],
+    "fr": [
+      "Faire tourner plusieurs agents de code en parallèle et leur passer le travail au lieu de copier-coller les résultats à la main",
+      "Réunir une petite équipe d'agents spécialisés —un pour le code, un pour la recherche, un pour la revue— dans un même groupe",
+      "Conserver un historique consultable de ce que chaque agent a fait, par session et par projet",
+      "Travailler avec des agents qui exigent une validation humaine hors de leur périmètre, sans quitter la fenêtre de chat"
+    ]
+  },
+  "pros": {
+    "en": [
+      "Turns several separately-installed agent CLIs into one IM-style workspace instead of N separate terminals",
+      "Permission gate and approval centre are a real safety layer, not a decorative toggle",
+      "Data stays local and no telemetry is collected — a defensible privacy stance for a desktop orchestrator",
+      "Free and MIT-licensed, with a very active release cadence (multiple versions per week)",
+      "The execution trace with per-turn timing makes long agent runs observable instead of a black box"
+    ],
+    "zh": [
+      "把本机零散装着的多个 Agent CLI 收进一个聊天式工作台，而不是开 N 个终端",
+      "权限门与审批中心是实打实的安全层，不是装饰性的开关",
+      "数据全在本机、不采集任何统计——对桌面编排工具来说是站得住脚的隐私立场",
+      "免费且 MIT 开源，迭代节奏非常快（一周内多个版本）",
+      "带整轮耗时的执行轨迹让长任务变得可观察，而不是黑盒"
+    ],
+    "ja": [
+      "別々にインストールした複数のエージェントCLIを、N個のターミナルではなく1つのチャット型ワークスペースにまとめられる",
+      "権限ゲートと承認センターは飾りのトグルではなく、実効的な安全層になっている",
+      "データはローカルに留まり統計も取らない——デスクトップ編成ツールとして筋の通ったプライバシー姿勢",
+      "無料のMITオープンソースで、リリース頻度が非常に高い（週に複数バージョン）",
+      "所要時間付きの実行トレースにより、長時間の実行がブラックボックスではなく観察可能になる"
+    ],
+    "es": [
+      "Convierte varias CLI de agentes instaladas por separado en un único espacio tipo mensajería en vez de N terminales",
+      "La puerta de permisos y el centro de aprobaciones son una capa de seguridad real, no un interruptor decorativo",
+      "Los datos se quedan en local y no se recoge telemetría: una postura de privacidad defendible para un orquestador de escritorio",
+      "Gratis y con licencia MIT, con un ritmo de versiones muy alto (varias por semana)",
+      "La traza de ejecución con duración por turno hace observables las ejecuciones largas en lugar de una caja negra"
+    ],
+    "fr": [
+      "Réunit plusieurs CLI d'agents installées séparément dans un seul espace de travail façon messagerie au lieu de N terminaux",
+      "La porte de permissions et le centre d'approbation forment une vraie couche de sécurité, pas un interrupteur décoratif",
+      "Les données restent locales et aucune télémétrie n'est collectée : une position de confidentialité défendable pour un orchestrateur de bureau",
+      "Gratuit sous licence MIT, avec un rythme de versions très élevé (plusieurs par semaine)",
+      "La trace d'exécution avec durée par tour rend les longues exécutions observables plutôt qu'opaque"
+    ]
+  },
+  "cons": {
+    "en": [
+      "It ships no model and needs at least one agent CLI installed — an empty address book otherwise",
+      "Installers are not code-signed, so Windows SmartScreen flags an unknown publisher on first run",
+      "Primarily Windows: the macOS and Linux builds are CI-produced and the project itself states they are not verified on real hardware",
+      "The agent list is a hard-coded whitelist, so a CLI outside it is never auto-discovered",
+      "Project name is provisional — the README states OPC is a working name that will change",
+      "Very young project with a small user base, so long-term maintenance is unproven"
+    ],
+    "zh": [
+      "本身不带模型，需要本机至少装一个 Agent CLI，否则打开是空通讯录",
+      "安装包未做代码签名，Windows 首次运行会被 SmartScreen 拦下提示未知发布者",
+      "以 Windows 为主：macOS 与 Linux 构建由 CI 产出，项目自己也写明未在真机验证",
+      "Agent 名单是写死的白名单，名单外的 CLI 永远不会被自动发现",
+      "项目名还是暂用名——README 明确说 OPC 是工作名，之后会更换",
+      "非常年轻的项目，用户基数小，长期维护能力尚未被验证"
+    ],
+    "ja": [
+      "モデルは同梱せず、少なくとも1つのエージェントCLIのインストールが必要（なければ連絡先は空）",
+      "インストーラーがコード署名されていないため、初回起動時にWindows SmartScreenが不明な発行元として警告",
+      "主にWindows向け：macOSとLinux向けビルドはCI製で、実機未検証とプロジェクト自身が明記",
+      "エージェント一覧はハードコードされたホワイトリストで、リスト外のCLIは自動検出されない",
+      "プロジェクト名は仮称——READMEがOPCは作業名で変更されると明言",
+      "非常に新しいプロジェクトでユーザー基盤も小さく、長期的な保守性は未実証"
+    ],
+    "es": [
+      "No incluye ningún modelo y exige al menos una CLI de agente instalada; si no, el directorio aparece vacío",
+      "Los instaladores no están firmados, así que Windows SmartScreen avisa de editor desconocido en el primer arranque",
+      "Pensado sobre todo para Windows: las builds de macOS y Linux salen de CI y el propio proyecto indica que no están verificadas en hardware real",
+      "La lista de agentes es una allowlist fija, así que una CLI fuera de ella nunca se descubre automáticamente",
+      "El nombre del proyecto es provisional: el README indica que OPC es un nombre de trabajo que cambiará",
+      "Proyecto muy joven y con poca base de usuarios, por lo que su mantenimiento a largo plazo no está probado"
+    ],
+    "fr": [
+      "Aucun modèle embarqué et il faut au moins une CLI d'agent installée — sinon le carnet d'adresses est vide",
+      "Les installeurs ne sont pas signés, Windows SmartScreen signale donc un éditeur inconnu au premier lancement",
+      "Surtout Windows : les builds macOS et Linux sortent de la CI et le projet indique lui-même qu'elles ne sont pas vérifiées sur du matériel réel",
+      "La liste d'agents est une allowlist figée, une CLI hors liste n'est jamais découverte automatiquement",
+      "Le nom du projet est provisoire : le README indique qu'OPC est un nom de travail qui changera",
+      "Projet très jeune et petite base d'utilisateurs, donc la pérennité de la maintenance n'est pas démontrée"
+    ]
+  },
+  "latestUpdate": {
+    "en": "v1.0.34 (2026-12-25): the agent list was trimmed to 13 built-in entries, sub-agents can be defined and dispatched, and group threads gained token/cost budget caps with a per-hop ledger",
+    "zh": "v1.0.34（2026-12-25）：内置 Agent 名单收缩到 13 条，可自定义子代理并直接派活，群聊加入 token 与金额双预算上限及逐棒台账",
+    "ja": "v1.0.34（2026-12-25）：内蔵エージェントを13件に絞り込み、サブエージェントの定義と派遣に対応、グループにトークン／金額の二重予算上限とホップごとの台帳を追加",
+    "es": "v1.0.34 (25/12/2026): la lista de agentes se reduce a 13 entradas integradas, se pueden definir y despachar subagentes, y los grupos incorporan límites de presupuesto en tokens y dinero con registro por turno",
+    "fr": "v1.0.34 (25/12/2026) : la liste d'agents est ramenée à 13 entrées intégrées, les sous-agents peuvent être définis et envoyés, et les groupes gagnent des plafonds de budget en tokens et en argent avec un registre par relais"
+  },
+  "verdict": {
+    "badge": "Good",
+    "headline": {
+      "en": "A chat-shaped front end for the agents you already pay for",
+      "zh": "给你已经在付费的那些 Agent 配一个聊天式前门",
+      "ja": "すでに払っているエージェントのためのチャット型フロントエンド",
+      "es": "Una interfaz de chat para los agentes que ya pagas",
+      "fr": "Une façade de discussion pour les agents que vous payez déjà"
+    },
+    "body": {
+      "en": "OPC Agent is not another model or another coding agent: it is a desktop shell that collects the agent CLIs you already have installed into one messaging-style window, then adds the things that usually fall on you — task hand-off, an approval gate, a cross-agent history and a visible execution trace. The privacy stance is unusually clean for this category (local-only data, no telemetry, credentials never uploaded) and the permission gate is a genuine safety layer. What it has not yet earned is a strong recommendation: the installers are unsigned, the macOS/Linux builds are unverified CI output, the agent list is a hard-coded whitelist, and the name itself is still provisional. Try it if you already run several agent CLIs and want to stop copy-pasting between them; do not expect it to replace the agents themselves, because it ships no model.",
+      "zh": "OPC Agent 不是又一个模型或又一个编码 Agent，而是一个桌面壳：把你已经装好的那些 Agent CLI 收进一个聊天式窗口，再补上平时只能自己扛的部分——任务接力、审批门、跨 Agent 历史、可见的执行轨迹。在这个品类里它的隐私立场异常干净（数据全在本地、不埋点、凭据不上传），权限门也是真的安全层。它还没资格拿强推荐：安装包没签名、macOS/Linux 是未验证的 CI 构建、Agent 名单写死在白名单里、项目名还是暂用名。如果你本来就同时开着好几个 Agent CLI，不想再在它们之间复制粘贴，值得一试；但别指望它替代那些 Agent 本身，它不带模型。",
+      "ja": "OPC Agent は新しいモデルでも新しいコーディングエージェントでもなく、デスクトップのシェルです。インストール済みのエージェントCLIを1つのチャット型ウィンドウに集め、普段は自分で抱えるしかない部分——タスクの引き継ぎ、承認ゲート、エージェント横断の履歴、可視化された実行トレース——を補います。このカテゴリではプライバシーの姿勢が異例に明快で（データはローカル、計測なし、認証情報は送信しない）、権限ゲートは本当の安全層です。ただ、強く推せる段階ではありません。インストーラーは未署名、macOS/Linux向けは未検証のCIビルド、エージェント一覧はハードコードされたホワイトリスト、プロジェクト名も仮称のままです。複数のエージェントCLIをすでに並行して使っていて、コピペをやめたいなら試す価値あり。ただしエージェント本体の代わりにはなりません、モデルは同梱されていません。",
+      "es": "OPC Agent no es otro modelo ni otro agente de código: es un shell de escritorio que reúne las CLI de agentes ya instaladas en una sola ventana tipo mensajería y añade lo que normalmente te toca cargar a ti — relevo de tareas, puerta de aprobación, historial entre agentes y traza de ejecución visible. En esta categoría su postura de privacidad es inusualmente limpia (datos solo locales, sin telemetría, credenciales nunca subidas) y la puerta de permisos es una capa de seguridad real. Lo que aún no ha ganado es una recomendación fuerte: los instaladores no están firmados, las builds de macOS/Linux son salida de CI sin verificar, la lista de agentes es una allowlist fija y el nombre sigue siendo provisional. Pruébalo si ya ejecutas varias CLI de agentes y quieres dejar de copiar y pegar entre ellas; no esperes que sustituya a los agentes, porque no incluye ningún modelo.",
+      "fr": "OPC Agent n'est ni un modèle de plus ni un agent de code de plus : c'est une coque de bureau qui réunit les CLI d'agents déjà installées dans une seule fenêtre façon messagerie, puis ajoute ce qui retombe d'habitude sur vous — relais de tâches, porte d'approbation, historique inter-agents et trace d'exécution visible. Sa position de confidentialité est inhabituellement propre pour la catégorie (données locales uniquement, aucune télémétrie, aucun identifiant envoyé) et la porte de permissions est une vraie couche de sécurité. Ce qu'il n'a pas encore mérité, c'est une recommandation forte : les installeurs ne sont pas signés, les builds macOS/Linux sont des sorties de CI non vérifiées, la liste d'agents est une allowlist figée et le nom reste provisoire. Essayez-le si vous lancez déjà plusieurs CLI d'agents et voulez arrêter de copier-coller entre elles ; n'attendez pas qu'il remplace les agents eux-mêmes, il n'embarque aucun modèle."
+    },
+    "bestFor": {
+      "en": [
+        "People who already run several agent CLIs",
+        "Teams that need an approval gate in front of agents",
+        "Anyone who wants agent history searchable across projects"
+      ],
+      "zh": [
+        "本来就同时开着好几个 Agent CLI 的人",
+        "需要给 Agent 加一道审批门的团队",
+        "想把各项目的 Agent 历史留成可检索记录的人"
+      ],
+      "ja": [
+        "複数のエージェントCLIをすでに並行して使う人",
+        "エージェントの前に承認ゲートを置きたいチーム",
+        "プロジェクト横断でエージェントの履歴を検索したい人"
+      ],
+      "es": [
+        "Quien ya ejecuta varias CLI de agentes",
+        "Equipos que necesitan una puerta de aprobación delante de los agentes",
+        "Quien quiere el historial de agentes buscable entre proyectos"
+      ],
+      "fr": [
+        "Ceux qui lancent déjà plusieurs CLI d'agents",
+        "Équipes ayant besoin d'une porte d'approbation devant les agents",
+        "Ceux qui veulent un historique d'agents consultable entre projets"
+      ]
+    },
+    "considerAlternatives": {
+      "en": [
+        "You want a single agent with its own model (→ Claude Code, Cursor)",
+        "You need production orchestration frameworks (→ LangChain, AutoGPT)",
+        "You are not on Windows yet (→ the agents' own CLIs directly)"
+      ],
+      "zh": [
+        "想要一个自带模型的单体 Agent（→ Claude Code、Cursor）",
+        "需要生产级编排框架（→ LangChain、AutoGPT）",
+        "还不在 Windows 上（→ 直接用各 Agent 自己的 CLI）"
+      ],
+      "ja": [
+        "自前のモデルを持つ単体エージェントが欲しい（→ Claude Code、Cursor）",
+        "本番向けのオーケストレーションフレームワークが必要（→ LangChain、AutoGPT）",
+        "まだWindowsでない（→ 各エージェントのCLIを直接使う）"
+      ],
+      "es": [
+        "Quieres un único agente con su propio modelo (→ Claude Code, Cursor)",
+        "Necesitas frameworks de orquestación de producción (→ LangChain, AutoGPT)",
+        "Todavía no estás en Windows (→ usa directamente las CLI de cada agente)"
+      ],
+      "fr": [
+        "Vous voulez un agent unique avec son propre modèle (→ Claude Code, Cursor)",
+        "Vous avez besoin de frameworks d'orchestration de production (→ LangChain, AutoGPT)",
+        "Vous n'êtes pas encore sur Windows (→ utilisez directement les CLI des agents)"
+      ]
+    }
+  },
+  "meta": {
+    "lastVerified": "2026-12-26",
+    "verdictDate": "2026-12-26",
+    "pricingVerified": "2026-12-26"
+  },
+  "pricingInfo": {
+    "model": "free"
+  }
+}

@@ -8,7 +8,6 @@ import Header from '@/components/Header';
 import HeroSection from '@/components/HeroSection';
 import ToolGrid from '@/components/ToolGrid';
 import FeaturedAgents from '@/components/FeaturedAgents';
-import Newsletter from '@/components/Newsletter';
 import SubmitCTA from '@/components/SubmitCTA';
 import EcosystemSection from '@/components/EcosystemSection';
 import EditorialIntro from '@/components/EditorialIntro';
@@ -293,9 +292,6 @@ export default function HomePageClient() {
           </div>
         </section>
 
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
-          <Newsletter />
-        </div>
         <EcosystemSection />
         <SubmitCTA />
       </main>

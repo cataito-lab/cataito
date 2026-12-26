@@ -83,24 +83,32 @@
     "Discontinued": "サービス終了"
   },
   "submit": {
-    "title": "AIリソースを登録",
-    "description": "優れたAIツールやリソースをご存知ですか？グローバルコミュニティと共有しましょう！",
-    "metaTitle": "AIツールを掲載申請 | Cataito",
-    "metaDescription": "AIツール、エージェントスキル、MCPサーバーをCataitoディレクトリに申請し、審査後に掲載されます。",
-    "toolName": "リソース名",
-    "toolUrl": "ウェブサイトURL",
-    "toolDescription": "簡単な説明",
-    "toolCategory": "カテゴリー",
-    "submitBtn": "登録する",
-    "submitting": "送信中...",
-    "success": "ありがとうございます！登録内容を受け付けました。審査後掲載されます。",
-    "successDetail": "審査後、ガイドラインに適合している場合はディレクトリに追加されます。",
-    "selectCategory": "カテゴリーを選択",
-    "yourEmail": "メールアドレス",
-    "optional": "任意",
-    "descriptionPlaceholder": "このリソースを簡単に説明してください...",
-    "emailPlaceholder": "メールアドレス（任意・返信用）",
-    "submitError": "送信に失敗しました。後でもう一度お試しください。"
+    "title": "AI リソースを投稿",
+    "description": "優れた AI ツール・モデル・リソースをご存知ですか？メールを 1 通送るだけで完了です。",
+    "metaTitle": "AI ツールを投稿 | Cataito",
+    "metaDescription": "AI ツール、エージェントスキル、MCP サーバーをメールで Cataito に送信してください。審査後に掲載します。",
+    "howTitle": "メールに書いていただきたい内容",
+    "items": [
+      "リソース名——ディレクトリに表示される通りに",
+      "公式サイトの URL——ストアや記事のリンクではなく公式トップ",
+      "何をするものか、誰向けかを 1〜2 文で",
+      "カテゴリ——下の一覧から選ぶか、こちらにご判断を委ねてください",
+      "お名前とメールアドレス（返信をご希望の場合）"
+    ],
+    "emailLabel": "送信先",
+    "subjectLabel": "推奨件名",
+    "subjectValue": "AI リソース投稿",
+    "button": "メールを作成",
+    "copySubject": "件名をコピー",
+    "copied": "コピーしました",
+    "note": "すべての投稿を人が審査し、通常は数営業日以内に返信します。掲載は無料で、有料枠はありません。",
+    "categoriesTitle": "カテゴリ一覧",
+    "responseTitle": "その後の流れ",
+    "responseItems": [
+      "サイトが稼働しているか、説明が正確か、カテゴリが適切かを確認します",
+      "承認された場合は、機能・料金・評価を含む詳細ページを作成します",
+      "承認されない場合も、理由をお伝えするのが基本です——まだ順番が回っていないだけのこともあります"
+    ]
   },
   "footer": {
     "navigation": "ナビゲーション",
@@ -423,16 +431,6 @@
     "contactTitle": "お問い合わせ",
     "contactText": "誤りを見つけた、ツールを推薦したい、あるいはただ挨拶したい——どのようなメッセージもすべて拝読します。",
     "contactSubmit": "リソースを提出"
-  },
-  "newsletter": {
-    "title": "AIニュースを購読",
-    "description": "最新のAIツール推薦、業界動向、深層分析をお届けします。",
-    "placeholder": "メールアドレスを入力",
-    "button": "購読",
-    "success": "購読ありがとうございます！",
-    "error": "購読に失敗しました。しばらくしてから再試行してください。",
-    "invalidEmail": "有効なメールアドレスを入力してください",
-    "privacy": "プライバシーを尊重します。いつでも購読解除できます。"
   },
   "mcp": {
     "metaTitle": "MCPサーバー一覧 — Model Context Protocol",

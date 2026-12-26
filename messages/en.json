@@ -84,23 +84,31 @@
   },
   "submit": {
     "title": "Submit an AI Resource",
-    "description": "Know a great AI tool, model, or resource? Share it with the global community!",
+    "description": "Know a great AI tool, model, or resource? Email it to us — one message is all it takes.",
     "metaTitle": "Submit an AI Tool | Cataito",
-    "metaDescription": "Submit your AI tool, agent skill or MCP server to the Cataito directory for review and listing.",
-    "toolName": "Resource Name",
-    "toolUrl": "Website URL",
-    "toolDescription": "Brief Description",
-    "toolCategory": "Category",
-    "submitBtn": "Submit",
-    "submitting": "Submitting...",
-    "success": "Thank you! Your submission has been received and will be reviewed.",
-    "successDetail": "We'll review your submission and add it to our directory if it meets our guidelines. You'll receive an email notification once it's approved.",
-    "selectCategory": "Select a category",
-    "yourEmail": "Your Email",
-    "optional": "optional",
-    "descriptionPlaceholder": "Briefly describe this resource...",
-    "emailPlaceholder": "Your email (optional, so we can reply to you)",
-    "submitError": "Submission failed. Please try again later."
+    "metaDescription": "Email your AI tool, agent skill or MCP server to Cataito for review and listing.",
+    "howTitle": "What to include",
+    "items": [
+      "Resource name — exactly as it should appear in the directory",
+      "Website URL — the official homepage, not a store or article link",
+      "One or two sentences on what it does and who it is for",
+      "Category — pick from the list below, or let us decide",
+      "Your name and email, if you would like a reply"
+    ],
+    "emailLabel": "Send to",
+    "subjectLabel": "Suggested subject",
+    "subjectValue": "AI Resource Submission",
+    "button": "Compose email",
+    "copySubject": "Copy subject",
+    "copied": "Copied",
+    "note": "We review every submission by hand and reply within a few working days. Listings are free; paid placement is not offered.",
+    "categoriesTitle": "Categories",
+    "responseTitle": "What happens next",
+    "responseItems": [
+      "We check the site is live, the description is accurate and the category fits",
+      "If it is accepted, we write a full listing with features, pricing and a verdict",
+      "If not, we usually tell you why — sometimes we simply have not got to it yet"
+    ]
   },
   "footer": {
     "navigation": "Navigation",
@@ -423,16 +431,6 @@
     "contactTitle": "Get in Touch",
     "contactText": "Found an error, want to recommend a tool, or just want to say hello? We read every message.",
     "contactSubmit": "Submit a resource"
-  },
-  "newsletter": {
-    "title": "Subscribe to AI Updates",
-    "description": "Get the latest AI tool recommendations, industry insights, and analysis delivered to your inbox.",
-    "placeholder": "Your email address",
-    "button": "Subscribe",
-    "success": "Successfully subscribed! Thank you.",
-    "error": "Subscription failed. Please try again.",
-    "invalidEmail": "Please enter a valid email address",
-    "privacy": "We respect your privacy. Unsubscribe at any time."
   },
   "mcp": {
     "metaTitle": "MCP Servers Directory — Model Context Protocol",

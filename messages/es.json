@@ -83,24 +83,32 @@
     "Discontinued": "Descontinuado"
   },
   "submit": {
-    "title": "Enviar un Recurso de IA",
-    "description": "¿Conoces una gran herramienta o recurso de IA? ¡Compártelo con la comunidad global!",
-    "metaTitle": "Envía tu herramienta de IA | Cataito",
-    "metaDescription": "Envía tu herramienta de IA, skill de agente o servidor MCP al directorio de Cataito para su revisión y publicación.",
-    "toolName": "Nombre del Recurso",
-    "toolUrl": "URL del Sitio Web",
-    "toolDescription": "Descripción Breve",
-    "toolCategory": "Categoría",
-    "submitBtn": "Enviar",
-    "submitting": "Enviando...",
-    "success": "¡Gracias! Tu envío ha sido recibido y será revisado.",
-    "successDetail": "Revisaremos tu envío y lo agregaremos a nuestro directorio si cumple con nuestras guías.",
-    "selectCategory": "Selecciona una categoría",
-    "yourEmail": "Tu Correo",
-    "optional": "opcional",
-    "descriptionPlaceholder": "Describe brevemente este recurso...",
-    "emailPlaceholder": "Tu correo (opcional, para poder responderte)",
-    "submitError": "Error al enviar. Por favor, inténtalo de nuevo más tarde."
+    "title": "Enviar un recurso de IA",
+    "description": "¿Conoces una herramienta, modelo o recurso de IA que merece la pena? Envíanos un correo, no hace falta nada más.",
+    "metaTitle": "Enviar una herramienta de IA | Cataito",
+    "metaDescription": "Envía por correo tu herramienta de IA, skill de agente o servidor MCP a Cataito para su revisión y publicación.",
+    "howTitle": "Qué conviene incluir",
+    "items": [
+      "Nombre del recurso, tal como debe aparecer en el directorio",
+      "URL del sitio oficial, no una página de tienda ni un artículo",
+      "Una o dos frases sobre qué hace y a quién sirve",
+      "Categoría: elígela de la lista de abajo o déjanos decidir",
+      "Tu nombre y correo, si quieres recibir respuesta"
+    ],
+    "emailLabel": "Enviar a",
+    "subjectLabel": "Asunto sugerido",
+    "subjectValue": "Envío de recurso de IA",
+    "button": "Escribir correo",
+    "copySubject": "Copiar asunto",
+    "copied": "Copiado",
+    "note": "Revisamos cada envío a mano y respondemos en unos pocos días laborables. La publicación es gratuita; no ofrecemos posiciones de pago.",
+    "categoriesTitle": "Categorías",
+    "responseTitle": "Qué pasa después",
+    "responseItems": [
+      "Comprobamos que el sitio esté activo, la descripción sea exacta y la categoría encaje",
+      "Si se acepta, escribimos una ficha completa con funciones, precios y valoración",
+      "Si no, normalmente explicamos el motivo; a veces simplemente aún no nos ha llegado el turno"
+    ]
   },
   "footer": {
     "navigation": "Navegación",
@@ -423,16 +431,6 @@
     "contactTitle": "Contacto",
     "contactText": "¿Has encontrado un error, quieres recomendar una herramienta o simplemente saludar? Leemos todos los mensajes.",
     "contactSubmit": "Enviar un recurso"
-  },
-  "newsletter": {
-    "title": "Suscríbete a noticias de IA",
-    "description": "Recibe las últimas recomendaciones de herramientas IA y análisis en tu correo.",
-    "placeholder": "Tu correo electrónico",
-    "button": "Suscribirse",
-    "success": "¡Suscripción exitosa! Gracias.",
-    "error": "Error en la suscripción. Inténtalo de nuevo.",
-    "invalidEmail": "Introduce una dirección de correo válida",
-    "privacy": "Respetamos tu privacidad. Cancela cuando quieras."
   },
   "mcp": {
     "metaTitle": "Directorio de servidores MCP — Model Context Protocol",

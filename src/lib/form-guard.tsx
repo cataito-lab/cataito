@@ -7,7 +7,7 @@ import { useEffect, useRef, useState, type ReactNode } from 'react';
 // 2. 时间陷阱：页面挂载后不足 MIN_SUBMIT_MS 的提交判为机器人（人类填表不会快于 2.5s）
 // 3. Turnstile：TURNSTILE_SITE_KEY 非空时渲染人机验证；空 = 未配置时优雅跳过。
 //    启用方法：CF Dashboard → Turnstile → 建 Widget（Managed 模式）→
-//    把 site key 填到下方常量、secret key 按 Web3Forms 后台说明配置（Newsletter）。
+//    把 site key 填到下方常量、secret key 按 Web3Forms 后台说明配置。
 
 export const MIN_SUBMIT_MS = 2500;
 

@@ -1,0 +1,29 @@
+{
+  "slug": "opc-agent",
+  "name": "OPC Agent",
+  "nameZh": "OPC Agent",
+  "description": "把本机已装好的多个 AI Agent CLI 收进一个即时通讯界面：单聊、拉群、按人分派任务、接力协作。不自带模型，只读各 Agent 自己的登录态，数据全在本机。Electron 开源免费，当前以 Windows 为主",
+  "descriptionEn": "Puts the AI agent CLIs already installed on your machine into one instant-messaging interface: one-on-one chats, group threads, task assignment and hand-off between agents. It ships no model of its own, only reads each agent's existing login state, and keeps all data local. Electron, free and open source, primarily for Windows.",
+  "descriptionJa": "すでにインストール済みの複数のAIエージェントCLIを1つのIM画面にまとめます。1対1チャット、グループ、タスクの割り振りとエージェント間の引き継ぎができ、モデルは同梱せず各エージェントのログイン状態を読むだけ。データはすべてローカル。Electron製で無料オープンソース、主にWindows向けです。",
+  "descriptionEs": "Reúne las CLI de agentes IA ya instaladas en tu equipo en una única interfaz de mensajería: chats individuales, grupos, reparto de tareas y relevo entre agentes. No incluye ningún modelo, solo lee el inicio de sesión de cada agente y guarda todo en local. Electron, gratuito y de código abierto, orientado sobre todo a Windows.",
+  "descriptionFr": "Regroupe les CLI d'agents IA déjà installées sur votre machine dans une seule interface de messagerie : discussions individuelles, groupes, répartition des tâches et relais entre agents. Aucun modèle embarqué, lecture des seules sessions existantes de chaque agent, données entièrement locales. Electron, gratuit et open source, surtout pour Windows.",
+  "url": "https://opcagent.dev/",
+  "logo": "/logos/tools/opc-agent.png",
+  "category": "Agent",
+  "tags": [
+    "Free",
+    "Open Source"
+  ],
+  "featured": false,
+  "developer": "catex-lab",
+  "platforms": {
+    "web": false,
+    "windows": true,
+    "macos": "unknown",
+    "ios": false,
+    "android": false,
+    "linux": "unknown",
+    "browser_extension": false,
+    "api": false
+  }
+}
