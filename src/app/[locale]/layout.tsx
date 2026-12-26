@@ -67,10 +67,10 @@ export async function generateMetadata({ params }: LayoutMetadataProps): Promise
     },
     robots: {
       index: !noindex,
-      follow: !noindex,
+      follow: true,
       googleBot: {
         index: !noindex,
-        follow: !noindex,
+        follow: true,
       },
     },
   };
