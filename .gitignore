@@ -49,6 +49,8 @@ yarn-error.log*
 next-env.d.ts
 
 # ===== 内部文件：绝对禁止上传到 GitHub（由 .git/hooks/pre-push 强制拦截）=====
+# 运维手册（2026-12-26 起本地-only，不进 GitHub）
+docs/OPERATIONS.md
 # 运营手册、技术文档、操作卡片等所有 CATAI- 前缀文档
 CATAI-*
 快速操作卡片*
