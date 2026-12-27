@@ -5,118 +5,266 @@
   "type": "object",
   "additionalProperties": {
     "type": "object",
-    "required": ["features", "pricing", "useCases", "pros", "cons", "latestUpdate", "meta"],
+    "required": [
+      "features",
+      "pricing",
+      "useCases",
+      "pros",
+      "cons",
+      "latestUpdate",
+      "meta"
+    ],
     "additionalProperties": false,
     "properties": {
-      "features": { "$ref": "#/$defs/i18nStringArray" },
+      "features": {
+        "$ref": "#/$defs/i18nStringArray"
+      },
       "pricing": {
         "type": "object",
-        "additionalProperties": { "$ref": "#/$defs/i18nString" }
+        "additionalProperties": {
+          "$ref": "#/$defs/i18nString"
+        }
       },
       "pricingInfo": {
         "type": "object",
         "description": "P4 结构化定价（可选）：由 tags/定价文案推导，供列表筛选与 UI 渲染；详细档位文案仍在 pricing",
         "additionalProperties": false,
-        "required": ["model"],
+        "required": [
+          "model"
+        ],
         "properties": {
-          "model": { "enum": ["free", "freemium", "paid", "open-source", "unknown"] },
-          "fromPrice": { "type": "string", "pattern": "^\\$\\d" },
-          "url": { "type": "string", "pattern": "^https?://" }
+          "model": {
+            "enum": [
+              "free",
+              "freemium",
+              "paid",
+              "open-source",
+              "unknown"
+            ]
+          },
+          "fromPrice": {
+            "type": "string",
+            "pattern": "^\\$\\d"
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https?://"
+          }
         }
       },
-      "useCases": { "$ref": "#/$defs/i18nStringArray" },
-      "pros": { "$ref": "#/$defs/i18nStringArray" },
-      "cons": { "$ref": "#/$defs/i18nStringArray" },
-      "latestUpdate": { "$ref": "#/$defs/i18nString" },
+      "useCases": {
+        "$ref": "#/$defs/i18nStringArray"
+      },
+      "pros": {
+        "$ref": "#/$defs/i18nStringArray"
+      },
+      "cons": {
+        "$ref": "#/$defs/i18nStringArray"
+      },
+      "latestUpdate": {
+        "$ref": "#/$defs/i18nString"
+      },
       "tutorial": {
         "oneOf": [
-          { "$ref": "#/$defs/i18nString" },
-          { "$ref": "#/$defs/i18nTutorial" }
+          {
+            "$ref": "#/$defs/i18nString"
+          },
+          {
+            "$ref": "#/$defs/i18nTutorial"
+          }
         ]
       },
-      "summary": { "$ref": "#/$defs/i18nString" },
-      "alternatives": { "type": "array", "items": { "type": "string", "minLength": 1 } },
-      "verdict": { "$ref": "#/$defs/verdict" },
-      "meta": { "$ref": "#/$defs/auditMeta" }
+      "summary": {
+        "$ref": "#/$defs/i18nString"
+      },
+      "alternatives": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "verdict": {
+        "$ref": "#/$defs/verdict"
+      },
+      "meta": {
+        "$ref": "#/$defs/auditMeta"
+      }
     }
   },
   "$defs": {
     "auditMeta": {
       "type": "object",
       "description": "Internal AI Audit metadata — verification timestamps, not rendered in UI",
-      "required": ["lastVerified", "pricingVerified"],
+      "required": [
+        "lastVerified",
+        "pricingVerified"
+      ],
       "additionalProperties": false,
       "properties": {
-        "lastVerified": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
-        "verdictDate": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
-        "pricingVerified": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
-        "pricingUrl": { "type": "string", "pattern": "^https?://" }
+        "lastVerified": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "verdictDate": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "pricingVerified": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "pricingUrl": {
+          "type": "string",
+          "pattern": "^https?://"
+        },
+        "pricingUrlLocalized": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "可选：按语言的官方定价页链接，缺省回退到 pricingUrl"
+        }
       }
     },
     "verdict": {
       "type": "object",
       "description": "Cataito Verdict — editorial recommendation block",
-      "required": ["badge", "headline", "body", "bestFor", "considerAlternatives"],
+      "required": [
+        "badge",
+        "headline",
+        "body",
+        "bestFor",
+        "considerAlternatives"
+      ],
       "additionalProperties": false,
       "properties": {
-        "badge": { "type": "string", "minLength": 1 },
-        "headline": { "$ref": "#/$defs/i18nString" },
-        "body": { "$ref": "#/$defs/i18nString" },
-        "bestFor": { "$ref": "#/$defs/i18nStringArray" },
-        "considerAlternatives": { "$ref": "#/$defs/i18nStringArray" }
+        "badge": {
+          "type": "string",
+          "minLength": 1
+        },
+        "headline": {
+          "$ref": "#/$defs/i18nString"
+        },
+        "body": {
+          "$ref": "#/$defs/i18nString"
+        },
+        "bestFor": {
+          "$ref": "#/$defs/i18nStringArray"
+        },
+        "considerAlternatives": {
+          "$ref": "#/$defs/i18nStringArray"
+        }
       }
     },
     "i18nString": {
       "type": "object",
       "description": "Five-language string map (en, zh, ja, es, fr)",
-      "required": ["en", "zh", "ja", "es", "fr"],
+      "required": [
+        "en",
+        "zh",
+        "ja",
+        "es",
+        "fr"
+      ],
       "additionalProperties": false,
       "properties": {
-        "en": { "type": "string" },
-        "zh": { "type": "string" },
-        "ja": { "type": "string" },
-        "es": { "type": "string" },
-        "fr": { "type": "string" }
+        "en": {
+          "type": "string"
+        },
+        "zh": {
+          "type": "string"
+        },
+        "ja": {
+          "type": "string"
+        },
+        "es": {
+          "type": "string"
+        },
+        "fr": {
+          "type": "string"
+        }
       }
     },
     "i18nTutorial": {
       "type": "object",
       "description": "Five-language tutorial map with structured steps",
-      "required": ["en", "zh", "ja", "es", "fr"],
+      "required": [
+        "en",
+        "zh",
+        "ja",
+        "es",
+        "fr"
+      ],
       "additionalProperties": false,
       "properties": {
-        "en": { "$ref": "#/$defs/tutorialSteps" },
-        "zh": { "$ref": "#/$defs/tutorialSteps" },
-        "ja": { "$ref": "#/$defs/tutorialSteps" },
-        "es": { "$ref": "#/$defs/tutorialSteps" },
-        "fr": { "$ref": "#/$defs/tutorialSteps" }
+        "en": {
+          "$ref": "#/$defs/tutorialSteps"
+        },
+        "zh": {
+          "$ref": "#/$defs/tutorialSteps"
+        },
+        "ja": {
+          "$ref": "#/$defs/tutorialSteps"
+        },
+        "es": {
+          "$ref": "#/$defs/tutorialSteps"
+        },
+        "fr": {
+          "$ref": "#/$defs/tutorialSteps"
+        }
       }
     },
     "tutorialSteps": {
       "type": "object",
-      "required": ["title", "steps"],
+      "required": [
+        "title",
+        "steps"
+      ],
       "additionalProperties": false,
       "properties": {
-        "title": { "type": "string" },
+        "title": {
+          "type": "string"
+        },
         "steps": {
           "type": "array",
           "items": {
             "type": "object",
-            "required": ["step", "title", "content", "commands"],
+            "required": [
+              "step",
+              "title",
+              "content",
+              "commands"
+            ],
             "additionalProperties": false,
             "properties": {
-              "step": { "type": "number", "minimum": 1 },
-              "title": { "type": "string" },
-              "content": { "type": "string" },
+              "step": {
+                "type": "number",
+                "minimum": 1
+              },
+              "title": {
+                "type": "string"
+              },
+              "content": {
+                "type": "string"
+              },
               "commands": {
                 "type": "array",
                 "items": {
                   "type": "object",
-                  "required": ["label", "code"],
+                  "required": [
+                    "label",
+                    "code"
+                  ],
                   "additionalProperties": false,
                   "properties": {
-                    "label": { "type": "string" },
-                    "code": { "type": "string" }
+                    "label": {
+                      "type": "string"
+                    },
+                    "code": {
+                      "type": "string"
+                    }
                   }
                 }
               }
@@ -128,14 +276,50 @@
     "i18nStringArray": {
       "type": "object",
       "description": "Five-language string array map (en, zh, ja, es, fr)",
-      "required": ["en", "zh", "ja", "es", "fr"],
+      "required": [
+        "en",
+        "zh",
+        "ja",
+        "es",
+        "fr"
+      ],
       "additionalProperties": false,
       "properties": {
-        "en": { "type": "array", "items": { "type": "string", "minLength": 1 } },
-        "zh": { "type": "array", "items": { "type": "string", "minLength": 1 } },
-        "ja": { "type": "array", "items": { "type": "string", "minLength": 1 } },
-        "es": { "type": "array", "items": { "type": "string", "minLength": 1 } },
-        "fr": { "type": "array", "items": { "type": "string", "minLength": 1 } }
+        "en": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "zh": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "ja": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "es": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "fr": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
       }
     }
   }

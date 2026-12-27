@@ -152,6 +152,14 @@
         "type": "integer",
         "minimum": 0,
         "description": "GitHub stargazers_count（仅开源工具，refresh-stars 回写）"
+      },
+      "urlLocalized": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": "可选：按语言的官方站点链接，缺省回退到 url"
       }
     }
   },

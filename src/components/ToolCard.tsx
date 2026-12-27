@@ -38,6 +38,8 @@ export interface Tool {
   descriptionEs?: string;
   descriptionFr?: string;
   url: string;
+  // 可选：按语言的官方站点链接（如某工具官网有独立西语页）。缺省时回退到 url。
+  urlLocalized?: Record<string, string>;
   logo: string;
   logoDark?: string;
   category: string;

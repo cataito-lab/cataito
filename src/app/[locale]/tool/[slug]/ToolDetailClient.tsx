@@ -269,10 +269,10 @@ export default function ToolDetailClient({ tool, locale, details: detailsProp, s
               </p>
             </div>
 
-            {/* Visit Button */}
+            {/* Visit Button —— 有本地化链接时按当前语言取 */}
             <div className="p-8 pt-0">
               <a
-                href={tool.url}
+                href={tool.urlLocalized?.[locale] || tool.url}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-8 py-3 bg-[var(--primary)] text-white font-medium rounded-full hover:bg-[var(--primary-hover)] transition shadow-sm"
@@ -386,7 +386,7 @@ export default function ToolDetailClient({ tool, locale, details: detailsProp, s
                   {/* CTA */}
                   <div className="px-8 pb-8">
                     <a
-                      href={tool.url}
+                      href={tool.urlLocalized?.[locale] || tool.url}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-2 px-6 py-2.5 bg-gradient-to-r from-indigo-500 to-cyan-500 text-white font-medium rounded-full hover:opacity-90 transition text-sm shadow-sm"

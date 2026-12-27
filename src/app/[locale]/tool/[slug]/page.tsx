@@ -131,16 +131,20 @@ export default async function ToolDetailPage({ params }: Props) {
   const d = (details ?? {}) as {
     pricing?: Record<string, unknown>;
     verdict?: { headline?: Record<string, string> };
-    meta?: { pricingUrl?: string };
+    meta?: { pricingUrl?: string; pricingUrlLocalized?: Record<string, string> };
   };
+  // 本地化链接：某条目若提供 meta.pricingUrlLocalized / tool.urlLocalized，则按当前 locale 取，
+  // 取不到回退到默认 URL（只有少数条目会配，没配的照旧用官方默认页）
+  const pricingUrl =
+    d.meta?.pricingUrlLocalized?.[locale] || d.meta?.pricingUrl || null;
   const tldr = {
     displayName,
     category: categoryLabel,
     developer: tool.developer || '',
-    officialUrl: tool.url,
+    officialUrl: (tool as { urlLocalized?: Record<string, string> }).urlLocalized?.[locale] || tool.url,
     pricingTiers: d.pricing ? Object.keys(d.pricing) : [],
     fromPrice: (d as { pricingInfo?: { fromPrice?: string } }).pricingInfo?.fromPrice ?? null,
-    pricingUrl: d.meta?.pricingUrl || null,
+    pricingUrl,
     verdict: d.verdict?.headline
       ? d.verdict.headline[locale] ?? d.verdict.headline.en ?? null
       : null,
