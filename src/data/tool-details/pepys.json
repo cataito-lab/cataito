@@ -58,25 +58,25 @@
   },
   "pricing": {
     "free": {
-      "en": "60 minutes of transcription free to start, no card required",
-      "zh": "开始即送 60 分钟免费转写，无需绑卡",
-      "ja": "最初の60分の文字起こしが無料、カード登録不要",
-      "es": "60 minutos de transcripción gratis para empezar, sin tarjeta",
-      "fr": "60 minutes de transcription gratuites pour commencer, sans carte"
+      "en": "Free account $0 — 60 free minutes on signup, they never expire, no card needed; files up to 25 GB, 99 languages with timestamps, AI summary, chapters and chat, translation, standard exports",
+      "zh": "免费账户 $0——注册即送 60 分钟，永不过期，无需绑卡；单文件最大 25 GB、99 种语言带时间戳、AI 摘要/章节/对话、翻译、标准格式导出",
+      "ja": "無料アカウント0ドル——登録時に60分無料、期限なし、カード不要。ファイルは最大25 GB、99言語でタイムスタンプ付き、AI要約・章立て・チャット、翻訳、標準形式のエクスポート",
+      "es": "Cuenta gratuita 0 US$ — 60 minutos gratis al registrarse, sin caducidad y sin tarjeta; archivos de hasta 25 GB, 99 idiomas con marcas de tiempo, resumen y capítulos con IA, chat, traducción y exportaciones estándar",
+      "fr": "Compte gratuit 0 $ — 60 minutes offertes à l'inscription, sans expiration et sans carte ; fichiers jusqu'à 25 Go, 99 langues avec horodatage, résumé et chapitres par IA, chat, traduction et exports standard"
     },
     "paid": {
-      "en": "Pay as you go from $0.85 per hour, charged only when you use it — credits never expire, there is nothing to cancel. Buying any credit pack unlocks speaker labels and bulk upload permanently",
-      "zh": "按小时付费，0.85 美元/小时起，用多少付多少——积分永不过期，没有可取消的订阅。购买任意积分包即永久解锁说话人标签与批量上传",
-      "ja": "1時間0.85ドルからの従量課金で、使った分だけ。クレジットは失効せず、解約するものはありません。クレジットパックを1つ買えば話者ラベルと一括アップロードが永久に解放",
-      "es": "Pago por uso desde 0,85 US$ la hora, solo cuando lo usas — los créditos no caducan y no hay nada que cancelar. Comprar cualquier paquete desbloquea las etiquetas de hablante y la subida por lotes para siempre",
-      "fr": "Paiement à l'usage dès 0,85 $ l'heure, facturé seulement quand vous l'utilisez — les crédits n'expirent jamais et il n'y a rien à résilier. Tout paquet de crédits débloque définitivement les locuteurs et le téléversement par lot"
+      "en": "Pay as you go: $1.00 per hour, or $0.85 per hour on purchases of $85 and above — one-time credit packs or a custom top-up from $5, credits never expire, unused credits refundable within 30 days",
+      "zh": "按量付费：$1.00/小时；单次购买满 $85 则为 $0.85/小时——可买一次性积分包或 $5 起自定义充值，积分永不过期，未用积分 30 天内可退",
+      "ja": "従量課金：1時間1.00ドル、85ドル以上の購入で1時間0.85ドル。買い切りのクレジットパックまたは5ドルからのカスタム追加購入が可能で、クレジットは期限なし、未使用分は30日以内なら返金可",
+      "es": "Pago por uso: 1,00 US$ por hora, o 0,85 US$ por hora en compras desde 85 US$ — paquetes de crédito de pago único o recarga personalizada desde 5 US$, los créditos no caducan y los no usados son reembolsables en 30 días",
+      "fr": "Paiement à l'usage : 1,00 $ par heure, ou 0,85 $ par heure pour les achats de 85 $ et plus — packs de crédits à l'achat unique ou recharge personnalisée dès 5 $, les crédits n'expirent jamais et les crédits inutilisés sont remboursables sous 30 jours"
     },
     "note": {
-      "en": "No subscription and no monthly cap; unused credits are refundable within 30 days of purchase",
-      "zh": "没有订阅也没有月度上限；未使用的积分在购买后 30 天内可退",
-      "ja": "サブスクも月間上限もなし。未使用クレジットは購入後30日以内に返金可能",
-      "es": "Sin suscripción ni límite mensual; los créditos no usados son reembolsables en los 30 días posteriores a la compra",
-      "fr": "Sans abonnement ni plafond mensuel ; les crédits inutilisés sont remboursables dans les 30 jours suivant l'achat"
+      "en": "Any purchase unlocks Pro tools — batch up to 100 files, unlimited Drive/OneDrive imports, word-level timestamps, removing the Pepys mark from shares and exports. No subscription and no monthly cap",
+      "zh": "任意一次购买即解锁 Pro 功能——批量最多 100 个文件、不限 Drive/OneDrive 导入、词级时间戳、分享与导出去掉 Pepys 标记。无订阅、无月度上限",
+      "ja": "購入すればPro機能が解放——最大100ファイルの一括処理、Drive/OneDriveのインポート無制限、単語単位のタイムスタンプ、共有とエクスポートからPepysのロゴを削除。サブスクも月次上限もなし",
+      "es": "Cualquier compra desbloquea las funciones Pro — lotes de hasta 100 archivos, importaciones ilimitadas de Drive/OneDrive, marcas de tiempo por palabra y eliminación de la marca Pepys en comparticiones y exportaciones. Sin suscripción ni tope mensual",
+      "fr": "Tout achat débloque les outils Pro — lots jusqu'à 100 fichiers, imports Drive/OneDrive illimités, horodatages au mot près et suppression de la marque Pepys dans les partages et exports. Sans abonnement ni plafond mensuel"
     }
   },
   "useCases": {
@@ -254,14 +254,14 @@
     }
   },
   "meta": {
-    "lastVerified": "2026-12-26",
+    "lastVerified": "2026-12-27",
     "verdictDate": "2026-12-26",
-    "pricingVerified": "2026-12-26",
-    "pricingUrl": "https://pepys.co/security"
+    "pricingVerified": "2026-12-27",
+    "pricingUrl": "https://pepys.co/pricing"
   },
   "pricingInfo": {
     "model": "freemium",
-    "fromPrice": "$0.85",
-    "url": "https://pepys.co/security"
+    "fromPrice": "$1.00",
+    "url": "https://pepys.co/pricing"
   }
 }
