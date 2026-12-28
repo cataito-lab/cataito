@@ -43,11 +43,11 @@
   },
   "pricing": {
     "free": {
-      "en": "Free — 10 sends a calendar month (proposals, quotes or PDFs), 1,000 free signing credits a month, no card required; additional signature PDFs $1.99 each (5 for $8.99)",
-      "zh": "免费——每自然月 10 次发送（提案、报价或 PDF）、每月 1,000 免费签署额度、无需绑卡；额外签名 PDF 每个 $1.99（5 个 $8.99）",
-      "ja": "無料——1暦月に10回の送信（提案書・見積書・PDF）、月1,000の無料署名クレジット、カード不要。追加の署名用PDFは1件1.99ドル（5件で8.99ドル）",
-      "es": "Gratis — 10 envíos por mes natural (propuestas, presupuestos o PDF), 1.000 créditos de firma gratis al mes, sin tarjeta; PDF adicionales para firmar a 1,99 € cada uno (5 por 8,99 US$)",
-      "fr": "Gratuit — 10 envois par mois calendaire (propositions, devis ou PDF), 1 000 crédits de signature gratuits par mois, sans carte ; PDF supplémentaires à 1,99 $ l'unité (5 pour 8,99 $)"
+      "en": "Free — 10 sends a calendar month (proposals, quotes or PDFs), no card required; additional signature PDFs $1.99 each (5 for $8.99)",
+      "zh": "免费——每自然月 10 次发送（提案、报价或 PDF）、无需绑卡；额外签名 PDF 每个 $1.99（5 个 $8.99）",
+      "ja": "無料——1暦月に10回の送信（提案書・見積書・PDF）、カード不要。追加の署名用PDFは1件1.99ドル（5件で8.99ドル）",
+      "es": "Gratis — 10 envíos al mes (propuestas, presupuestos o PDF), sin tarjeta; PDF adicionales para firmar: 1,99 € cada uno",
+      "fr": "Gratuit — 10 envois par mois calendaire (propositions, devis ou PDF), sans carte ; PDF supplémentaires à 1,99 $ l'unité (5 pour 8,99 $)"
     },
     "solo": {
       "en": "Solo $9/month or $79/year — 50 sends a calendar month, for one person; one-time purchase, no auto-renewal",
@@ -270,7 +270,14 @@
   },
   "pricingInfo": {
     "model": "freemium",
-    "fromPrice": "$1.99",
+    "fromPrice": "$0",
+    "fromPriceLabel": {
+      "en": "$1.99 per extra signature PDF",
+      "zh": "额外签名 PDF 每个 $1.99",
+      "ja": "追加署名PDF 1件1.99ドル",
+      "es": "1,99 € por PDF adicional para firmar",
+      "fr": "1,99 $ par PDF supplémentaire à signer"
+    },
     "url": "https://matlack.io/pricing"
   }
 }

@@ -49,6 +49,14 @@
           "url": {
             "type": "string",
             "pattern": "^https?://"
+          },
+          "fromPriceLabel": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string",
+              "minLength": 1
+            },
+            "description": "可选：按语言的完整起步价说明文案，直接替代默认的「起步 X」整段"
           }
         }
       },

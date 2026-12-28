@@ -143,7 +143,13 @@ export default async function ToolDetailPage({ params }: Props) {
     developer: tool.developer || '',
     officialUrl: (tool as { urlLocalized?: Record<string, string> }).urlLocalized?.[locale] || tool.url,
     pricingTiers: d.pricing ? Object.keys(d.pricing) : [],
+    // 起步价展示：优先用 fromPriceLabel（按语言的完整说明文案，直接替代「起步 X」整段，
+    // 不再拼 tldrFromPrice 前缀）；没有则回退到 fromPrice。author 反馈过「起步 $1.99」
+    // 这种说法会误导，故支持按语言覆盖。
     fromPrice: (d as { pricingInfo?: { fromPrice?: string } }).pricingInfo?.fromPrice ?? null,
+    fromPriceLabel:
+      (d as { pricingInfo?: { fromPriceLabel?: Record<string, string> } }).pricingInfo
+        ?.fromPriceLabel?.[locale] ?? null,
     pricingUrl,
     verdict: d.verdict?.headline
       ? d.verdict.headline[locale] ?? d.verdict.headline.en ?? null
