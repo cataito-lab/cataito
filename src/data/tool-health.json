@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-29T12:28:54.278Z",
+  "updatedAt": "2026-12-29T18:21:06.965Z",
   "summary": {
     "total": 301,
-    "ok": 297,
+    "ok": 298,
     "dead": 3,
     "unreachable": 0
   },
@@ -449,10 +449,10 @@
     },
     "yi-lingyi": {
       "kind": "tool",
-      "status": "suspect",
+      "status": "ok",
       "deadStreak": 0,
-      "unreachableStreak": 1,
-      "lastClass": "UNREACHABLE",
+      "unreachableStreak": 0,
+      "lastClass": "OK",
       "lastChecked": "2026-12-29"
     },
     "baichuan-ai": {
@@ -898,7 +898,7 @@
     "flowise": {
       "kind": "tool",
       "status": "dead",
-      "deadStreak": 25,
+      "deadStreak": 26,
       "unreachableStreak": 0,
       "lastClass": "DEAD",
       "lastChecked": "2026-12-29"
@@ -1458,7 +1458,7 @@
     "reasonix": {
       "kind": "tool",
       "status": "dead",
-      "deadStreak": 93,
+      "deadStreak": 94,
       "unreachableStreak": 0,
       "lastClass": "DEAD",
       "lastChecked": "2026-12-29"
@@ -2274,7 +2274,7 @@
     "smithery": {
       "kind": "mcp",
       "status": "dead",
-      "deadStreak": 21,
+      "deadStreak": 22,
       "unreachableStreak": 0,
       "lastClass": "DEAD",
       "lastChecked": "2026-12-29"
