@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027-01-01T12:46:59.159Z",
+  "updatedAt": "2027-01-01T18:36:07.978Z",
   "summary": {
     "total": 301,
-    "ok": 295,
+    "ok": 297,
     "dead": 3,
     "unreachable": 0
   },
@@ -449,18 +449,18 @@
     },
     "yi-lingyi": {
       "kind": "tool",
-      "status": "ok",
-      "deadStreak": 0,
-      "unreachableStreak": 0,
-      "lastClass": "OK",
-      "lastChecked": "2027-01-01"
-    },
-    "baichuan-ai": {
-      "kind": "tool",
       "status": "suspect",
       "deadStreak": 0,
       "unreachableStreak": 1,
       "lastClass": "UNREACHABLE",
+      "lastChecked": "2027-01-01"
+    },
+    "baichuan-ai": {
+      "kind": "tool",
+      "status": "ok",
+      "deadStreak": 0,
+      "unreachableStreak": 0,
+      "lastClass": "OK",
       "lastChecked": "2027-01-01"
     },
     "sensechat": {
@@ -497,10 +497,10 @@
     },
     "phi-4": {
       "kind": "tool",
-      "status": "suspect",
+      "status": "ok",
       "deadStreak": 0,
-      "unreachableStreak": 1,
-      "lastClass": "UNREACHABLE",
+      "unreachableStreak": 0,
+      "lastClass": "OK",
       "lastChecked": "2027-01-01"
     },
     "amazon-nova": {
@@ -898,7 +898,7 @@
     "flowise": {
       "kind": "tool",
       "status": "dead",
-      "deadStreak": 31,
+      "deadStreak": 32,
       "unreachableStreak": 0,
       "lastClass": "DEAD",
       "lastChecked": "2027-01-01"
@@ -1057,10 +1057,10 @@
     },
     "metaso": {
       "kind": "tool",
-      "status": "suspect",
+      "status": "ok",
       "deadStreak": 0,
-      "unreachableStreak": 1,
-      "lastClass": "UNREACHABLE",
+      "unreachableStreak": 0,
+      "lastClass": "OK",
       "lastChecked": "2027-01-01"
     },
     "felo": {
@@ -1458,7 +1458,7 @@
     "reasonix": {
       "kind": "tool",
       "status": "dead",
-      "deadStreak": 99,
+      "deadStreak": 100,
       "unreachableStreak": 0,
       "lastClass": "DEAD",
       "lastChecked": "2027-01-01"
@@ -2274,7 +2274,7 @@
     "smithery": {
       "kind": "mcp",
       "status": "dead",
-      "deadStreak": 27,
+      "deadStreak": 28,
       "unreachableStreak": 0,
       "lastClass": "DEAD",
       "lastChecked": "2027-01-01"
