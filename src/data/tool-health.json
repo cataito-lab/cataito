@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T11:27:39.280Z",
+  "updatedAt": "2027-01-02T17:10:10.613Z",
   "summary": {
     "total": 301,
     "ok": 298,
@@ -898,7 +898,7 @@
     "flowise": {
       "kind": "tool",
       "status": "dead",
-      "deadStreak": 33,
+      "deadStreak": 34,
       "unreachableStreak": 0,
       "lastClass": "DEAD",
       "lastChecked": "2027-01-02"
@@ -1458,7 +1458,7 @@
     "reasonix": {
       "kind": "tool",
       "status": "dead",
-      "deadStreak": 101,
+      "deadStreak": 102,
       "unreachableStreak": 0,
       "lastClass": "DEAD",
       "lastChecked": "2027-01-02"
@@ -2274,7 +2274,7 @@
     "smithery": {
       "kind": "mcp",
       "status": "dead",
-      "deadStreak": 29,
+      "deadStreak": 30,
       "unreachableStreak": 0,
       "lastClass": "DEAD",
       "lastChecked": "2027-01-02"
